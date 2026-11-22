@@ -1,42 +1,60 @@
 {
   "entry_id": "EV424-ENTRY-000137",
-  "issued_date": "2026-04-26T00:57:16+0900",
-  "source_url": "https://www.iso.org/files/live/sites/isoorg/files/publications/en/Summary%20of%20Sanction%20Law%20Issues%20within%20ISO.pdf",
-  "fingerprint_sha256": "a7347de0aefb95f30bb6462dd09e274b8a76b63d62648309deae7f5dd76f0f31",
-  "revalidation_policy": "NONE",
   "events": [
     {
-      "observed_at_kst": "2026-05-03T00:57:16+09:00",
-      "final_status": "PASS",
       "checks": [
         "LOCAL_SHA",
         "SRC_RECORD",
         "REDOWNLOAD",
         "CHAIN"
       ],
-      "note": "Weekly auto Observed Event"
+      "final_status": "PASS",
+      "note": "Weekly auto Observed Event",
+      "observed_at_kst": "2026-05-03T00:57:16+09:00"
     },
     {
-      "observed_at_kst": "2026-05-10T00:57:16+09:00",
-      "final_status": "PASS",
       "checks": [
         "LOCAL_SHA",
         "SRC_RECORD",
         "REDOWNLOAD",
         "CHAIN"
       ],
-      "note": "Weekly auto Observed Event"
+      "final_status": "PASS",
+      "note": "Weekly auto Observed Event",
+      "observed_at_kst": "2026-05-10T00:57:16+09:00"
     },
     {
-      "observed_at_kst": "2026-05-17T00:57:16+09:00",
-      "final_status": "PASS",
       "checks": [
         "LOCAL_SHA",
         "SRC_RECORD",
         "REDOWNLOAD",
         "CHAIN"
       ],
-      "note": "Weekly auto Observed Event"
+      "final_status": "PASS",
+      "note": "Weekly auto Observed Event",
+      "observed_at_kst": "2026-05-17T00:57:16+09:00"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-05-24T00:57:16+09:00",
+      "effective_url": "https://www.iso.org/files/live/sites/isoorg/files/publications/en/Summary%20of%20Sanction%20Law%20Issues%20within%20ISO.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "a7347de0aefb95f30bb6462dd09e274b8a76b63d62648309deae7f5dd76f0f31",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000137.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-11-23T00:01:08+09:00",
+      "observed_sha256": "a7347de0aefb95f30bb6462dd09e274b8a76b63d62648309deae7f5dd76f0f31",
+      "prev_ledger_sha256": "a8a1004f15a7707d846bdcaa8686236b31049be8dc7d5aae8ff9defaa86c23ad",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "64155",
+      "source_url": "https://www.iso.org/files/live/sites/isoorg/files/publications/en/Summary%20of%20Sanction%20Law%20Issues%20within%20ISO.pdf"
     }
-  ]
+  ],
+  "fingerprint_sha256": "a7347de0aefb95f30bb6462dd09e274b8a76b63d62648309deae7f5dd76f0f31",
+  "issued_date": "2026-04-26T00:57:16+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://www.iso.org/files/live/sites/isoorg/files/publications/en/Summary%20of%20Sanction%20Law%20Issues%20within%20ISO.pdf"
 }
