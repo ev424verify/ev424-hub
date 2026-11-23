@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000198",
+  "type": "doc_passport",
+  "source": "ntb-v2.pdf",
+  "source_label": "EV424",
+  "url": "https://shoup.net/ntb/ntb-v2.pdf",
+  "issued_date": "2026-11-23T13:47:27+0900",
+  "fingerprint_sha256": "8e1abc54f4510c3f274dfbed07ea602a6a439ee24b2c916e61abe829b402ec06",
+  "result_rep_sha256": "ee33deab4495dc32b44f3718b167cb16dfd8b7e60d6f5e072151fa78b11e53f5",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       ntb-v2.pdf\nISSUED_DATE  2026-11-23T13:47:27+0900\nFINGERPRINT  8e1abc54f4510c3f274dfbed07ea602a6a439ee24b2c916e61abe829b402ec06\nURL          https://shoup.net/ntb/ntb-v2.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=ee33deab4495dc32b44f3718b167cb16dfd8b7e60d6f5e072151fa78b11e53f5\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

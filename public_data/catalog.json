@@ -2310,6 +2310,18 @@
       "result_rep_sha256": "18785a6510eda9c37d0d2e175324d169745d6629acbaa25de02c8bc2dc293023",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000198",
+      "issued_kst": "2026-11-23T13:47:27+0900",
+      "month_id": "2026-11",
+      "url": "https://shoup.net/ntb/ntb-v2.pdf",
+      "source_domain": "shoup.net",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "ee33deab4495dc32b44f3718b167cb16dfd8b7e60d6f5e072151fa78b11e53f5",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }
