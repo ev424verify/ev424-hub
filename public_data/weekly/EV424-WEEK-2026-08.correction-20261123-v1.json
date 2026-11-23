@@ -1,0 +1,126 @@
+{
+  "correction": {
+    "added_entry_ids": [
+      "EV424-ENTRY-000025",
+      "EV424-ENTRY-000026",
+      "EV424-ENTRY-000027",
+      "EV424-ENTRY-000028",
+      "EV424-ENTRY-000029",
+      "EV424-ENTRY-000030"
+    ],
+    "entry_records": [
+      {
+        "entry_id": "EV424-ENTRY-000024",
+        "entry_json": {
+          "bytes": 1408,
+          "href": "/public_data/entries/EV424-ENTRY-000024.json",
+          "sha256": "b3f7036f932f0da74dbd7dba1f5c1d3a1edf9ab7e98d8e69f1b5c48a360fbebb"
+        },
+        "fingerprint_sha256": "3b6e4a36dbb4912f51ace82fb5054a805aea6716f4008e76756ac22b75642a88",
+        "issued_date": "2026-02-16T08:23:24+0900",
+        "result_rep_sha256": "e822385be5f821aa27e2c908159996bd591d92d0541bfcc2dc560bf6f814c8d9"
+      },
+      {
+        "entry_id": "EV424-ENTRY-000025",
+        "entry_json": {
+          "bytes": 1408,
+          "href": "/public_data/entries/EV424-ENTRY-000025.json",
+          "sha256": "a64ae142de6d2b2de53d5a07231fa3d34ab07a66a0278ad3fca407054d0f5d4d"
+        },
+        "fingerprint_sha256": "55fde3822a3492aecf1930aaabbb95574186878991525d4d4dce912c8cbfcb7b",
+        "issued_date": "2026-02-17T19:35:34+0900",
+        "result_rep_sha256": "4ad0d5b48fc81425614793e79031e041d1b37bb03b7161c015b9e240f7560ef9"
+      },
+      {
+        "entry_id": "EV424-ENTRY-000026",
+        "entry_json": {
+          "bytes": 1608,
+          "href": "/public_data/entries/EV424-ENTRY-000026.json",
+          "sha256": "dc3733e5ec905e45fd98929378254aa88d3c1d81bf89d5ea5bad1363066d9ce9"
+        },
+        "fingerprint_sha256": "43a7673c4125519160c159b9c117a7a2437e93a51af39da47a8fe3f9c34b85b2",
+        "issued_date": "2026-02-18T10:21:59+0900",
+        "result_rep_sha256": "2a37d50071d5db90bdfce22101c9de6356c2b1d2b6acc3900a7fa291ba7ad996"
+      },
+      {
+        "entry_id": "EV424-ENTRY-000027",
+        "entry_json": {
+          "bytes": 1496,
+          "href": "/public_data/entries/EV424-ENTRY-000027.json",
+          "sha256": "059cbb0833f5817bdc3d53c639dbf071d1fbc897dd3b31a3fe805ff8bb84217a"
+        },
+        "fingerprint_sha256": "6195881430cb53f4050bfa9fbb825f724c6778c0e1218986ca2a15b177a9bc9f",
+        "issued_date": "2026-02-19T14:34:06+0900",
+        "result_rep_sha256": "aaab718083a35894f855d147d3c90b68de7dafa8f6f87db0a339adedc545c777"
+      },
+      {
+        "entry_id": "EV424-ENTRY-000028",
+        "entry_json": {
+          "bytes": 1434,
+          "href": "/public_data/entries/EV424-ENTRY-000028.json",
+          "sha256": "60736bb89d66513fd350f39a36d08e701754bbc5ad8a69626343989bdc79c4d6"
+        },
+        "fingerprint_sha256": "7159159084473e903f1bf05be56f88d2f666e847beae00a9a70253c51f3dfef0",
+        "issued_date": "2026-02-20T12:11:28+0900",
+        "result_rep_sha256": "38a4ed70b3b5b1098e7f74d06f97496b16131d15dd439d07a308e1f644f0e5ea"
+      },
+      {
+        "entry_id": "EV424-ENTRY-000029",
+        "entry_json": {
+          "bytes": 1342,
+          "href": "/public_data/entries/EV424-ENTRY-000029.json",
+          "sha256": "3111e0a4e015720adff53dbee9bd5aa3447125803966879db8dfefe550057c43"
+        },
+        "fingerprint_sha256": "95c17767c4776e7dce06d50902f14479c972c0510f478c3c654cc78d8ae254ec",
+        "issued_date": "2026-02-21T14:29:02+0900",
+        "result_rep_sha256": "24d4cefe5afbf968e6c09d1d45a30d47758cd20560b7cfe4cece6d2ee2a9f3e9"
+      },
+      {
+        "entry_id": "EV424-ENTRY-000030",
+        "entry_json": {
+          "bytes": 1843,
+          "href": "/public_data/entries/EV424-ENTRY-000030.json",
+          "sha256": "255f808a1ce859286043fa8a2d6be167adce08342048d0dbad29f4566d317b9f"
+        },
+        "fingerprint_sha256": "7d8f8598cb678e2fe9b164cd96d2eeba829ae466747876e8e31fdbf8b05e5744",
+        "issued_date": "2026-02-22T13:34:24+0900",
+        "result_rep_sha256": "8aa21d0d556e4efb9e1dbf0dc8897a6019b50421bfb2e8362797f3a2b868963c"
+      }
+    ],
+    "original": {
+      "pack": {
+        "bytes": 327,
+        "href": "/public_data/weekly/EV424-WEEK-2026-08.json",
+        "sha256": "d129b10bec540beaf1f492064c563abd13a03745ef6786d0d3da4a3f39b4fbae"
+      },
+      "receipt": {
+        "bytes": 532,
+        "href": "/public_data/weekly/EV424-WEEK-2026-08.receipt.txt",
+        "sha256": "9d6d0ad434ad7a6900629838749223efc5eabd387d4f6a7d1523967f7a7af5c5"
+      }
+    },
+    "original_document_reverification": "NOT_RUN",
+    "reason": "WEEK_PACK_ISSUED_BEFORE_PERIOD_CLOSED",
+    "recorded_kst": "2026-11-23T11:49:08+09:00",
+    "schema": "EV424_WEEKLY_CORRECTION_V1",
+    "scope": "historical_weekly_membership_only",
+    "source_git_commit": "b61d9216d0d5e0244bbf247e50b155b2e6df0e33"
+  },
+  "entries_n": 7,
+  "entry_ids": [
+    "EV424-ENTRY-000024",
+    "EV424-ENTRY-000025",
+    "EV424-ENTRY-000026",
+    "EV424-ENTRY-000027",
+    "EV424-ENTRY-000028",
+    "EV424-ENTRY-000029",
+    "EV424-ENTRY-000030"
+  ],
+  "range_kst": {
+    "end": "2026-02-22T23:50:00+09:00",
+    "start": "2026-02-16T00:10:00+09:00"
+  },
+  "rule_str": "KST:[Mon 00:10, Sun 23:50] | include:verify.chain=OK | sort:lexicographic uniq",
+  "type": "weekly_pack",
+  "week_id": "EV424-WEEK-2026-08"
+}

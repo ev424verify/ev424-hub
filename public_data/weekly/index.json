@@ -1,6 +1,6 @@
 {
   "type": "weekly_index_v1",
-  "updated_kst": "2026-11-23T00:01:14+09:00",
+  "updated_kst": "2026-11-23T11:49:08+09:00",
   "weeks": [
     {
       "href": "/public_data/weekly/EV424-WEEK-2026-05.json",
@@ -9,9 +9,12 @@
       "week_id": "EV424-WEEK-2026-05"
     },
     {
-      "href": "/public_data/weekly/EV424-WEEK-2026-06.json",
+      "href": "/public_data/weekly/EV424-WEEK-2026-06.correction-20261123-v1.json",
       "issued_kst": "2026-02-02T00:10:00+09:00",
-      "manifest_sha256_file": "EV424-WEEK-2026-06.manifest.sha256",
+      "manifest_sha256_file": "EV424-WEEK-2026-06.correction-20261123-v1.manifest.sha256",
+      "original_href": "/public_data/weekly/EV424-WEEK-2026-06.json",
+      "receipt_href": "/public_data/weekly/EV424-WEEK-2026-06.correction-20261123-v1.receipt.txt",
+      "revision": "correction-20261123-v1",
       "week_id": "EV424-WEEK-2026-06"
     },
     {
@@ -21,9 +24,12 @@
       "week_id": "EV424-WEEK-2026-07"
     },
     {
-      "href": "/public_data/weekly/EV424-WEEK-2026-08.json",
+      "href": "/public_data/weekly/EV424-WEEK-2026-08.correction-20261123-v1.json",
       "issued_kst": "2026-02-16T00:10:00+09:00",
-      "manifest_sha256_file": "EV424-WEEK-2026-08.manifest.sha256",
+      "manifest_sha256_file": "EV424-WEEK-2026-08.correction-20261123-v1.manifest.sha256",
+      "original_href": "/public_data/weekly/EV424-WEEK-2026-08.json",
+      "receipt_href": "/public_data/weekly/EV424-WEEK-2026-08.correction-20261123-v1.receipt.txt",
+      "revision": "correction-20261123-v1",
       "week_id": "EV424-WEEK-2026-08"
     },
     {

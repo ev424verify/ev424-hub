@@ -1,0 +1,112 @@
+{
+  "correction": {
+    "added_entry_ids": [
+      "EV424-ENTRY-000011",
+      "EV424-ENTRY-000012",
+      "EV424-ENTRY-000013",
+      "EV424-ENTRY-000016"
+    ],
+    "entry_records": [
+      {
+        "entry_id": "EV424-ENTRY-000009",
+        "entry_json": {
+          "bytes": 1620,
+          "href": "/public_data/entries/EV424-ENTRY-000009.json",
+          "sha256": "1c2dadcfaf5cf4f278ea99d8fc72ec4fb0444e5f60b1d0ec2bda93ff7bd7e444"
+        },
+        "fingerprint_sha256": "2277247542d844d2258c0f6892d649d6885f783fc629664924e60638086f47f0",
+        "issued_date": "2026-02-02T09:57:50+0900",
+        "result_rep_sha256": "a29fb011a5934a06e458691ca3004d44cc1275fd572e60726f0bba5da3f82362"
+      },
+      {
+        "entry_id": "EV424-ENTRY-000010",
+        "entry_json": {
+          "bytes": 1366,
+          "href": "/public_data/entries/EV424-ENTRY-000010.json",
+          "sha256": "71298a8a95dcd8843706aac00c481fa2c5a24ddc81cf27c7e37ae19257f34008"
+        },
+        "fingerprint_sha256": "3e4631df8b5d61f40a6e542b52779ef30ddbbfff31e09214fa94ad6e6f5e6d08",
+        "issued_date": "2026-02-03T18:28:25+0900",
+        "result_rep_sha256": "b6bea8502a024995919c6445b02a01efb4a9e07fc4395bfcc8cb592ca6b75929"
+      },
+      {
+        "entry_id": "EV424-ENTRY-000011",
+        "entry_json": {
+          "bytes": 1468,
+          "href": "/public_data/entries/EV424-ENTRY-000011.json",
+          "sha256": "57675a56b5c854c107612788d19baff63ed5900db35ddd8fd5410f49bbb4d8e4"
+        },
+        "fingerprint_sha256": "aa5dcf898c4fa076c86193aaf7023f38380a395e5f495d361de06f665225dee3",
+        "issued_date": "2026-02-04T12:57:26+0900",
+        "result_rep_sha256": "8501bff950b370cf341e69bb3e494f6a1db5e71c133293e6dff3b101c268d1db"
+      },
+      {
+        "entry_id": "EV424-ENTRY-000012",
+        "entry_json": {
+          "bytes": 1384,
+          "href": "/public_data/entries/EV424-ENTRY-000012.json",
+          "sha256": "b147ddfd38d576603de699edfdcfa0ce6e664d52161a6c1829fa720569c64071"
+        },
+        "fingerprint_sha256": "e31bb65ee0100f2dfc0811e2b72bd1cae4844a8fb736a944b843036ddfcd03b3",
+        "issued_date": "2026-02-05T11:12:43+0900",
+        "result_rep_sha256": "6aff60f12fbbdb71992abcd49d6c4e266ec66fabc3df86ab8a9bf08ae4a86f0b"
+      },
+      {
+        "entry_id": "EV424-ENTRY-000013",
+        "entry_json": {
+          "bytes": 1336,
+          "href": "/public_data/entries/EV424-ENTRY-000013.json",
+          "sha256": "d80238aa5177bd0d3ab50a108c135dd145ba1d1823109e60681dd3b2e515bc82"
+        },
+        "fingerprint_sha256": "0ec892280f1a8360a2189cdce6be896e2f4fb1a3260fb8b9ba17a3beb78354e3",
+        "issued_date": "2026-02-06T09:45:41+0900",
+        "result_rep_sha256": "ca3b0167286a577b934ee266c0c7647bb5723020b75e333e47db3425a30ce1e9"
+      },
+      {
+        "entry_id": "EV424-ENTRY-000016",
+        "entry_json": {
+          "bytes": 1466,
+          "href": "/public_data/entries/EV424-ENTRY-000016.json",
+          "sha256": "c10310c754a790f24ee347bd5ada79d18a1e30cd6ebf191c9132eb899fe05ed0"
+        },
+        "fingerprint_sha256": "971d6902bec818eed38f69fffcea96287040ce1ee60e4338dc31520fb0f5d8a4",
+        "issued_date": "2026-02-08T10:07:12+0900",
+        "result_rep_sha256": "665182b905688dac7c3696d150a4151028e2ee3527a29a067ec4eddb2bd7f73e"
+      }
+    ],
+    "original": {
+      "pack": {
+        "bytes": 353,
+        "href": "/public_data/weekly/EV424-WEEK-2026-06.json",
+        "sha256": "1583491228c4db4a8e7d151cbcea7e7627d42eca12201c9b979d091baf3d833f"
+      },
+      "receipt": {
+        "bytes": 468,
+        "href": "/public_data/weekly/EV424-WEEK-2026-06.receipt.txt",
+        "sha256": "cbee6e01d83de285da2d92a120856b51a3e03bafcced39cfd82dd2912fbc0683"
+      }
+    },
+    "original_document_reverification": "NOT_RUN",
+    "reason": "WEEK_PACK_ISSUED_BEFORE_PERIOD_CLOSED",
+    "recorded_kst": "2026-11-23T11:49:08+09:00",
+    "schema": "EV424_WEEKLY_CORRECTION_V1",
+    "scope": "historical_weekly_membership_only",
+    "source_git_commit": "b61d9216d0d5e0244bbf247e50b155b2e6df0e33"
+  },
+  "entries_n": 6,
+  "entry_ids": [
+    "EV424-ENTRY-000009",
+    "EV424-ENTRY-000010",
+    "EV424-ENTRY-000011",
+    "EV424-ENTRY-000012",
+    "EV424-ENTRY-000013",
+    "EV424-ENTRY-000016"
+  ],
+  "range_kst": {
+    "end": "2026-02-08T23:50:00+09:00",
+    "start": "2026-02-02T00:10:00+09:00"
+  },
+  "rule_str": "KST:[Mon 00:10, Sun 23:50] | include:verify.chain=OK | sort:lexicographic uniq",
+  "type": "weekly_pack",
+  "week_id": "EV424-WEEK-2026-06"
+}
