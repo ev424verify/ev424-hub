@@ -201,9 +201,9 @@ Historical reference with a recorded revalidation failure:
 
 - https://ev424verify.com/?q=EV424-ENTRY-000006
 
-Latest public document passport as of 2026-11-23 KST:
+Latest public document passport as of 2026-11-25 KST:
 
-- [EV424-ENTRY-000198 — ntb-v2](https://ev424verify.com/?q=EV424-ENTRY-000198)
+- [EV424-ENTRY-000199 — CA40 Public Verification EN V1 0](https://ev424verify.com/?q=EV424-ENTRY-000199)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000198](https://ev424verify.com/?q=EV424-ENTRY-000198) | `ntb-v2.pdf` | Latest document passport as of 2026-11-23 KST |
+| [EV424-ENTRY-000199](https://ev424verify.com/?q=EV424-ENTRY-000199) | `EV424_CA40_Public_Verification_EN_V1_0.pdf` | Latest document passport as of 2026-11-25 KST |
+| [EV424-ENTRY-000198](https://ev424verify.com/?q=EV424-ENTRY-000198) | `ntb-v2.pdf` | ntb-v2 |
 | [EV424-ENTRY-000197](https://ev424verify.com/?q=EV424-ENTRY-000197) | `EV424_Verification_of_Riemann_Zeta_Zeros_V1_1.pdf` | Verification of Riemann Zeta Zeros V1 1 |
 | [EV424-ENTRY-000196](https://ev424verify.com/?q=EV424-ENTRY-000196) | `rfc9562.pdf` | rfc9562 |
 | [EV424-ENTRY-000195](https://ev424verify.com/?q=EV424-ENTRY-000195) | `NIST.IR.8628.pdf` | NIST.IR.8628 |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000192](https://ev424verify.com/?q=EV424-ENTRY-000192) | `EV424_XRP_Market_Data_Validation_Reference_EN_V1_1.pdf` | XRP Market Data Validation Reference |
 | [EV424-ENTRY-000191](https://ev424verify.com/?q=EV424-ENTRY-000191) | `EV424_Python_Z3_Cross_Verification_Report_EN_Final.pdf` | Python–Z3 cross verification report |
 | [EV424-ENTRY-000190](https://ev424verify.com/?q=EV424-ENTRY-000190) | `EV424_Goldbach_01-25_Final_EN_v1.1_20261119.pdf` | Goldbach finite re-verification |
-| [EV424-ENTRY-000189](https://ev424verify.com/?q=EV424-ENTRY-000189) | `EV424_Brain_Atlas_Demo_EN.pdf` | Brain Atlas Demo document passport |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 

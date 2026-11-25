@@ -2322,6 +2322,18 @@
       "result_rep_sha256": "ee33deab4495dc32b44f3718b167cb16dfd8b7e60d6f5e072151fa78b11e53f5",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000199",
+      "issued_kst": "2026-11-25T17:17:17+0900",
+      "month_id": "2026-11",
+      "url": "https://zenodo.org/records/24525577/files/EV424_CA40_Public_Verification_EN_V1_0.pdf?download=1",
+      "source_domain": "zenodo.org",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "ca55dddbf47f93308a671a7a076d4fee75b806779878ab871a14cfbc22a30268",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }
