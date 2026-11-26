@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000200",
+  "type": "doc_passport",
+  "source": "NIST.FIPS.180-4.pdf",
+  "source_label": "EV424",
+  "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf",
+  "issued_date": "2026-11-26T19:10:53+0900",
+  "fingerprint_sha256": "0455b406d89648d20cbde375561e19c245b9815e894164c2670772e3d54deb82",
+  "result_rep_sha256": "b71decfc242d11f55a464929e06950e00e36bf5dff79e5f905112be0ca3859a6",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       NIST.FIPS.180-4.pdf\nISSUED_DATE  2026-11-26T19:10:53+0900\nFINGERPRINT  0455b406d89648d20cbde375561e19c245b9815e894164c2670772e3d54deb82\nURL          https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=b71decfc242d11f55a464929e06950e00e36bf5dff79e5f905112be0ca3859a6\n\nAccuracy(4)=Truth(2)=Life(4)"
+}
