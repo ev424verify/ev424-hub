@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>파일 지문 대조법 · EV424</title><style>
+:root {
+  color-scheme:dark;
+  --bg:#0b1017;
+  --panel:#131c28;
+  --soft:#182c44;
+  --text:#eef3f9;
+  --sub:#afbed0;
+  --line:#344456;
+  --blue:#80bcff;
+  --affirmative:#74d8a6;
+  --affirmative-tint:#153027;
+  --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Consolas,monospace;
+  --sans:"Geist","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  font:100%/1.6 var(--sans);
+  color:var(--text);
+  background:var(--bg)
+}
+
+* {
+  box-sizing:border-box
+}
+
+body {
+  margin:0
+}
+
+a {
+  color:var(--blue);
+  text-underline-offset:.24em
+}
+
+a:hover {
+  text-decoration:underline
+}
+
+button,summary {
+  font:inherit
+}
+
+a:focus-visible,button:focus-visible,summary:focus-visible {
+  outline:3px solid #80bcff;
+  outline-offset:4px
+}
+
+.wrap {
+  max-width:1116px;
+  margin:auto;
+  padding:0 clamp(18px,4.9vw,68px)
+}
+
+.mast {
+  border-top:3px solid var(--blue);
+  border-bottom:1px solid var(--line);
+  background:var(--bg)
+}
+
+.mast .wrap {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  min-height:66px
+}
+
+.brand {
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  color:var(--text);
+  text-decoration:none;
+  font:750 1.45rem/1 var(--sans);
+  letter-spacing:-.065em;
+  min-height:44px
+}
+
+
+
+
+
+
+
+.language-switch {
+  font-size:.82rem;
+  color:var(--sub)
+}
+
+.skip {
+  position:absolute;
+  transform:translateY(-200%);
+  z-index:2
+}
+
+.skip:focus {
+  transform:none;
+  background:var(--soft);
+  padding:.5rem
+}
+
+h1,h2,h3,p {
+  margin:0
+}
+
+h1,h2,h3 {
+  word-break:keep-all;
+  overflow-wrap:anywhere
+}
+
+header.hero {
+  padding:clamp(26px,4.8vw,57px) 0 clamp(23px,3.5vw,40px)
+}
+
+.kicker {
+  display:flex;
+  align-items:center;
+  gap:.7rem;
+  color:var(--blue);
+  font:600 .79rem/1.6 var(--mono);
+  letter-spacing:.09em
+}
+
+.kicker:before {
+  content:"";
+  width:27px;
+  height:2px;
+  background:var(--blue)
+}
+
+h1 {
+  font-size:clamp(2.05rem,4.7vw,3.75rem);
+  font-weight:720;
+  line-height:1.17;
+  letter-spacing:-.065em;
+  margin:.52rem 0 .85rem
+}
+
+.hero-copy {
+  font-size:clamp(1rem,1.6vw,1.18rem);
+  line-height:1.7;
+  letter-spacing:-.028em;
+  max-width:48em;
+  color:var(--sub);
+  word-break:keep-all;
+  overflow-wrap:anywhere
+}
+
+.case {
+  border:1px solid var(--line);
+  border-radius:18px;
+  background:var(--panel);
+  padding:clamp(18px,3.2vw,36px)
+}
+
+.case-top {
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:8px 20px;
+  flex-wrap:wrap;
+  margin:0 0 .75rem
+}
+
+.id,.algorithm {
+  font:550 .8rem/1.5 var(--mono);
+  letter-spacing:.035em
+}
+
+.id {
+  color:var(--blue);
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  min-height:44px
+}
+
+.algorithm {
+  color:var(--sub)
+}
+
+.case h2 {
+  font-size:clamp(1.35rem,2.5vw,1.88rem);
+  line-height:1.4;
+  letter-spacing:-.04em
+}
+
+.case-note {
+  font-size:.97rem;
+  margin:.4rem 0 1.26rem;
+  color:var(--sub);
+  line-height:1.65
+}
+
+.digest-grid {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:14px
+}
+
+.digest {
+  background:var(--bg);
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:clamp(15px,2.1vw,23px);
+  min-width:0
+}
+
+.digest-head {
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap:2px 12px
+}
+
+.digest-head h3 {
+  font-size:1rem;
+  line-height:1.55;
+  letter-spacing:-.015em
+}
+
+.digest-head time {
+  font:normal .79rem/1.5 var(--mono);
+  color:var(--sub)
+}
+
+.digest-body {
+  display:flex;
+  align-items:center;
+  gap:clamp(12px,2vw,22px);
+  flex-wrap:wrap;
+  margin:1.1rem 0 1rem
+}
+
+.matrix {
+  display:flex;
+  flex-flow:column;
+  gap:1.5px;
+  flex:none;
+  background:#132031;
+  padding:5px;
+  border:1px solid #495e74;
+  border-radius:3px
+}
+
+.matrix span {
+  display:flex;
+  gap:1.5px
+}
+
+.matrix i {
+  width:3.8px;
+  height:3.8px;
+  background:#27394d
+}
+
+.matrix .on {
+  background:#e9f0fa
+}
+
+.digest-stat {
+  min-width:0
+}
+
+.result {
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  font:650 clamp(1.05rem,1.7vw,1.35rem)/1.4 var(--sans);
+  letter-spacing:-.025em;
+  color:var(--affirmative);
+  background:var(--affirmative-tint);
+  width:fit-content;
+  max-width:100%;
+  border-radius:5px;
+  padding:.12rem .48rem
+}
+
+.inspect .result {
+  background:#263446;
+  color:var(--text)
+}
+
+.dot {
+  width:7px;
+  height:7px;
+  background:currentColor;
+  border-radius:50%;
+  flex:none
+}
+
+.digest-key {
+  margin-top:.43rem;
+  color:var(--sub);
+  font:.9rem/1.6 var(--mono);
+  overflow-wrap:anywhere
+}
+
+.digest-key span {
+  padding:0 .23em
+}
+
+.fullhash {
+  border-top:1px solid var(--line);
+  margin:0
+}
+
+.fullhash summary {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  cursor:pointer;
+  list-style:none;
+  min-height:44px;
+  padding:.55rem 0 .1rem;
+  color:var(--blue);
+  font-size:.88rem
+}
+
+.fullhash summary::-webkit-details-marker {
+  display:none
+}
+
+.fullhash summary:after {
+  content:"+";
+  font:1.2rem/1 var(--mono);
+  color:var(--blue);
+  padding-inline:.2rem
+}
+
+.fullhash[open] summary:after {
+  content:"−"
+}
+
+.hash-full {
+  padding:.62rem 0 0
+}
+
+.hash-full code {
+  font:.91rem/1.65 var(--mono);
+  overflow-wrap:anywhere;
+  user-select:all
+}
+
+.copy {
+  display:block;
+  border:1px solid var(--line);
+  min-height:44px;
+  border-radius:5px;
+  color:var(--blue);
+  background:var(--soft);
+  cursor:pointer;
+  padding:.35rem .75rem;
+  margin:.65rem 0 0;
+  font-size:.85rem
+}
+
+.copy[hidden] {
+  display:none
+}
+
+.msg {
+  display:block;
+  color:var(--blue)
+}
+
+.legend {
+  font-size:.82rem;
+  line-height:1.6;
+  color:var(--sub);
+  margin:.75rem 0 0
+}
+
+.context {
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+  gap:clamp(18px,4.5vw,48px);
+  padding:clamp(22px,3.6vw,42px) 0;
+  border-bottom:1px solid var(--line)
+}
+
+.context h2 {
+  font-size:1.16rem;
+  line-height:1.55;
+  letter-spacing:-.035em;
+  margin-bottom:.42rem
+}
+
+.context p {
+  font-size:.98rem;
+  line-height:1.85;
+  color:var(--sub)
+}
+
+.evidence {
+  margin-top:.5rem;
+  display:flex;
+  gap:4px .9rem;
+  flex-wrap:wrap
+}
+
+.evidence a {
+  font-size:.88rem;
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  gap:.35em;
+  color:var(--blue)
+}
+
+.evidence a:after {
+  content:"↗";
+  text-decoration:none;
+  display:inline-block
+}
+
+.foot {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding-block:18px 32px;
+  flex-wrap:wrap
+}
+
+.foot span {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  font:.75rem/1.6 var(--mono);
+  letter-spacing:.08em;
+  color:var(--sub)
+}
+
+.foot a {
+  min-height:44px;
+  display:inline-flex;
+  align-items:center;
+  color:var(--blue);
+  font-size:.87rem
+}
+
+@media(max-width:700px) {
+  .digest-grid,.context {
+    grid-template-columns:minmax(0,1fr)
+  }
+  .context {
+    gap:0
+  }
+  .context article+article {
+    border-top:1px solid var(--line);
+    margin-top:14px;
+    padding-top:18px
+  }
+  .case-top {
+    margin-bottom:.25rem
+  }
+  .algorithm {
+    display:none
+  }
+  .case {
+    border-radius:12px
+  }
+  .mast .wrap {
+    min-height:56px
+  }
+  .legend {
+    margin-top:.85rem
+  }
+  .digest-body {
+    margin:.9rem 0
+  }
+  .foot {
+    align-items:baseline
+  }
+}
+
+@media(max-width:375px) {
+  .wrap {
+    padding-inline:14px
+  }
+  .case {
+    padding:14px
+  }
+  .digest {
+    padding:13px
+  }
+  .digest-body {
+    gap:10px
+  }
+  .digest-key {
+    font-size:.78rem
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  * {
+    scroll-behavior:auto
+  }
+}
+
+@media print {
+  :root {
+    color-scheme:light;
+    --bg:#fff;
+    --panel:#fff;
+    --soft:#fff;
+    --text:#172c46;
+    --line:#c1cbda;
+    --sub:#364657;
+    --blue:#1454a0;
+    --affirmative:#126342;
+    --affirmative-tint:#e7f4ed;
+  }
+  .issue .result,.inspect .result { background:#fff; color:#222; }
+  .matrix { print-color-adjust:exact; }
+
+  .mast,.foot,.copy {
+    display:none!important
+  }
+  .wrap {
+    max-width:none;
+    padding:0
+  }
+  .case,.digest,.digest.inspect,body,.context {
+    background:white;
+    color:var(--text)
+  }
+  .case {
+    border-color:#333
+  }
+  .digest,.context {
+    break-inside:avoid
+  }
+  .result,.inspect .result,.id,.hero-copy,.case-note,.legend,.context p,.fullhash summary,.digest-key,.digest-head time,.kicker {
+    color:#222
+  }
+}
+
+.record-json {
+  margin: 0 0 2rem;
+  border-block: 1px solid var(--line);
+}
+.record-json summary {
+  min-height: 44px;
+  padding: .8rem .25rem;
+  color: var(--blue);
+  cursor: pointer;
+  font-weight: 600;
+}
+.record-json p { color: var(--sub); }
+.record-json pre {
+  margin: .7rem 0 1.3rem;
+  padding: .9rem;
+  border-radius: .5rem;
+  background: var(--panel);
+  color: var(--text);
+  font: .875rem/1.6 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.original-title {
+  margin-top: .25rem;
+  color: var(--sub);
+  overflow-wrap: anywhere;
+}
+
+.language-switch { display: flex; flex-wrap: wrap; gap: .25rem .6rem; align-items: center; }
+.language-switch a, .language-switch [aria-current] { display: inline-flex; min-height: 44px; align-items: center; padding-inline: .35rem; }
+.language-switch [aria-current] { color: var(--text); font-weight: 650; }
+.result { overflow-wrap: anywhere; }
+.mast .wrap { flex-wrap: wrap; }
+.record-actions { margin: 1rem 0 .5rem; }
+.record-actions a { display: inline-flex; min-height: 44px; align-items: center; }
+</style>
+<link rel="stylesheet" href="/ev424-wordmark.css"><link rel="alternate" hreflang="en" href="https://ev424verify.com/sha256-fingerprint.html"><link rel="alternate" hreflang="ko" href="https://ev424verify.com/sha256-fingerprint-ko.html"><link rel="canonical" href="https://ev424verify.com/sha256-fingerprint-ko.html"><link rel="alternate" type="application/json" href="/public_data/summaries/EV424-ENTRY-000006.json" title="EV424-ENTRY-000006 evidence summary"><meta name="description" content="NIST SP 800-228의 발급 당시 파일 지문과 후속 점검 지문을 대조하고 영수증, 재검증 이력, 발행처 공지를 확인합니다."></head><body>
+<a class="skip" href="#main">본문으로 이동</a>
+<div class="mast ev424-mast"><div class="wrap"><a class="ev424-home-link" href="/" aria-label="EV424 Verification Kernel 홈"><span class="brandidentity">──── <span class="branddot" aria-hidden="true">●</span> ────    EV424  Verification Kernel</span></a><nav class="language-switch" aria-label="언어"><a lang="en" hreflang="en" href="/sha256-fingerprint.html">English</a><span lang="ko" aria-current="page">한국어</span></nav></div></div>
+<main class="wrap" id="main"><header class="hero"><p class="kicker" lang="en">CORE TECHNOLOGY / SHA-256</p><h1>파일이 달라졌는지<br>어떻게 확인할까?</h1><p class="hero-copy">EV424는 공식 주소에서 받은 파일의 바이트로 SHA-256 지문을 계산합니다. 다음 점검에서 받은 파일의 지문을 발급 당시 값과 대조합니다.</p></header>
+<section class="case" aria-labelledby="document-title"><div class="case-top"><a class="id" href="https://ev424verify.com/?q=EV424-ENTRY-000006" aria-label="EV424-ENTRY-000006 공개 영수증 열기">EV424-ENTRY-000006 ↗</a><span class="algorithm">PDF · SHA-256</span></div><h2 id="document-title">NIST SP 800-228 · 클라우드 네이티브 시스템의 API 보호 지침</h2><p class="original-title" lang="en">Guidelines for API Protection for Cloud-Native Systems</p><p class="case-note">같은 구판 주소에서 받은 PDF를 두 시점에 대조한 기록입니다.</p>
+<div class="digest-grid"><article class="digest issue">
+<div class="digest-head"><h3>발급 당시 PDF</h3><time datetime="2026-02-01">2026-02-01</time></div>
+<div class="digest-body"><div class="matrix" aria-hidden="true"><span><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span>
+<span><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span>
+<span><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>
+<span><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i></span>
+<span><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span>
+<span><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i></span>
+<span><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span>
+<span><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span>
+<span><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i></span>
+<span><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+<span><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i></span>
+<span><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i></span>
+<span><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span>
+<span><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>
+<span><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span>
+<span><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i></span></div>
+<div class="digest-stat"><span class="result"><span class="dot" aria-hidden="true"></span>PASS · 지문 일치</span><p class="digest-key">9b018dd8<span>…</span>0e77fd51</p></div></div>
+<details class="fullhash"><summary>SHA-256 전체 값</summary><div class="hash-full"><code>9b018dd8b0cf21292898430681589d2263d6a74cb8d2dae1a1dea9bf0e77fd51</code><button type="button" class="copy" hidden>전체 값 복사</button><small class="msg" role="status"></small></div></details>
+</article><article class="digest inspect">
+<div class="digest-head"><h3>재검증 때 받은 PDF</h3><time datetime="2026-06-14">2026-06-14</time></div>
+<div class="digest-body"><div class="matrix" aria-hidden="true"><span><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i></span>
+<span><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i></span>
+<span><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span>
+<span><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i></span>
+<span><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+<span><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i></span>
+<span><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i></span>
+<span><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i></span>
+<span><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span>
+<span><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i></span>
+<span><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i></span>
+<span><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+<span><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span>
+<span><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+<span><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span>
+<span><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i></span></div>
+<div class="digest-stat"><span class="result"><span class="dot" aria-hidden="true"></span>FAIL · 지문 불일치</span><p class="digest-key">c553a071<span>…</span>ea907fb4</p></div></div>
+<details class="fullhash"><summary>SHA-256 전체 값</summary><div class="hash-full"><code>c553a071cbc7535d586c9cdbafb41ec6ddf79594043ae51c86e07a7cea907fb4</code><button type="button" class="copy" hidden>전체 값 복사</button><small class="msg" role="status"></small></div></details>
+</article></div>
+<p class="legend">각 그림은 지문의 256비트를 왼쪽 위부터 행 순서대로 나타냅니다. 밝은 칸은 1, 어두운 칸은 0입니다. PDF 파일에서 바뀐 위치와 양을 알려면 파일을 별도로 비교해야 합니다.</p>
+</section>
+<section class="context" aria-label="결과의 이유와 발행처 근거"><article><h2>왜 재검증에서 FAIL이 나왔을까?</h2><p>6월 14일에 받은 PDF의 지문이 2월 1일 발급 당시 값과 달랐습니다. 이 여권의 정기 점검은 종료됐습니다. 발급 기록과 그 이후 재검증 이력은 아래 근거에서 확인할 수 있습니다.</p><div class="evidence"><a href="https://ev424verify.com/public_data/entries/EV424-ENTRY-000006.json">최초 영수증 JSON</a><a href="https://ev424verify.com/public_data/revalidation/EV424-ENTRY-000006.json">재검증 이력 JSON</a></div></article><article><h2>발행처가 안내한 개정판</h2><p>NIST는 3월 13일 기존 판을 철회하고 부록 D와 E를 추가한 개정판을 안내했습니다. 6월 지문은 구판 주소에서 받은 파일의 값입니다. 이 기록에서는 구판 주소의 정확한 파일 교체 시각과 개정판 PDF 자체의 지문이 미확인입니다.</p><div class="evidence"><a href="https://csrc.nist.gov/pubs/sp/800/228/final">NIST 철회 안내</a><a href="https://csrc.nist.gov/pubs/sp/800/228/upd1/final">NIST 공식 개정판</a></div></article></section>
+<p class="record-actions"><a href="/public_data/summaries/EV424-ENTRY-000006.json">검사와 개정 이력 JSON 열기</a></p><details class="record-json">
+  <summary>같은 기록을 JSON으로 읽기</summary>
+  <p>최초 영수증, 재검증 이력과 NIST 공지에서 확인한 요약입니다. 여기에 발급 당시 기록과 점검을 종료한 재검증을 담았습니다. 그 사이의 점검은 전체 재검증 이력에서 확인할 수 있습니다.</p>
+  <pre aria-label="000006번의 구조화된 요약">{
+  "summary_kind": "evidence_summary",
+  "schema_version": "1.0",
+  "entry_id": "EV424-ENTRY-000006",
+  "entry_url": "https://ev424verify.com/?q=EV424-ENTRY-000006",
+  "document": {
+    "edition": "NIST SP 800-228 (original release)",
+    "original_title_en": "Guidelines for API Protection for Cloud-Native Systems",
+    "display_title_ko": "클라우드 네이티브 시스템의 API 보호 지침"
+  },
+  "verification_events": [
+    {
+      "stage": "issuance",
+      "date_kst": "2026-02-01",
+      "scope": "PDF byte identity",
+      "result": "PASS",
+      "reason": "redownload_digest_matched",
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-228.pdf",
+      "fingerprint": {
+        "role": "original_pdf_at_issuance",
+        "algorithm": "SHA-256",
+        "value": "9b018dd8b0cf21292898430681589d2263d6a74cb8d2dae1a1dea9bf0e77fd51"
+      },
+      "evidence_url": "https://ev424verify.com/public_data/entries/EV424-ENTRY-000006.json"
+    },
+    {
+      "stage": "revalidation",
+      "date_kst": "2026-06-14",
+      "scope": "PDF byte identity",
+      "result": "FAIL",
+      "reason": "retrieved_digest_differed_from_issuance_digest",
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-228.pdf",
+      "fingerprint": {
+        "role": "pdf_retrieved_from_original_url_at_revalidation",
+        "algorithm": "SHA-256",
+        "value": "c553a071cbc7535d586c9cdbafb41ec6ddf79594043ae51c86e07a7cea907fb4"
+      },
+      "evidence_url": "https://ev424verify.com/public_data/revalidation/EV424-ENTRY-000006.json",
+      "expected_fingerprint_role": "original_pdf_at_issuance",
+      "recurring_checks": "closed"
+    }
+  ],
+  "publisher_notice": {
+    "publisher": "NIST",
+    "date": "2026-03-13",
+    "relation": "original_edition_superseded",
+    "update": "Appendices D and E were added.",
+    "withdrawal_notice_url": "https://csrc.nist.gov/pubs/sp/800/228/final",
+    "updated_edition_url": "https://csrc.nist.gov/pubs/sp/800/228/upd1/final"
+  },
+  "unknown_in_this_record": [
+    "original_url_file_replacement_time",
+    "updated_edition_pdf_sha256"
+  ],
+  "event_selection": "issuance_and_closing_revalidation",
+  "evidence_documents": [
+    {
+      "url": "https://ev424verify.com/public_data/entries/EV424-ENTRY-000006.json",
+      "bytes": 1359,
+      "sha256": "bc04bbf841c3c8bd2809a2f580a8ee546cd4361f6cb3ff1692741062f92e1e6c"
+    },
+    {
+      "url": "https://ev424verify.com/public_data/revalidation/EV424-ENTRY-000006.json",
+      "bytes": 6644,
+      "sha256": "4d0186e59d94eb3274a766d1f3bec13a4fd8cb114ac984c361b829bf4a0fa857"
+    }
+  ]
+}</pre>
+</details>
+<script type="application/json" id="ev424-entry-summary">
+{
+  "summary_kind": "evidence_summary",
+  "schema_version": "1.0",
+  "entry_id": "EV424-ENTRY-000006",
+  "entry_url": "https://ev424verify.com/?q=EV424-ENTRY-000006",
+  "document": {
+    "edition": "NIST SP 800-228 (original release)",
+    "original_title_en": "Guidelines for API Protection for Cloud-Native Systems",
+    "display_title_ko": "클라우드 네이티브 시스템의 API 보호 지침"
+  },
+  "verification_events": [
+    {
+      "stage": "issuance",
+      "date_kst": "2026-02-01",
+      "scope": "PDF byte identity",
+      "result": "PASS",
+      "reason": "redownload_digest_matched",
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-228.pdf",
+      "fingerprint": {
+        "role": "original_pdf_at_issuance",
+        "algorithm": "SHA-256",
+        "value": "9b018dd8b0cf21292898430681589d2263d6a74cb8d2dae1a1dea9bf0e77fd51"
+      },
+      "evidence_url": "https://ev424verify.com/public_data/entries/EV424-ENTRY-000006.json"
+    },
+    {
+      "stage": "revalidation",
+      "date_kst": "2026-06-14",
+      "scope": "PDF byte identity",
+      "result": "FAIL",
+      "reason": "retrieved_digest_differed_from_issuance_digest",
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-228.pdf",
+      "fingerprint": {
+        "role": "pdf_retrieved_from_original_url_at_revalidation",
+        "algorithm": "SHA-256",
+        "value": "c553a071cbc7535d586c9cdbafb41ec6ddf79594043ae51c86e07a7cea907fb4"
+      },
+      "evidence_url": "https://ev424verify.com/public_data/revalidation/EV424-ENTRY-000006.json",
+      "expected_fingerprint_role": "original_pdf_at_issuance",
+      "recurring_checks": "closed"
+    }
+  ],
+  "publisher_notice": {
+    "publisher": "NIST",
+    "date": "2026-03-13",
+    "relation": "original_edition_superseded",
+    "update": "Appendices D and E were added.",
+    "withdrawal_notice_url": "https://csrc.nist.gov/pubs/sp/800/228/final",
+    "updated_edition_url": "https://csrc.nist.gov/pubs/sp/800/228/upd1/final"
+  },
+  "unknown_in_this_record": [
+    "original_url_file_replacement_time",
+    "updated_edition_pdf_sha256"
+  ],
+  "event_selection": "issuance_and_closing_revalidation",
+  "evidence_documents": [
+    {
+      "url": "https://ev424verify.com/public_data/entries/EV424-ENTRY-000006.json",
+      "bytes": 1359,
+      "sha256": "bc04bbf841c3c8bd2809a2f580a8ee546cd4361f6cb3ff1692741062f92e1e6c"
+    },
+    {
+      "url": "https://ev424verify.com/public_data/revalidation/EV424-ENTRY-000006.json",
+      "bytes": 6644,
+      "sha256": "4d0186e59d94eb3274a766d1f3bec13a4fd8cb114ac984c361b829bf4a0fa857"
+    }
+  ]
+}
+</script>
+<footer class="foot"><span>Accuracy(4)=Truth(2)=Life(4)</span><a href="https://ev424verify.com/public_data/">공개 기록물 목록 열기 ↗</a></footer></main>
+<script>document.querySelectorAll(".copy").forEach(button=>{
+  button.hidden=false;
+  button.addEventListener("click",async()=>{
+    const group=button.parentElement;
+    const hash=group.querySelector("code");
+    const feedback=group.querySelector(".msg");
+    try{
+      await navigator.clipboard.writeText(hash.textContent);
+      feedback.textContent="64자리를 복사했습니다.";
+    }catch{
+      const range=document.createRange();
+      range.selectNodeContents(hash);
+      const selection=window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      feedback.textContent="64자리를 선택했습니다. 기기의 복사 기능을 이용하세요.";
+    }
+  });
+});</script></body></html>

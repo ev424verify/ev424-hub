@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Find EV424 public evidence records by document title, entry ID or SHA-256 fingerprint.">
+  <meta name="ev424-input-revision" content="$revision">
+  <link rel="alternate" type="application/json" href="/public_data/discovery.json">
+  <link rel="canonical" href="https://ev424verify.com/public_data/">
+  <title>EV424 · Public evidence index</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --canvas: #0b1017;
+      --surface: #131c28;
+      --text: #eef3f9;
+      --muted: #afbed0;
+      --line: #344456;
+      --action: #80bcff;
+      --primary: #296cd2;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; background: var(--canvas); color: var(--text); font: 1rem/1.55 "Inter", system-ui, sans-serif; }
+    main, .brand { max-width: 68rem; margin: 0 auto; padding: 1rem clamp(1rem, 4vw, 3rem); }
+    header { border-bottom: 1px solid var(--line); }
+    .brand, .controls, nav, form, .index-info { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1rem; }
+    a { color: var(--action); text-underline-offset: .2em; }
+    a, button, summary { display: inline-flex; align-items: center; justify-content: flex-start; min-height: 44px; min-width: 44px; }
+    .brand a { font-weight: 750; }
+    a:hover { color: #b4d8ff; }
+    form button { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+    form button:hover { background: #2464c6; border-color: #b4d8ff; }
+    .controls button:hover { background: #1c3049; border-color: #678cb8; }
+    input::placeholder { color: #a5b5c9; opacity: 1; }
+    button, input { font: inherit; }
+    button { border: 1px solid #7186a0; cursor: pointer; border-radius: .4rem; padding: .45rem .8rem; background: var(--surface); color: var(--action); }
+    input { min-width: 0; width: 100%; padding: .68em .8em; color: inherit; background: var(--canvas); border: 1px solid #75879b; border-radius: .45rem; }
+    form { gap: .55rem; margin: 1rem 0 .4rem; }
+    form label { font-weight: 640; width: 100%; }
+    form input { flex: 1 1 15rem; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.12; margin: 1.7rem 0 .5rem; }
+    p { margin: .3rem 0 .9rem; }
+    .lede, small, .id, .translated { color: var(--muted); }
+    .id { font: .83rem/1.5 "IBM Plex Mono", monospace; letter-spacing: .02em; }
+    ul { list-style: none; margin: 1.2rem 0; padding: 0; }
+    li { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: .35rem 1rem; border-top: 1px solid var(--line); padding: .95rem 0; }
+    li > div { flex: 1 1 21rem; min-width: 0; }
+    li h2 { font-size: 1.08rem; line-height: 1.4; margin: .2rem 0; font-weight: 630; overflow-wrap: anywhere; }
+    .translated, .source { display: none; }
+    #entries[data-titles="ko"] .has-translation .primary-title { display: none; }
+    #entries[data-titles="ko"] .translated { display: inline; color: inherit; }
+    #entries[data-searching="true"] .source { display: inline-flex; }
+    .match { color: var(--text); overflow-wrap: anywhere; }
+    #result { font-weight: 650; color: var(--text); }
+    li nav a:first-child { color: var(--action); background: #1c3049; border-radius: .3rem; padding-inline: .65rem; }
+    li nav a:first-child:hover { background: #243f61; }
+    details { margin: .55rem 0; }
+    summary { color: var(--action); display: list-item; cursor: pointer; padding: .55rem 0; }
+    :focus-visible { outline: 3px solid #a2d0ff; outline-offset: 3px; }
+    .brand span, .index-info, .foot { color: var(--muted); }
+    @media(max-width: 38rem) {
+      li > div { flex-basis: 100%; }
+      li h2, nav { max-width: 100%; }
+      form button { width: auto; }
+    }
+  h1 { overflow-wrap: anywhere; }
+</style>
+<link rel="stylesheet" href="/ev424-wordmark.css">
+</head>
+<body>
+  <header class="ev424-mast"><div class="brand"><a class="ev424-home-link" href="/" aria-label="EV424 Verification Kernel home"><span class="brandidentity">──── <span class="branddot" aria-hidden="true">●</span> ────    EV424  Verification Kernel</span></a><span>Public records</span></div></header>
+  <main>
+    <h1>Public evidence index</h1>
+    <p class="lede">Find a document and open its receipt. File fingerprints identify the bytes recorded at a particular check.</p>
+    <form id="search" method="get" action="/public_data/">
+      <label for="q">Document title, filename, entry ID or SHA-256</label>
+      <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. NIST SP 800-228">
+      <button type="submit">Search</button>
+    </form>
+    <div class="controls"><a href="/public_data/discovery.json">Machine-readable index (JSON)</a><a href="/public_data/weekly/index.json">Weekly records</a><a href="/">Back to verification</a></div>
+    <details><summary>About this index</summary>
+      <p>Titles are shown as plain text for browser translation. Descriptive labels are marked when the publisher title is unconfirmed. Open shows the EV424 record, JSON opens its issuance data, and Source leads to the publisher. A search match locates a record.</p>
+      <p>Initial title review: 195 records inspected; 162 filename-based labels replaced. Current publisher titles unconfirmed: $unconfirmed. This snapshot lists $count public entries across $months months. EV424-ENTRY-000014 is a reserved slot. EV424-ENTRY-000015 was a demonstration reference. For a correction, contact <a href="mailto:ev424.verify@gmail.com">EV424</a>.</p>
+      <nav><a href="/public_data/toc.json">Monthly index</a><a href="/public_data/catalog.json">Original catalog</a><a id="reload" href="/public_data/">Reload</a></nav>
+    </details>
+    <p id="result" role="status" aria-live="polite">$count public records</p>
+    <p id="source-catalog" hidden><a href="/public_data/catalog.json">Inspect the source catalog</a></p>
+    <noscript><p>All records are listed below. Use your browser’s Find command for a title or ID, or open the JSON index for fingerprints.</p></noscript>
+    <ul id="entries">$rows</ul>
+  </main>
+  <script src="/public_data/discovery-search.js" defer></script>
+</body>
+</html>

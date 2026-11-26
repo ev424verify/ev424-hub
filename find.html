@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>EV424 · Public verification records</title>
+  <meta name="description" content="Find a public verification receipt, compare a file fingerprint and inspect the original evidence.">
+  <link rel="alternate" type="application/json" title="Public document discovery index" href="/public_data/discovery.json">
+  <style>
+    :root {
+      color-scheme: dark;
+      --canvas: #0b1017;
+      --panel: #131c28;
+      --line: #344456;
+      --text: #eef3f9;
+      --muted: #afbed0;
+      --action: #80bcff;
+      --primary: #296cd2;
+      font: 100%/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--text); overflow-wrap: anywhere; }
+    [hidden] { display: none !important; }
+    .frame { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+    a { color: var(--action); text-underline-offset: .18em; text-decoration-thickness: .08em; }
+    a:hover { color: #b4d8ff; text-decoration-thickness: .13em; }
+    :focus-visible { outline: 3px solid #a2d0ff; outline-offset: 3px; }
+    .skip { position: absolute; top: 0; left: .5rem; transform: translateY(-140%); z-index: 1; }
+    .skip:focus { transform: none; background: var(--canvas); padding: .6rem; }
+    header .frame { padding-block: .45rem; }
+    main { padding-block: clamp(1rem, 4vw, 3.5rem) clamp(1.5rem, 4vw, 3rem); }
+    h1, h2, h3 { margin: 0; line-height: 1.16; }
+    h1 { font-size: clamp(1.75rem, 4.5vw, 3.5rem); letter-spacing: -.045em; }
+    h2 { font-size: clamp(1.22rem, 2.5vw, 1.65rem); letter-spacing: -.025em; }
+    h3 { font-size: 1rem; }
+    .intro { color: var(--muted); margin: .35rem 0 clamp(.85rem, 2.5vw, 1.75rem); max-width: 64ch; }
+    .paths { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+    .panel, .result { background: var(--panel); border: 1px solid var(--line); border-radius: .8rem; padding: clamp(.95rem, 2.6vw, 1.6rem); }
+    .panel h2 { margin-bottom: 1rem; }
+    .title-search, button, input[type=file]::file-selector-button {
+      border: 0; border-radius: .4rem; min-height: 44px; font: inherit; font-weight: 670; cursor: pointer;
+    }
+    .title-search { display: flex; justify-content: space-between; align-items: center; gap: .65rem; padding: .65rem .9rem;
+      background: #74d8a6; color: #092619; text-decoration: none; }
+    .title-search:hover { background: #91e3b9; color: #092619; }
+    .resource-links, .links, footer nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; }
+    a.action, .resource-links a, .links a, footer a, .example {
+      display: inline-flex; min-height: 44px; align-items: center;
+    }
+    form { margin-top: 1.05rem; }
+    form label, summary { font-weight: 650; }
+    .row { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .45rem; margin: .3rem 0 .15rem; }
+    .row input { padding: .55rem .6rem; width: 100%; min-width: 0; min-height: 44px; border: 1px solid #75879b; border-radius: .4rem; background: var(--canvas); color: var(--text); font: inherit; }
+    input::placeholder { color: #a5b5c9; opacity: 1; }
+    button, input[type=file]::file-selector-button { padding: .55rem .85rem; background: var(--primary); color: white; }
+    button:hover, input[type=file]::file-selector-button:hover { background: #2464c6; }
+    .lookup details { border-top: 1px solid var(--line); }
+    summary { min-height: 44px; padding-block: .65rem; cursor: pointer; color: var(--action); }
+    input[type=file] { max-width: 100%; min-height: 44px; font: inherit; }
+    .note { color: var(--muted); margin: .2rem 0 .65rem; }
+    .resource-group + .resource-group { margin-top: .65rem; padding-top: .75rem; border-top: 1px solid var(--line); }
+    .resource-links { gap: 0 1.15rem; }
+    .result { margin-bottom: 1rem; }
+    .result p, .result li { max-width: 80ch; }
+    .result h3 { margin-top: 1.25rem; }
+    .result ul { padding-inline-start: 1.35rem; }
+    .result li { margin-block: .35rem; }
+    .rx { display: block; white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-word;
+      font: .9rem/1.55 "IBM Plex Mono", ui-monospace, Consolas, monospace; padding: .85rem 1rem;
+      border: 1px solid var(--line); border-radius: .4rem; background: var(--canvas); color: var(--text); }
+    #resultTitle { font-weight: 600; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); padding-block: 1rem; }
+    footer .frame { display: grid; gap: .45rem; }
+    footer small { color: var(--muted); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+    @media (max-width: 45rem) {
+      header .frame { padding-block: .15rem; }
+      .paths { grid-template-columns: minmax(0,1fr); gap: .7rem; }
+      .panel h2 { margin-bottom: .65rem; }
+      form { margin-top: .7rem; }
+    }
+    @media (max-width: 22rem) {
+      .frame { width: calc(100% - 1.25rem); }
+      main { padding-top: .65rem; }
+      .intro { margin-bottom: .65rem; }
+      .panel { padding: .8rem; }
+      .row { gap: .35rem; }
+      .row input, .row button { font-size: .94rem; }
+      .resource-links { gap: 0 .8rem; }
+    }
+  
+header .frame{display:flex;align-items:center;justify-content:space-between;gap:.75rem}header .ev424-home-link{width:auto!important}header a{white-space:normal}
+.landing{max-width:57rem}.landing h1{font-size:clamp(1.8rem,4vw,3.55rem);max-width:24ch;line-height:1.18}.case{border-top:3px solid #80bcff;background:#131c28;padding:clamp(1rem,3vw,2rem);border-radius:.6rem;margin:1.4rem 0}.case h2{color:#eef3f9}.steps,.uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.steps{list-style:none;padding:0}.steps li{border-left:2px solid #47617d;padding:.4rem .7rem}.steps strong,.steps span,.uses strong{display:block}.steps span,.uses p{color:var(--muted)}.steps code{font-size:.84rem}.case a,.landing>a,.kernel{display:inline-flex;align-items:center;min-height:44px}.uses{grid-template-columns:repeat(2,minmax(0,1fr))}.uses p{margin:.4rem 0}.kernel{background:#80bcff;color:#18212b!important;padding:.6rem .85rem;border-radius:.4rem;font-weight:750;text-decoration:none}
+body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing,main:has(#result:not([hidden])) .workspace{display:none}
+#resultTag{overflow-wrap:anywhere}#result .digests{margin-top:1rem}#result code{overflow-wrap:anywhere}
+@media(max-width:650px){header .frame{flex-wrap:wrap}header .ev424-home-link{justify-content:flex-start}.steps{grid-template-columns:1fr;gap:.35rem}.case{margin:.8rem 0}.uses{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="/ev424-wordmark.css">
+  <noscript><style>.lookup form, .lookup details { display: none; }</style></noscript>
+<style>.original-receipt{margin:.65rem 0}.original-receipt>summary{display:flex;gap:.7rem;align-items:center;min-height:48px;padding:.6rem .85rem;color:#a2ebc7;border:1px solid #63ae8b;background:#132c25;border-radius:.4rem;cursor:pointer}.original-receipt>summary::-webkit-details-marker{display:none}.original-receipt>summary::before{content:"";width:.85rem;height:1.1rem;border:1.5px solid currentColor;border-radius:2px;background:repeating-linear-gradient(to bottom,transparent 0 3px,currentColor 3px 4px) center/55% 50% no-repeat}.original-receipt>summary::after{content:"＋";margin-left:auto}.original-receipt[open]>summary::after{content:"−"}</style></head>
+<body class="find">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="ev424-mast"><div class="frame">
+    <a class="ev424-home-link" href="/" aria-label="EV424 Verification Kernel home"><span class="brandidentity" translate="no">──── <span class="branddot" aria-hidden="true">●</span> ────    EV424  Verification Kernel</span></a>
+  <a href="/find.html">Find &amp; run</a></div></header>
+  <main id="main" class="frame">
+<section class="landing"><h1>Check an official file against the recorded original. Revisit the evidence.</h1><article class="case"><h2>NIST SP 800-228 · Receipt 000006</h2><ol class="steps"><li><strong>Official document</strong><span>NIST guidelines for protecting cloud APIs</span></li><li><strong>Fingerprint comparison</strong><code translate="no">2026-02-01 · 9b018dd8b0…</code><br><code translate="no">2026-06-14 · c553a071cb…</code></li><li><strong>Verification receipt</strong><span>PASS at issuance. FAIL on recheck: the PDF bytes changed.</span></li></ol><a href="/?q=EV424-ENTRY-000006">Read the receipt and its evidence →</a></article><a href="/find.html">Find a document or run a check →</a><h2>Possible uses</h2><div class="uses"><p><strong>Research</strong><span>Compare a shared paper with its recorded edition.</span></p><p><strong>Finance</strong><span>Compare an earnings release with the filed copy.</span></p><p><strong>Medicine</strong><span>Check which edition of a published guideline was circulated.</span></p><p><strong>Sports</strong><span>Compare a tournament rulebook with the recorded copy.</span></p></div></section>    <p role="status" class="sr-only" id="feedback" aria-live="polite" lang="en"></p>
+    <section id="result" class="result" aria-labelledby="resultTag" lang="en" hidden>
+      <h2 id="resultTag" tabindex="-1"></h2>
+      <p id="resultTitle"></p>
+      <div id="context"></div>
+      <div id="resultBody"></div>
+      <div id="resultExtra"></div>
+    </section>
+    <section class="workspace"><h1>Find &amp; run</h1>        <div class="resource-group" style="margin:.8rem 0 1.2rem">
+          <h3>Linux kernel</h3>
+          <div class="resource-links">
+            <a href="https://github.com/ev424verify/ev424-hub/blob/main/INSTALL.md">Installation guide</a>
+            <a class="kernel" href="/download/EV424_PUBLIC_LINUX_DISTRIBUTION_V3.tar.gz" download>Download kernel (.tar.gz)</a>
+          </div>
+        </div>
+<div class="paths">
+      <section class="panel lookup" aria-labelledby="reader">
+        <h2 id="reader">Documents &amp; receipts</h2>
+        <a class="title-search" href="/public_data/"><span>Find by document title</span><span aria-hidden="true">→</span></a>
+        <form id="lookupForm" action="/" method="get">
+          <label for="q">Record ID or full SHA-256 hash</label>
+          <div class="row">
+            <input id="q" name="q" placeholder="EV424-ENTRY-000006" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+            <button id="checkBtn" type="submit">Look up</button>
+          </div>
+        </form>
+        <a class="example" href="/public_data/entries/EV424-ENTRY-000006.json" data-receipt-href="/?q=EV424-ENTRY-000006">NIST issuance receipt (JSON) · 000006</a>
+        <details>
+          <summary>Compare a file on this device</summary>
+          <p class="note" id="localHelp">Your browser calculates the file’s SHA-256 and compares it with the public index. Your file, its name and its fingerprint stay on this device.</p>
+          <label class="sr-only" for="localFile">Choose a file to compare</label>
+          <input type="file" id="localFile" aria-describedby="localHelp">
+        </details>
+        <noscript><p>Open the document catalog above to read public records. ID lookup and on-device file comparison require JavaScript.</p></noscript>
+      </section>
+      <section class="panel" aria-labelledby="technical">
+        <h2 id="technical">Developer resources</h2>
+        <div class="resource-group">
+          <h3>Public data</h3>
+          <div class="resource-links">
+            <a href="/public_data/discovery.json">Discovery index JSON</a>
+            <a href="/public_data/catalog.json">Issuance catalog JSON</a>
+            <a href="/public_data/summaries/EV424-ENTRY-000006.json">NIST example summary JSON</a>
+          </div>
+        </div>
+        <div class="resource-group">
+          <h3>Verification methods</h3>
+          <div class="resource-links">
+            <a href="/sha256-fingerprint.html">Core Technology · SHA-256</a>
+            <a href="/verification-mode.html">Verification Mode</a>
+          </div>
+        </div>
+        <div class="resource-group">
+          <h3>Policies &amp; whitepaper</h3>
+          <div class="resource-links">
+            <a href="/evidence-policy.html">Evidence Policy</a>
+            <a href="/whitepaper.html">Whitepaper and policy text</a>
+          </div>
+        </div>
+      </section>
+    </div>
+</section>
+  </main>
+  <footer><div class="frame">
+    <nav aria-label="Other public resources">
+      <a href="/public_docs/index_v2.html">Public guides</a>
+      <a href="/video/">Video passports</a>
+    </nav>
+    <div class="links">
+      <a href="mailto:ev424.verify@gmail.com">Email EV424</a>
+      <a href="https://github.com/ev424verify/ev424-hub">GitHub repository</a>
+      <a href="https://www.linkedin.com/in/wonseo-lee-b465b73a6">LinkedIn</a>
+    </div>
+    <small lang="en">Accuracy(4)=Truth(2)=Life(4)</small>
+  </div></footer>
+  <script>
+  (() => {
+    "use strict";
+    const form = document.getElementById("lookupForm");
+    const input = document.getElementById("q");
+    const localFile = document.getElementById("localFile");
+    const result = document.getElementById("result");
+    const tag = document.getElementById("resultTag");
+    const title = document.getElementById("resultTitle");
+    const context = document.getElementById("context");
+    const body = document.getElementById("resultBody");
+    const historyPanel = document.getElementById("resultExtra");
+    const feedback = document.getElementById("feedback");
+    const entryPattern = /^EV424-ENTRY-\d{6}$/i;
+    const hashPattern = /^[0-9a-f]{64}$/i;
+    const hashLabels = {
+      issuance_pdf: "PDF recorded at issuance",
+      issuance_result: "Issuance result fingerprint",
+      revalidation_pdf: "PDF observed at revalidation",
+      entry_json: "Public entry JSON bytes",
+      legacy_lookup: "Legacy catalog lookup digest",
+      catalog_result: "Result digest listed by the issuance catalog"
+    };
+    let activeRequest = 0;
+
+    function element(name, text) {
+      const node = document.createElement(name);
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
+
+    function link(label, href) {
+      const url = new URL(href, location.origin);
+      if (!["https:", "http:"].includes(url.protocol)) throw new Error("Invalid source link");
+      const node = element("a", label);
+      node.href = url.href;
+      node.className = "action";
+      return node;
+    }
+
+    function renderHeader(state, heading, message) {
+      tag.textContent = state;
+      title.textContent = heading || "";
+      body.replaceChildren();
+      context.replaceChildren();
+      historyPanel.replaceChildren();
+      if (message) body.append(element("p", message));
+      result.hidden = false;
+      feedback.textContent = "Lookup: " + state + (heading ? " · " + heading : "");
+    }
+
+    function setAddress(query, replace) {
+      const url = new URL("/", location.origin);
+      if (query) url.searchParams.set("q", query);
+      if (url.href !== location.href) {
+        history[replace ? "replaceState" : "pushState"](null, "", url);
+      }
+    }
+
+    async function getJSON(url) {
+      const response = await fetch(url, { cache: "no-cache" });
+      if (!response.ok) throw new Error("Resource unavailable: " + response.status);
+      return response.json();
+    }
+
+    function documentLink(raw) {
+      if (!raw) return;
+      const url = new URL(raw);
+      if (!["http:", "https:"].includes(url.protocol)) return;
+      const links = element("div");
+      links.className = "links";
+      links.append(link("Official source document", url.href));
+      if (url.origin === "https://zenodo.org" && /^\/records\/\d+\/files\/[^/]+\.pdf$/i.test(url.pathname)) {
+        links.append(link("Zenodo PDF preview", new URL(url.pathname.replace("/files/", "/preview/"), url.origin).href));
+      }
+      body.append(links);
+    }
+
+    function showRevalidation(reval, item, available) {
+      if (!available) {
+        historyPanel.append(element("p", "Revalidation history is unavailable. The issuance record is shown above."));
+        return;
+      }
+      if (!item.revalidation_url) {
+        historyPanel.append(element("p", "No revalidation history file is listed for this record in this catalog."));
+        return;
+      }
+      const safeReval = (reval && typeof reval === "object") ? reval : {};
+      if (!Array.isArray(safeReval.events)) {
+        historyPanel.append(element("p", "Revalidation history could not be interpreted."));
+        return;
+      }
+      const events = safeReval.events;
+      const historyN = events.length;
+      const last = (historyN && events[historyN - 1] && typeof events[historyN - 1] === "object") ? events[historyN - 1] : {};
+      const failReason = last.fail_reason || safeReval.last_fail_reason || "";
+      historyPanel.append(element("h3", "Revalidation history"));
+      historyPanel.append(element("p", historyN ? historyN + " recorded check(s). Latest: " + (last.final_status || "Unknown") + (last.observed_at_kst ? " · " + last.observed_at_kst : "") : "0 recorded checks."));
+      for (const [name, value] of [
+        ["Reason", failReason],
+        ["Record label", last.fail_label || safeReval.fail_record_label],
+        ["Scheduling", last.skip_label || safeReval.revalidation_skip_label],
+        ["Next action", last.future_7d_revalidation_action || safeReval.future_7d_revalidation_action],
+        ["Public event", last.public_surface || safeReval.last_public_surface]
+      ]) {
+        if (value) historyPanel.append(element("p", name + ": " + value));
+      }
+      historyPanel.append(link("Open full revalidation history JSON", item.revalidation_url));
+    }
+
+    function showCase(summary, item, reval, entry) {
+      if (!summary) {
+        context.append(element("p", "The summary is unavailable. Read the issuance receipt and the revalidation history for their recorded results."));
+        return;
+      }
+      const events = summary.verification_events || [];
+      const issued = events.find(event => event.stage === "issuance");
+      const later = events.find(event => event.stage === "revalidation");
+      const notice = summary.publisher_notice;
+      const ledger = reval?.events?.find(event => event.observed_at_kst?.startsWith(later?.date_kst || "!") && event.final_status === later?.result && event.current_sha256 === later?.fingerprint?.value);
+      if (summary.entry_id !== item.entry_id || issued?.result !== "PASS" || later?.result !== "FAIL" ||
+          issued.fingerprint?.value !== entry.fingerprint_sha256 || !ledger || !notice || !notice.updated_edition_url) {
+        context.append(element("p", "The summary could not be reconciled with the available records. Read the linked sources."));
+        context.append(link("Published summary JSON", item.summary_url));
+        return;
+      }
+      context.append(element("h3", "What happened to this PDF?"));
+      context.append(element("p", issued.date_kst + " · Issuance PASS. The PDF fingerprint matched on re-download."));
+      context.append(element("p", later.date_kst + " · Revalidation FAIL. The PDF received from the original URL had a different fingerprint. Recurring checks for this record closed."));
+      context.append(element("p", notice.date + " · NIST published an updated edition with appendices D and E. The precise time the original URL changed and the updated edition’s own fingerprint are unknown in this record."));
+      const sources = element("div");
+      sources.className = "links";
+      sources.append(link("Compare the fingerprints", "/sha256-fingerprint.html"), link("NIST withdrawal notice", notice.withdrawal_notice_url), link("NIST updated edition", notice.updated_edition_url), link("Summary JSON", item.summary_url));
+      context.append(sources);
+    }
+
+    function listRoles(target, matches) {
+      if (!matches.length) return;
+      const roles = [...new Set(matches.map(hit => (hashLabels[hit.role] || hit.role) + (hit.date ? " · " + hit.date : "")))];
+      target.append(element("p", "Matched fingerprint role(s): " + roles.join(" · ")));
+    }
+
+    async function openItem(item, matches, request, navigation) {
+      const [entry, reval, summary] = await Promise.all([
+        getJSON(item.json_url),
+        item.revalidation_url ? getJSON(item.revalidation_url).then(value => ({available: true, value})).catch(() => ({available: false})) : {available: true},
+        item.summary_url ? getJSON(item.summary_url).catch(() => null) : null
+      ]);
+      if (request !== activeRequest) return;
+      if (entry?.entry_id !== item.entry_id) throw new Error("Mismatched receipt identifier");
+      if (navigation !== "local") {
+        setAddress(item.entry_id, navigation === "restore");
+        input.value = item.entry_id;
+      }
+      renderHeader(item.title_en, item.entry_id);
+      const latest = reval.value?.events?.at(-1);
+      if (!item.summary_url) {
+        const checks = entry.verify && Object.entries(entry.verify);
+        const reason = latest?.one_line_reason || latest?.fail_reason || latest?.note;
+        context.append(element("p", latest ? [latest.observed_at_kst, latest.final_status, reason].filter(Boolean).join(" · ") :
+          checks?.length ? checks.map(([name,value])=>name+" · "+value).join(" / ") :
+          entry.status || "Consult the published receipt for the recorded outcome."));
+      }
+
+      if (item.summary_url) showCase(summary, item, reval.value, entry);
+      documentLink(entry.url || entry.identity?.source_url);
+      const receipt = element("details");
+      receipt.className = "original-receipt";
+      const hasText = typeof entry.receipt_text === "string" && entry.receipt_text.trim().length > 0;
+      receipt.append(element("summary", hasText ? "Open original receipt" : "Open original record (JSON)"));
+      const raw = element("pre", hasText ? entry.receipt_text : JSON.stringify(entry, null, 2));
+      raw.translate = false;
+      raw.className = "rx";
+      receipt.append(raw);
+      body.append(receipt);
+      body.append(link("Original issuance receipt (JSON)", item.json_url));
+      const details = element("details");
+      details.className = "digests";
+      details.append(element("summary","SHA-256 details"));
+      listRoles(details, matches);
+      for (const fp of item.fingerprints || []) {
+        details.append(element("p",(hashLabels[fp.role] || fp.role) + (fp.date ? " · " + fp.date : "")),element("code",fp.value));
+      }
+      body.append(details);
+      showRevalidation(reval.value, item, reval.available);
+      body.append(link("Permanent link to this receipt", "/?q=" + encodeURIComponent(item.entry_id)));
+    }
+
+    async function search(query, navigation, request) {
+      query = query.trim();
+      const isID = entryPattern.test(query);
+      if (!isID && !hashPattern.test(query)) {
+        if (navigation !== "restore") setAddress("", false);
+        renderHeader("Check the input", "", "Enter a full document ID such as EV424-ENTRY-000006 or a 64-character SHA-256. For names, use the document catalog.");
+        return;
+      }
+      renderHeader("Looking up record", "", "");
+      try {
+        const [snapshot, ledger] = await Promise.all([
+          getJSON("/public_data/discovery.json").catch(() => null),
+          getJSON("/public_data/catalog.json").catch(() => null)
+        ]);
+        if (request !== activeRequest) return;
+        const discovery = snapshot?.schema_version === "EV424_DISCOVERY_V1" && Array.isArray(snapshot.items) &&
+          snapshot.count === snapshot.items.length ? snapshot.items : null;
+        const issued = Array.isArray(ledger?.items) ? ledger.items : null;
+        if (!discovery && !issued) throw new Error("Lookup catalogs unavailable");
+
+        const items = new Map((discovery || []).map(item => [item.entry_id, item]));
+        let extraRecords = 0;
+        for (const source of issued || []) {
+          const id = source.entry_id;
+          if (!entryPattern.test(id)) throw new Error("Malformed issuance catalog");
+          let item = items.get(id);
+          if (!item) {
+            extraRecords++;
+            item = {
+              entry_id: id,
+              title_en: source.display_title || source.filename || "Title unavailable",
+              json_url: "/public_data/entries/" + id + ".json",
+              revalidation_url: "/public_data/revalidation/" + id + ".json",
+              fingerprints: [],
+              pending_index: true,
+              summary_url: id === "EV424-ENTRY-000006" ? "/public_data/summaries/EV424-ENTRY-000006.json" : null
+            };
+            items.set(id, item);
+          }
+          const digest = String(source.result_rep_sha256 || "").toLowerCase();
+          if (hashPattern.test(digest) && !item.fingerprints.some(fp => fp.value === digest)) {
+            item.fingerprints.push({role: "catalog_result", value: digest});
+          }
+        }
+
+        const found = [];
+        for (const item of items.values()) {
+          const matches = isID ? [] : item.fingerprints.filter(hit => hit.value === query.toLowerCase());
+          if (matches.length || (isID && item.entry_id === query.toUpperCase())) found.push({item, matches});
+        }
+        const partial = !issued || (!isID && (!discovery || extraRecords > 0));
+        if (!found.length) {
+          if (navigation === "submit") setAddress(query, false);
+          if (partial) {
+            renderHeader("Lookup incomplete", "", "No match was found in the available lookup values. Additional or newly issued records may have fingerprints outside this discovery index.");
+          } else {
+            renderHeader("No registered match", "", isID ? "The public catalog contains no entry for this ID." : "No matching digest was found in the published discovery and issuance catalogs.");
+          }
+        } else if (found.length === 1) {
+          await openItem(found[0].item, found[0].matches, request, navigation);
+        } else {
+          if (navigation === "submit") setAddress(query, false);
+          renderHeader("Multiple registered records", found.length + " matching entries", "Choose a record to inspect its evidence.");
+          for (const {item, matches} of found) {
+            const row = element("div");
+            row.append(link(item.entry_id + " · " + item.title_en, "/?q=" + encodeURIComponent(item.entry_id)));
+            listRoles(row, matches);
+            body.append(row);
+          }
+        }
+        if (request !== activeRequest) return;
+        if (!issued) {
+          context.append(element("p", "The current issuance catalog is unavailable. Results cover the published discovery index."));
+        } else if (partial || found.some(hit => hit.item.pending_index)) {
+          context.append(element("p", "Some public records are outside the available discovery index. They can be found by entry ID or their catalog result digest while additional fingerprint roles await indexing."));
+          context.append(link("Current issuance catalog JSON", "/public_data/catalog.json"));
+        }
+      } catch (error) {
+        if (request !== activeRequest) return;
+        if (navigation === "submit") setAddress(query, false);
+        renderHeader("Lookup unavailable", "", "The catalog or issuance record could not be loaded or interpreted. Try again when the source is available.");
+      }
+    }
+
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      localFile.value = "";
+      const request = ++activeRequest;
+      await search(input.value, "submit", request);
+      if (request === activeRequest && form.contains?.(document.activeElement)) tag.focus();
+    });
+
+    localFile.addEventListener("change", async () => {
+      const file = localFile.files[0];
+      if (!file) return;
+      const request = ++activeRequest;
+      setAddress("", false);
+      input.value = "";
+      renderHeader("Calculating SHA-256 on this device", "", "");
+      let digest;
+      try {
+        digest = await crypto.subtle.digest("SHA-256", await file.arrayBuffer());
+      } catch (error) {
+        if (request === activeRequest) renderHeader("File comparison unavailable", "", "Your browser could not read or hash this file. You can look up its SHA-256 manually.");
+        return;
+      }
+      if (request !== activeRequest) return;
+      const hex = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, "0")).join("");
+      await search(hex, "local", request);
+      if (request === activeRequest) {
+        context.prepend(element("p", "SHA-256 calculated on this device: " + hex));
+        if (document.activeElement === localFile) tag.focus();
+      }
+    });
+
+    function restoreAddress() {
+      const request = ++activeRequest;
+      const url = new URL(location.href);
+      let query = url.searchParams.get("q");
+      if (!query && url.hash.startsWith("#q=")) query = new URLSearchParams(url.hash.slice(1)).get("q");
+      if (!query && url.pathname.startsWith("/r/")) query = url.pathname.slice(3);
+      input.value = query || "";
+      localFile.value = "";
+      if (query) search(query, "restore", request);
+      else {
+        result.hidden = true;
+        feedback.textContent = "";
+      }
+    }
+    window.addEventListener("popstate", restoreAddress);
+    restoreAddress();
+  })();
+  </script>
+  <script>
+  (() => {
+    const example = document.querySelector(".example");
+    example.href = example.dataset.receiptHref;
+    example.textContent = "NIST example receipt · 000006";
+  })();
+  </script>
+</body>
+</html>

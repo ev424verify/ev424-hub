@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+/usr/bin/python3 -I -S -B scripts/build_public_discovery.py
+/usr/bin/python3 -I -S -B scripts/build_public_discovery.py --check
+
 ROOT="public_data"
 : "${PATTERN:=}"
 

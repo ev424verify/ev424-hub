@@ -1,0 +1,72 @@
+{
+  "editions": [
+    {
+      "guide": 1,
+      "title": "Why evidence matters",
+      "edition_language": "en",
+      "english_pdf": {
+        "url": "/public_docs/open-page1/EV424_Public_Guide_1_EN_v1.pdf",
+        "bytes": 2570,
+        "sha256": "8174394afd3d585455496f0f7bfe5698c21217feb2fffc1f9606fd31314edeb2"
+      },
+      "korean_source": {
+        "url": "/public_docs/open-page1/EV424_Public_Docs_Open_Page1_2026-06-06T175619+0900_BASEW_V1.pdf",
+        "bytes": 275282,
+        "sha256": "bee756f7ac9778fde4b7e8ec211526ff30d37e4547335147829f8368bbf7313e",
+        "legacy_sidecar_sha256": "12af8d94e6c61905abe346d11946e7f081886e2e17f3874e6724f52885c4270c",
+        "legacy_sidecar_status": "mismatch"
+      }
+    },
+    {
+      "guide": 2,
+      "title": "Why verification matters now",
+      "edition_language": "en",
+      "english_pdf": {
+        "url": "/public_docs/open-page2/EV424_Public_Guide_2_EN_v1.pdf",
+        "bytes": 3136,
+        "sha256": "3942a36d045a6707698788bab6cf994a518c51d7ed8a7d6af430f35df01256d7"
+      },
+      "korean_source": {
+        "url": "/public_docs/open-page2/EV424_Public_Docs_Open_Page2_2026-06-06T175619+0900_BASEW_V1.pdf",
+        "bytes": 280933,
+        "sha256": "9d3133f5e436471816273b8beff3243ae079e01f8e94a41b89ea721c7ba8ba15",
+        "legacy_sidecar_sha256": "0c52af58bef9996c42be34199895217a37e5d36bf986d6c100d686c2b6f6bdbd",
+        "legacy_sidecar_status": "mismatch"
+      }
+    },
+    {
+      "guide": 3,
+      "title": "What EV424 helps reduce",
+      "edition_language": "en",
+      "english_pdf": {
+        "url": "/public_docs/open-page3/EV424_Public_Guide_3_EN_v1.pdf",
+        "bytes": 3256,
+        "sha256": "5fa17d3c497225a21031a967f766eae849c8728936d9d3363ee6ce5ccc91b6cc"
+      },
+      "korean_source": {
+        "url": "/public_docs/open-page3/EV424_Public_Docs_Open_Page3_2026-06-06T175619+0900_BASEW_V1.pdf",
+        "bytes": 277898,
+        "sha256": "70befa4d7315e92f1deda04b3c9d1f6361b91246086eef1216220612616844eb",
+        "legacy_sidecar_sha256": "ccf5fe36ce628340dc36d1163ce34306c4bcc5d5b865a3dfa419f9828b6c6b72",
+        "legacy_sidecar_status": "mismatch"
+      }
+    },
+    {
+      "guide": 4,
+      "title": "The scope and limits of verification",
+      "edition_language": "en",
+      "english_pdf": {
+        "url": "/public_docs/open-page4/EV424_Public_Guide_4_EN_v1.pdf",
+        "bytes": 2965,
+        "sha256": "aebf5959f5f93a1d63fa2c3bb9792b5f1f21d578450cc0acf30263e37265a6a3"
+      },
+      "korean_source": {
+        "url": "/public_docs/open-page4/EV424_Public_Docs_Open_Page4_2026-06-06T175619+0900_BASEW_V1.pdf",
+        "bytes": 275772,
+        "sha256": "d85435f8bff82b209ba0d0779de39cab92bc896966f67f7cded412dda325ad99",
+        "legacy_sidecar_sha256": "69bb93cc9045a00796dd91cffee58f4011206a2d850b59cc4db8552ea26100b5",
+        "legacy_sidecar_status": "mismatch"
+      }
+    }
+  ]
+}

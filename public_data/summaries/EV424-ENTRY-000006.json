@@ -1,0 +1,68 @@
+{
+  "summary_kind": "evidence_summary",
+  "schema_version": "1.0",
+  "entry_id": "EV424-ENTRY-000006",
+  "entry_url": "https://ev424verify.com/?q=EV424-ENTRY-000006",
+  "document": {
+    "edition": "NIST SP 800-228 (original release)",
+    "original_title_en": "Guidelines for API Protection for Cloud-Native Systems",
+    "display_title_ko": "클라우드 네이티브 시스템의 API 보호 지침"
+  },
+  "verification_events": [
+    {
+      "stage": "issuance",
+      "date_kst": "2026-02-01",
+      "scope": "PDF byte identity",
+      "result": "PASS",
+      "reason": "redownload_digest_matched",
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-228.pdf",
+      "fingerprint": {
+        "role": "original_pdf_at_issuance",
+        "algorithm": "SHA-256",
+        "value": "9b018dd8b0cf21292898430681589d2263d6a74cb8d2dae1a1dea9bf0e77fd51"
+      },
+      "evidence_url": "https://ev424verify.com/public_data/entries/EV424-ENTRY-000006.json"
+    },
+    {
+      "stage": "revalidation",
+      "date_kst": "2026-06-14",
+      "scope": "PDF byte identity",
+      "result": "FAIL",
+      "reason": "retrieved_digest_differed_from_issuance_digest",
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-228.pdf",
+      "fingerprint": {
+        "role": "pdf_retrieved_from_original_url_at_revalidation",
+        "algorithm": "SHA-256",
+        "value": "c553a071cbc7535d586c9cdbafb41ec6ddf79594043ae51c86e07a7cea907fb4"
+      },
+      "evidence_url": "https://ev424verify.com/public_data/revalidation/EV424-ENTRY-000006.json",
+      "expected_fingerprint_role": "original_pdf_at_issuance",
+      "recurring_checks": "closed"
+    }
+  ],
+  "publisher_notice": {
+    "publisher": "NIST",
+    "date": "2026-03-13",
+    "relation": "original_edition_superseded",
+    "update": "Appendices D and E were added.",
+    "withdrawal_notice_url": "https://csrc.nist.gov/pubs/sp/800/228/final",
+    "updated_edition_url": "https://csrc.nist.gov/pubs/sp/800/228/upd1/final"
+  },
+  "unknown_in_this_record": [
+    "original_url_file_replacement_time",
+    "updated_edition_pdf_sha256"
+  ],
+  "event_selection": "issuance_and_closing_revalidation",
+  "evidence_documents": [
+    {
+      "url": "https://ev424verify.com/public_data/entries/EV424-ENTRY-000006.json",
+      "bytes": 1359,
+      "sha256": "bc04bbf841c3c8bd2809a2f580a8ee546cd4361f6cb3ff1692741062f92e1e6c"
+    },
+    {
+      "url": "https://ev424verify.com/public_data/revalidation/EV424-ENTRY-000006.json",
+      "bytes": 6644,
+      "sha256": "4d0186e59d94eb3274a766d1f3bec13a4fd8cb114ac984c361b829bf4a0fa857"
+    }
+  ]
+}

@@ -1,92 +1,89 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="color-scheme" content="dark" />
-  <title>EV424 — Public Docs</title>
-  <meta name="description" content="EV424 public documents viewer." />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EV424 — Public guides</title>
+  <meta name="description" content="Open the English PDF or read the same text below. Use your browser’s translation feature to read the web edition in your language.">
   <style>
-    /* # Public docs mobile scroll render gate */
 
-    /* # Theme tokens */
-    :root{--bg:#070b0e;--panel:#0f1720;--stroke:#22313f;--text:#e7edf6;--muted:#a6b3c3;--blue:#57a6ff;}
+:root {
+  color-scheme: dark;
+  --bg: #0b1017;
+  --surface: #131c28;
+  --ink: #eef3f9;
+  --soft: #afbed0;
+  --blue: #80bcff;
+  --blue-hover: #a9d1ff;
+  --on-blue: #0b1726;
+  --tint: #1b2c40;
+  --line: #344456;
+  --control-line: #74889e;
+  --focus: #99caff;
+}
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:var(--bg); font:1rem/1.65 "Inter","Noto Sans KR",system-ui,sans-serif; }
+main { max-width:66rem; margin:auto; padding:1.25rem clamp(1rem,5vw,4rem) 3rem; }
+header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.4rem 1rem; border-bottom:1px solid var(--line); padding-bottom:.65rem; }
+header .brand { color:var(--ink); font-size:1.25rem; font-weight:800; text-decoration:none; letter-spacing:-.035em; }
+h1,h2,h3 { line-height:1.22; overflow-wrap:anywhere; }
+h1 { margin:2.1rem 0 .65rem; font-size:clamp(2rem,5.4vw,3.75rem); letter-spacing:-.045em; }
+h2 { font-size:clamp(1.25rem,3vw,1.7rem); margin:.15rem 0 .55rem; }
+.intro { font-size:1.14rem; max-width:62ch; color:var(--soft); margin:0 0 2.2rem; }
+p { margin:.35rem 0 .9rem; max-width:76ch; }
+a { color:var(--blue); text-underline-offset:.18em; overflow-wrap:anywhere; }
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
+.links,.actions,.controls { display:flex; align-items:center; flex-wrap:wrap; gap:.5rem 1rem; }
+.links a,header a,.actions a,summary { min-height:44px; display:inline-flex; align-items:center; }
+section.block { border-top:1px solid var(--line); padding:1.45rem 0; }
+code,pre { font-family:"IBM Plex Mono",ui-monospace,monospace; overflow-wrap:anywhere; }
+.entry { color:var(--soft); font-family:ui-monospace,monospace; }
+button,.action,summary { cursor:pointer; font:inherit; }
+button,.action { display:inline-flex; align-items:center; min-height:44px; min-width:44px; padding:.55rem .9rem; border-radius:7px; border:1px solid var(--control-line); text-decoration:none; background:var(--surface); color:var(--blue); }
+button[aria-pressed="true"],.action[aria-current="true"] { background:var(--blue); color:var(--on-blue); border-color:var(--blue); }
+footer { border-top:1px solid var(--line); margin-top:2rem; padding-top:.85rem; }
+.fine { font-size:.89rem; color:var(--soft); }
+@media(max-width:35rem){ h1{margin-top:1.25rem;} section.block{padding:1.1rem 0;} .intro{margin-bottom:1.35rem;} }
 
-    /* # Mobile scroll gate */
-    html,body{min-height:100%;margin:0;padding:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:auto;}
+.doc-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.65rem;margin:0 0 1.5rem}.doc-list a{padding:.8rem 1rem}.viewer,iframe{display:block;width:100%;height:70vh;border:1px solid var(--line);background:#fff}summary{color:var(--blue);text-decoration:underline;display:list-item;line-height:44px}
 
-    /* # Base layout */
-    *{box-sizing:border-box}
-    body{background:var(--bg);color:var(--text);font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;min-height:100vh;}
-    ::-webkit-scrollbar{width:0;height:0} *{scrollbar-width:none}
-    .wrap{max-width:980px;margin:32px auto;padding:0 16px 24px;}
-    .h{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;}
-    .h h1{font-size:22px;margin:0;}
-    .h .m{color:var(--muted);font-size:13px;}
-    .cards{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 18px;}
-    .card{background:var(--panel);border:1px solid var(--stroke);border-radius:14px;padding:12px;}
-    .btn{display:inline-block;padding:8px 12px;border-radius:12px;border:1px solid var(--stroke);color:var(--blue);text-decoration:none;user-select:none;}
-    .btn:active{transform:translateY(1px);}
+a:hover { color:var(--blue-hover); }
+button:hover,.action:hover { background:var(--tint); border-color:var(--blue); color:var(--blue-hover); }
+button[aria-pressed="true"]:hover,.action[aria-current="true"]:hover { color:var(--on-blue); background:var(--blue-hover); }
 
-    /* # Public docs iframe viewer */
-    .viewer{width:100%;height:78vh;height:78dvh;min-height:420px;border:1px solid var(--stroke);border-radius:14px;background:#0b1116;overflow:auto;-webkit-overflow-scrolling:touch;}
-
-    /* # Narrow viewport tuning */
-    @media (max-width:720px){
-      .wrap{margin:18px auto 24px;padding:0 12px 18px;}
-      .h{flex-direction:column;align-items:flex-start;gap:4px;margin-bottom:14px;}
-      .cards{gap:8px;margin:10px 0 14px;}
-      .card{padding:8px;}
-      .btn{padding:9px 10px;}
-      .viewer{height:72vh;height:72dvh;min-height:420px;border-radius:12px;}
-    }
-  </style>
+@media print {
+  :root {
+    color-scheme: light;
+    --bg: #fff;
+    --surface: #fff;
+    --ink: #182638;
+    --soft: #44536a;
+    --blue: #164f86;
+    --blue-hover: #103e70;
+    --on-blue: #fff;
+    --tint: #edf4fc;
+    --line: #bbc5d1;
+    --control-line: #647d9a;
+    --focus: #174c92;
+  }
+  button[aria-pressed="true"], .action[aria-current="true"], #check {
+    color: var(--ink);
+    background: #fff;
+    border-color: var(--control-line);
+  }
+}
+article.block{scroll-margin-top:1rem;border-top:1px solid var(--line);padding:1.3rem 0}article.block p{max-width:68ch;margin:.8rem 0}</style>
+<link rel="stylesheet" href="/ev424-wordmark.css">
 </head>
-<body class="">
-  <div class="wrap">
-    <div class="h">
-      <h1>Public Docs</h1>
-      <div class="m">EV424 — viewer</div>
-    </div>
+<body>
+<main>
+<header class="ev424-mast"><a class="ev424-home-link" href="/" aria-label="EV424 Verification Kernel home"><span class="brandidentity">──── <span class="branddot" aria-hidden="true">●</span> ────    EV424  Verification Kernel</span></a><nav class="links"><a href="/public_data/">Public evidence index</a></nav></header>
+<h1>Public guides</h1>
+<p class="intro">Open the English PDF or read the same text below. Use your browser’s translation feature to read the web edition in your language.</p>
+<nav class="doc-list" aria-label="Choose a guide"><a id="openPage1" class="action" href="#guide-1">Why evidence matters</a><a id="openPage2" class="action" href="#guide-2">Why verification matters now</a><a id="openPage3" class="action" href="#guide-3">What EV424 helps reduce</a><a id="openPage4" class="action" href="#guide-4">The scope and limits of verification</a></nav><article class="block" id="guide-1" aria-labelledby="guide-title-1"><h2 id="guide-title-1">Why evidence matters</h2><p><a class="action" type="application/pdf" hreflang="en" href="/public_docs/open-page1/EV424_Public_Guide_1_EN_v1.pdf">Open English PDF</a></p><p>People should be able to check for themselves when they are asked to believe something.</p><p>Everywhere we look, we encounter results that appear complete. A document arrives. A report is shared. An AI output is neatly presented. A public record looks as if it has already been settled.</p><p>At first, everything may look normal. The problem often becomes apparent later: something has moved, a file has changed, or a public page has disappeared, and no one can clearly show what was there at the time.</p><p>People lose trust when something goes wrong. Trust breaks down even faster when there is no way to check again what was there.</p><p>The need to check is not a matter of suspicion. It is a matter of fairness, common sense, and basic responsibility.</p><p>This is where EV424 begins. It leaves a public point of reference for verification. It records when the check took place, which source served as the reference, what state of the file was captured as a fingerprint, and how that state can be compared again later.</p><p>EV424 does not ask readers to trust it first. It leaves them a way to check for themselves.</p><p>The purpose is simple: evidence before trust, verification before automation, and a reproducible reference before public confidence.</p><p><a type="application/pdf" hreflang="ko" href="/public_docs/open-page1/EV424_Public_Docs_Open_Page1_2026-06-06T175619+0900_BASEW_V1.pdf">Korean source PDF</a></p></article><article class="block" id="guide-2" aria-labelledby="guide-title-2"><h2 id="guide-title-2">Why verification matters now</h2><p><a class="action" type="application/pdf" hreflang="en" href="/public_docs/open-page2/EV424_Public_Guide_2_EN_v1.pdf">Open English PDF</a></p><p>Records once moved slowly. A document was written, reviewed, shared, and read over time. If someone misquoted it, another person had time to check. If a source seemed unusual, there was room to ask about it.</p><p>Today, a single sentence, summary, screenshot, link, or AI output can spread to many places almost at once. The result arrives before people have had time to check it. An orderly tone and an attractive format make it seem more trustworthy.</p><p>AI itself is not the problem. AI is not an enemy. It is an amplifier. Given a sound reference, it can quickly amplify what is good. Given an inaccurate reference, it amplifies the inaccuracy just as quickly.</p><p>The central issue is bigger than any one technology. When people give convenience and speed too much authority, results begin to outrun verification.</p><p>At first this feels convenient. Summaries come quickly, answers read smoothly, and documents look finished. But when unchecked results are copied, summarized again, and quoted again, people eventually lose track of what was originally checked.</p><p>At that point, a louder voice or a more elaborate explanation is of little help. What people need is a reference they can return to.</p><p>When was it checked? What served as the reference? What was the state of the file at that moment? Can it be compared again using the same reference?</p><p>This is why EV424 exists. Its purpose is to keep the evidence within reach of people, even at the speed made possible by AI, without rejecting AI itself.</p><p>The more quickly results arrive, the more important a reference becomes that people can take time to check again. Verification is not an expression of mistrust. It is a basic safeguard for using good technology more safely.</p><p>The reason to check now is simple. Information moves faster, its presentation looks more convincing, and there are more opportunities for people to miss something. Asking a question is only the beginning. We need to leave a record that allows someone to return to that question and check it again.</p><p><a type="application/pdf" hreflang="ko" href="/public_docs/open-page2/EV424_Public_Docs_Open_Page2_2026-06-06T175619+0900_BASEW_V1.pdf">Korean source PDF</a></p></article><article class="block" id="guide-3" aria-labelledby="guide-title-3"><h2 id="guide-title-3">What EV424 helps reduce</h2><p><a class="action" type="application/pdf" hreflang="en" href="/public_docs/open-page3/EV424_Public_Guide_3_EN_v1.pdf">Open English PDF</a></p><p>Saying that verification matters is not enough. People need to see what burden it reduces.</p><p>Disputes over records tend to begin in similar ways. Who remembers correctly? Who kept the file longer? Who has the copy closest to the original? Which copy should we trust?</p><p>Time makes the problem more complicated. Files are copied to different places, links are cited in other texts, screenshots circulate as if they were the original, and summaries are summarized again. People often find themselves arguing over what has been said about a record rather than examining the record itself.</p><p>That is the burden EV424 aims to reduce. First, it reduces disputes over memory. To establish what someone saw, it records the time of the check and the state of the file, so the comparison need not depend on anyone&#x27;s recollection.</p><p>Next, it reduces disputes over competing claims. Instead of arguing more loudly over who is right, people have a record they can compare again using the same reference.</p><p>It also reduces the burden of keeping originals. EV424 does not take custody of a source document or copy it into a new repository. It records the reference source and the check result, leaving evidence for a later comparison.</p><p>This reduces the burden of mirroring. There is no need to save every file again, accumulate copies under different names, and manage yet another repository.</p><p>It also reduces the burden associated with copyright. The purpose is to document the state that could be checked at that moment, without taking possession of the original.</p><p>Long-term storage is another burden this approach reduces. EV424 does not assume all the responsibilities that grow as documents are kept over time. What it retains is the reference used to check the original and the result of that check.</p><p>The distinction matters. Taking possession of originals creates another authority and another duty of custody. Keeping a verification reference leaves a way to compare again.</p><p>EV424 does not claim to solve every problem. Its aim is to reduce unnecessary disputes around records and give people a reference they can check. The more clearly we identify the burdens it reduces, the clearer its role becomes.</p><p>What EV424 reduces is the confusion that arises when something cannot be checked. The strength of a person&#x27;s belief is not what is being measured.</p><p><a type="application/pdf" hreflang="ko" href="/public_docs/open-page3/EV424_Public_Docs_Open_Page3_2026-06-06T175619+0900_BASEW_V1.pdf">Korean source PDF</a></p></article><article class="block" id="guide-4" aria-labelledby="guide-title-4"><h2 id="guide-title-4">The scope and limits of verification</h2><p><a class="action" type="application/pdf" hreflang="en" href="/public_docs/open-page4/EV424_Public_Guide_4_EN_v1.pdf">Open English PDF</a></p><p>A sound verification system makes its limits clear. EV424 does not judge everything. It does not replace a court&#x27;s judgment, an auditor&#x27;s conclusion, or a publisher&#x27;s responsibility. It is not an authority that decides the whole truth, nor is it a repository that holds the original on someone else&#x27;s behalf.</p><p>Its purpose is narrower. At a time when a check can be made, it records the verifiable state of a file against a verifiable source. Later, someone can make a comparison using the same reference.</p><p>If that boundary becomes unclear, a verification system can itself become dangerous. If a system built to preserve evidence tries to take the place of every authority, it becomes another authority. That is the wrong direction.</p><p>A verification reference is not a device for imposing a conclusion or persuading someone. What matters is whether checkable evidence remains, whether there is a reference for a later comparison, and whether that reference is reproducible.</p><p>Using the system accurately therefore matters. Look beyond the loudness of a claim and ask four questions. Which source was used as the reference? When was it checked? What was the state of the file at that time? Can it still be compared against the same reference later?</p><p>These four points must be clear. Then a verification system can serve as a tool that leaves evidence in place of an assertion.</p><p>The clearer the boundary, the more accurately the system can be used. Accurate use means avoiding exaggeration, acknowledging what is unknown, and distinguishing what has been checked from what has not.</p><p>The system&#x27;s strength comes from consistently preserving a narrow reference that can be checked again. It does not derive from broad authority.</p><p>EV424 does not supply every answer on someone&#x27;s behalf. It leaves room for people to check for themselves. When that opportunity remains, a record can be read more safely.</p><p><a type="application/pdf" hreflang="ko" href="/public_docs/open-page4/EV424_Public_Docs_Open_Page4_2026-06-06T175619+0900_BASEW_V1.pdf">Korean source PDF</a></p></article>
+<footer><p><a href="/public_docs/english-guide-editions-v1.json">Edition records and SHA-256 fingerprints (JSON)</a></p><nav class="links"><a href="/">EV424</a>
+<a href="/public_data/">Public evidence index</a></nav></footer>
+</main>
 
-    <div class="cards">
-      <div class="card"><a class="btn notranslate" id="openPage1" href="#" translate="no" lang="en">Open Page1</a></div>
-      <div class="card"><a class="btn notranslate" id="openPage2" href="#" translate="no" lang="en">Open Page2</a></div>
-      <div class="card"><a class="btn notranslate" id="openPage3" href="#" translate="no" lang="en">Open Page3</a></div>
-      <div class="card"><a class="btn notranslate" id="openPage4" href="#" translate="no" lang="en">Open Page4</a></div>
-    </div>
-
-    <!-- Inline preview: custom viewer (mobile-safe) -->
-    <iframe scrolling="yes" id="docFrame" class="viewer"
-      src="/public_docs/pdfviewer/viewer.html?file=%2Fpublic_docs%2Fopen-page1%2FEV424_Public_Docs_Open_Page1_2026-06-06T175619%2B0900_BASEW_V1.pdf#page=1&zoom=page-width&pagemode=none"
-      title="EV424 Public Doc"></iframe>
-  </div>
-
-  <script>
-  (function(){
-    var frame = document.getElementById("docFrame");
-    var a = document.getElementById("openPage1");
-    var b = document.getElementById("openPage2");
-    var c = document.getElementById("openPage3");
-    var d = document.getElementById("openPage4");
-    // Page mapping (full-view paths)
-    var P1 = "/public_docs/open-page1/EV424_Public_Docs_Open_Page1_2026-06-06T175619+0900_BASEW_V1.pdf";
-    var P2 = "/public_docs/open-page2/EV424_Public_Docs_Open_Page2_2026-06-06T175619+0900_BASEW_V1.pdf";
-    var P3 = "/public_docs/open-page3/EV424_Public_Docs_Open_Page3_2026-06-06T175619+0900_BASEW_V1.pdf";
-    var P4 = "/public_docs/open-page4/EV424_Public_Docs_Open_Page4_2026-06-06T175619+0900_BASEW_V1.pdf";
-    // Inline preview uses pdf.js viewer
-    var VIEWER = "/public_docs/pdfviewer/viewer.html?file=";
-    function v(p){ return VIEWER + encodeURIComponent(p) + "#page=1&zoom=page-width&pagemode=none"; }
-    function setInline(p){ if(frame) frame.src = v(p); }
-
-    // Buttons: inline scroll-view through pdf.js viewer
-    if(a){ a.addEventListener("click", function(e){ e.preventDefault(); setInline(P1); }); }
-    if(b){ b.addEventListener("click", function(e){ e.preventDefault(); setInline(P2); }); }
-    if(c){ c.addEventListener("click", function(e){ e.preventDefault(); setInline(P3); }); }
-    if(d){ d.addEventListener("click", function(e){ e.preventDefault(); setInline(P4); }); }
-    // Default inline preview
-    setInline(P1);
-  })();
-  </script>
 </body>
 </html>

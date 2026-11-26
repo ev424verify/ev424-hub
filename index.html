@@ -1,1065 +1,551 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- AI classification hints -->
-  <meta name="classification" content="read-only verification platform" />
-  <meta name="noinput" content="true" />
-  <meta name="nowallet" content="true" />
-  <meta name="nodatacollection" content="true" />
-  <meta name="nophishing" content="true" />
-
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="color-scheme" content="dark" />
-  <title>EV424 — Evidence Verification</title>
-  <meta name="description" content="Evidence-based verification engine. Reproducible evidence only. SHA-256 sealed." />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>EV424 · Public verification records</title>
+  <meta name="description" content="Find a public verification receipt, compare a file fingerprint and inspect the original evidence.">
+  <link rel="alternate" type="application/json" title="Public document discovery index" href="/public_data/discovery.json">
   <style>
-/* === CLICKABLE CARD CUE (top 3 cards) === */
-.card--sha256, .card--mode, .card--policy{
-  position: relative;
-}
-.card--sha256::after, .card--mode::after, .card--policy::after{
-  content: "";
-  position: absolute;
-  left: 14px;
-  right: 14px;
-  bottom: 10px;
-  height: 1px;
-  background: rgba(255,255,255,.22);
-  pointer-events: none;
-}
-.card--sha256:hover::after, .card--mode:hover::after, .card--policy:hover::after{
-  background: rgba(255,255,255,.34);
-}
-
-:root{
-  --bg0:#070b0e;
-  --bg1:#0b1116;
-  --panel:#0f1720cc;
-  --stroke:#22313f;
-  --text:#e7edf6;
-  --muted:#a6b3c3;
-
-  /* green(brand dot / motto) */
-  --green:#36d37a;
-  --green2:#2fb86b;
-
-  /* blue(button + badge text) */
-  --blue:#57a6ff;
-  --blue2:#3f8fe6;
-}
-
-*{box-sizing:border-box}
-html,body{height:100%;max-width:100%;overflow-x:hidden}
-body{
-  margin:0;
-  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
-  color:var(--text);
-  background:linear-gradient(180deg,var(--bg0),var(--bg1));
-  overflow-x:hidden;
-}
-
-.bg{
-  position:fixed; inset:0;
-  background:
-    radial-gradient(1200px 600px at 20% 0%, rgba(54,211,122,.12), transparent 60%),
-    radial-gradient(900px 500px at 80% 20%, rgba(87,166,255,.10), transparent 55%),
-    radial-gradient(900px 600px at 50% 100%, rgba(54,211,122,.08), transparent 60%);
-  pointer-events:none;
-  filter: blur(0.2px);
-}
-
-.wrap{
-  width:min(980px,92vw);
-  max-width:100%;
-  margin:24px auto 40px;
-  overflow-x:hidden;
-}
-
-.topbar{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:14px;
-  margin-bottom:18px;
-}
-.brand{
-  display:flex; align-items:center; gap:10px;
-  font-weight:700;
-}
-.brandidentity{
-  white-space:pre;
-  letter-spacing:.2px;
-}
-.branddot{
-  color:var(--blue);
-  text-shadow:0 0 18px rgba(87,166,255,.35);
-}
-
-.topright{
-  display:flex;
-  align-items:center;
-  gap:14px;
-  margin-left:auto;
-  flex-wrap:wrap;
-  justify-content:flex-end;
-}
-.badge{
-  font-size:12px;
-  padding:7px 12px;
-  border-radius:999px;
-  border:1px solid rgba(87,166,255,.35);
-  background:rgba(10,18,26,.55);
-  color:var(--blue);
-  font-weight:700;
-  letter-spacing:.4px;
-}
-.toplinks{
-  display:flex;
-  align-items:center;
-  gap:12px;
-}
-.toplink{
-  color:#4aa3ff;
-  text-decoration:none;
-  font-weight:700;
-}
-.toplink:hover{text-decoration:underline;}
-
-.hero{
-  padding:18px 18px 12px;
-  border:1px solid var(--stroke);
-  border-radius:18px;
-  background:rgba(12,18,24,.55);
-  backdrop-filter: blur(8px);
-}
-.hero h1{
-  margin:2px 0 6px;
-  font-size:clamp(28px,4.6vw,44px);
-  line-height:1.05;
-}
-.sub{
-  margin:0 0 14px;
-  color:var(--muted);
-  max-width:70ch;
-}
-
-.cards{
-  display:grid;
-  grid-template-columns:repeat(3, minmax(0,1fr));
-  gap:10px;
-}
-.card{
-  border:1px solid rgba(255,255,255,.10);
-  box-shadow:0 6px 18px rgba(0,0,0,.22);
-  background:rgba(9,14,18,.55);
-  border-radius:14px;
-  padding:12px 12px;
-}
-
-.card--sha256,
-.card--mode{
-  border:1px solid rgba(255,255,255,.14);
-  cursor:pointer;
-  text-decoration:none;
-  color:inherit;
-  display:block;
-  transition:transform .08s ease, border-color .08s ease;
-}
-.card--sha256:hover,
-  .card--policy:hover,
-.card--mode:hover{
-  border-color:rgba(255,255,255,.20);
-  transform:translateY(-1px);
-}
-.card--sha256:active,
-      .card--policy:active,
-.card--mode:active{
-  transform:translateY(0px);
-}
-.card--sha256:focus-visible,
-.card--mode:focus-visible{
-  outline:2px solid rgba(255,255,255,.22);
-  outline-offset:2px;
-}
-
-.k{
-  font-size:12px;
-  color:var(--muted);
-  margin-bottom:6px;
-}
-.v{
-  font-size:15px;
-  font-weight:700;
-}
-
-.panel{
-  min-width:0;
-  margin-top:14px;
-  padding:16px 16px;
-  border:1px solid var(--stroke);
-  border-radius:18px;
-  background:var(--panel);
-  backdrop-filter: blur(8px);
-}
-.panel h2{
-  margin:0 0 12px;
-  font-size:16px;
-  letter-spacing:.2px;
-  color:#dfe7f2;
-}
-
-.btnrow{
-  display:flex;
-  gap:10px;
-  flex-wrap:wrap;
-}
-
-.btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  padding:12px 16px;
-  border-radius:14px;
-  border:1px solid rgba(255,255,255,.10);
-  text-decoration:none;
-  color:var(--text);
-  font-weight:700;
-  cursor:pointer;
-  user-select:none;
-}
-
-.btn.ghost{
-  background:rgba(10,16,22,.35);
-  border-color:rgba(255,255,255,.08);
-}
-.btn.ghost:hover{border-color:rgba(255,255,255,.14)}
-
-.btn.blueBtn{
-  background:linear-gradient(180deg,var(--blue),var(--blue2));
-  border-color:rgba(87,166,255,.45);
-  color:#06121f;
-  box-shadow:0 8px 20px rgba(87,166,255,.25);
-}
-.btn.blueBtn:hover{filter:brightness(1.03)}
-
-.note{
-  margin-top:10px;
-  color:var(--muted);
-  font-size:12px;
-}
-
-.formrow{margin-top:2px}
-.lbl{
-  display:block;
-  font-size:12px;
-  color:var(--muted);
-  margin-bottom:8px;
-}
-.inputrow{
-  display:flex;
-  gap:10px;
-  align-items:stretch;
-}
-.inp{
-  flex:1;
-  padding:12px 12px;
-  border-radius:14px;
-  border:1px solid rgba(255,255,255,.10);
-  background:rgba(8,12,16,.55);
-  color:var(--text);
-  outline:none;
-}
-.inp:focus{border-color:rgba(87,166,255,.35)}
-
-.help{
-  margin-top:10px;
-  border-radius:16px;
-  border:1px solid rgba(255,255,255,.08);
-  background:rgba(7,10,13,.30);
-  padding:10px 12px;
-}
-.helpTitle{
-  font-size:12px;
-  font-weight:900;
-  color:#dfe7f2;
-  margin-bottom:4px;
-}
-.helpBody{
-  font-size:12px;
-  color:rgba(166,179,195,.85);
-  line-height:1.4;
-}
-
-.result{
-  margin-top:12px;
-  border-radius:16px;
-  border:1px solid rgba(255,255,255,.10);
-  background:rgba(7,10,13,.55);
-  max-width:100%;
-  overflow:hidden;
-}
-.resultHead{
-  display:flex;
-  align-items:center;
-  gap:10px;
-  padding:10px 12px;
-  border-bottom:1px solid rgba(255,255,255,.08);
-  flex-wrap:wrap;
-  min-width:0;
-}
-.tag{
-  font-size:12px;
-  font-weight:900;
-  padding:4px 10px;
-  border-radius:999px;
-  background:rgba(255,255,255,.06);
-  border:1px solid rgba(255,255,255,.10);
-}
-.resultTitle{
-  color:var(--muted);
-  font-size:12px;
-  min-width:0;
-  max-width:100%;
-  overflow:hidden;
-  text-overflow:ellipsis;
-  white-space:nowrap;
-}
-.pre{
-    margin:0;
-    padding:12px;
-    font-size:12px;
-    line-height:1.5;
-    color:#d7e2ef;
-    white-space:pre-wrap;
-    word-break:break-word;
-    overflow-wrap:anywhere;
-    max-width:100%;
-  }
-  .resultHead > *{
-    min-width:0;
-  }
-  .pre, .pre *{
-    max-width:100%;
-    overflow-wrap:anywhere;
-    word-break:break-word;
-  }
-  .pre a{
-    overflow-wrap:anywhere;
-    word-break:break-word;
-  }
-
-.bul{
-  margin:0;
-  padding-left:18px;
-  color:var(--muted);
-}
-.bul li{margin:6px 0}
-
-.footerline{
-  margin-top:14px;
-  color:rgba(166,179,195,.55);
-  font-size:11px;
-  font-weight:500;
-  letter-spacing:.3px;
-  text-align:center;
-  width:100%;
-  text-align:center;
-  width:100%;
-}
-
-/* receipt color helper */
-.rx-blue{color:#57a6ff;}
-.rx-green{color:#36d37a;}
-.rx-dim{color:rgba(166,179,195,.65);}
-
-/* PATCH: Main Canvas buttons thin green outline (dot color) */
-a.btn.ghost[href="/public_data/index.html"],
-a.btn.ghost[href="/public_docs/index_v2.html"],
-a.btn.ghost[href="/video/"],
-            a.btn.ghost[href="/whitepaper.html"]{
-  border:1px solid var(--green);
-}
-
-.btn.kernelDownload{
-  border:1px solid var(--blue);
-  margin-left:auto;
-}
-
-/* responsive */
-@media (max-width:820px){
-  .cards{grid-template-columns:1fr}
-  .inputrow{flex-direction:column}
-  .btn{width:100%}
-
-  .topbar{
-    flex-direction:column;
-    align-items:center;
-    justify-content:flex-start;
-    gap:10px;
-  }
-
-  .brand{
-    width:100%;
-    min-width:0;
-    justify-content:center;
-  }
-
-  .brandidentity{
-    max-width:100%;
-    font-size:clamp(10px,3.7vw,14px);
-    white-space:pre-wrap;
-    text-align:center;
-    overflow-wrap:anywhere;
-  }
-
-  .topright{
-    width:100%;
-    min-width:0;
-    margin-left:0;
-    justify-content:center;
-  }
-
-  .toplinks{
-    width:100%;
-    min-width:0;
-    flex-wrap:wrap;
-    justify-content:center;
-    gap:8px 10px;
-  }
-
-  .pill{
-    max-width:100%;
-    min-width:0;
-  }
-
-  .toplink{
-    max-width:100%;
-    overflow-wrap:anywhere;
-    word-break:break-word;
-  }
-
-  .kernelDownload{
-    margin-left:0;
-  }
-}
+    :root {
+      color-scheme: dark;
+      --canvas: #0b1017;
+      --panel: #131c28;
+      --line: #344456;
+      --text: #eef3f9;
+      --muted: #afbed0;
+      --action: #80bcff;
+      --primary: #296cd2;
+      font: 100%/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--text); overflow-wrap: anywhere; }
+    [hidden] { display: none !important; }
+    .frame { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+    a { color: var(--action); text-underline-offset: .18em; text-decoration-thickness: .08em; }
+    a:hover { color: #b4d8ff; text-decoration-thickness: .13em; }
+    :focus-visible { outline: 3px solid #a2d0ff; outline-offset: 3px; }
+    .skip { position: absolute; top: 0; left: .5rem; transform: translateY(-140%); z-index: 1; }
+    .skip:focus { transform: none; background: var(--canvas); padding: .6rem; }
+    header .frame { padding-block: .45rem; }
+    main { padding-block: clamp(1rem, 4vw, 3.5rem) clamp(1.5rem, 4vw, 3rem); }
+    h1, h2, h3 { margin: 0; line-height: 1.16; }
+    h1 { font-size: clamp(1.75rem, 4.5vw, 3.5rem); letter-spacing: -.045em; }
+    h2 { font-size: clamp(1.22rem, 2.5vw, 1.65rem); letter-spacing: -.025em; }
+    h3 { font-size: 1rem; }
+    .intro { color: var(--muted); margin: .35rem 0 clamp(.85rem, 2.5vw, 1.75rem); max-width: 64ch; }
+    .paths { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+    .panel, .result { background: var(--panel); border: 1px solid var(--line); border-radius: .8rem; padding: clamp(.95rem, 2.6vw, 1.6rem); }
+    .panel h2 { margin-bottom: 1rem; }
+    .title-search, button, input[type=file]::file-selector-button {
+      border: 0; border-radius: .4rem; min-height: 44px; font: inherit; font-weight: 670; cursor: pointer;
+    }
+    .title-search { display: flex; justify-content: space-between; align-items: center; gap: .65rem; padding: .65rem .9rem;
+      background: #74d8a6; color: #092619; text-decoration: none; }
+    .title-search:hover { background: #91e3b9; color: #092619; }
+    .resource-links, .links, footer nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; }
+    a.action, .resource-links a, .links a, footer a, .example {
+      display: inline-flex; min-height: 44px; align-items: center;
+    }
+    form { margin-top: 1.05rem; }
+    form label, summary { font-weight: 650; }
+    .row { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .45rem; margin: .3rem 0 .15rem; }
+    .row input { padding: .55rem .6rem; width: 100%; min-width: 0; min-height: 44px; border: 1px solid #75879b; border-radius: .4rem; background: var(--canvas); color: var(--text); font: inherit; }
+    input::placeholder { color: #a5b5c9; opacity: 1; }
+    button, input[type=file]::file-selector-button { padding: .55rem .85rem; background: var(--primary); color: white; }
+    button:hover, input[type=file]::file-selector-button:hover { background: #2464c6; }
+    .lookup details { border-top: 1px solid var(--line); }
+    summary { min-height: 44px; padding-block: .65rem; cursor: pointer; color: var(--action); }
+    input[type=file] { max-width: 100%; min-height: 44px; font: inherit; }
+    .note { color: var(--muted); margin: .2rem 0 .65rem; }
+    .resource-group + .resource-group { margin-top: .65rem; padding-top: .75rem; border-top: 1px solid var(--line); }
+    .resource-links { gap: 0 1.15rem; }
+    .result { margin-bottom: 1rem; }
+    .result p, .result li { max-width: 80ch; }
+    .result h3 { margin-top: 1.25rem; }
+    .result ul { padding-inline-start: 1.35rem; }
+    .result li { margin-block: .35rem; }
+    .rx { display: block; white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-word;
+      font: .9rem/1.55 "IBM Plex Mono", ui-monospace, Consolas, monospace; padding: .85rem 1rem;
+      border: 1px solid var(--line); border-radius: .4rem; background: var(--canvas); color: var(--text); }
+    #resultTitle { font-weight: 600; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); padding-block: 1rem; }
+    footer .frame { display: grid; gap: .45rem; }
+    footer small { color: var(--muted); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+    @media (max-width: 45rem) {
+      header .frame { padding-block: .15rem; }
+      .paths { grid-template-columns: minmax(0,1fr); gap: .7rem; }
+      .panel h2 { margin-bottom: .65rem; }
+      form { margin-top: .7rem; }
+    }
+    @media (max-width: 22rem) {
+      .frame { width: calc(100% - 1.25rem); }
+      main { padding-top: .65rem; }
+      .intro { margin-bottom: .65rem; }
+      .panel { padding: .8rem; }
+      .row { gap: .35rem; }
+      .row input, .row button { font-size: .94rem; }
+      .resource-links { gap: 0 .8rem; }
+    }
   
-  .motto{ text-align:center; width:100%; margin:18px 0 0; color:rgba(166,179,195,.55); font-size:11px; letter-spacing:.3px; }
-
-  /* link-card keep same look */
-  a.card{display:block; color:inherit; text-decoration:none;}
-  a.card:focus-visible{outline:2px solid rgba(87,166,255,.55); outline-offset:3px; border-radius:16px;}
+header .frame{display:flex;align-items:center;justify-content:space-between;gap:.75rem}header .ev424-home-link{width:auto!important}header a{white-space:normal}
+.landing{max-width:57rem}.landing h1{font-size:clamp(1.8rem,4vw,3.55rem);max-width:24ch;line-height:1.18}.case{border-top:3px solid #80bcff;background:#131c28;padding:clamp(1rem,3vw,2rem);border-radius:.6rem;margin:1.4rem 0}.case h2{color:#eef3f9}.steps,.uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.steps{list-style:none;padding:0}.steps li{border-left:2px solid #47617d;padding:.4rem .7rem}.steps strong,.steps span,.uses strong{display:block}.steps span,.uses p{color:var(--muted)}.steps code{font-size:.84rem}.case a,.landing>a,.kernel{display:inline-flex;align-items:center;min-height:44px}.uses{grid-template-columns:repeat(2,minmax(0,1fr))}.uses p{margin:.4rem 0}.kernel{background:#80bcff;color:#18212b!important;padding:.6rem .85rem;border-radius:.4rem;font-weight:750;text-decoration:none}
+body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing,main:has(#result:not([hidden])) .workspace{display:none}
+#resultTag{overflow-wrap:anywhere}#result .digests{margin-top:1rem}#result code{overflow-wrap:anywhere}
+@media(max-width:650px){header .frame{flex-wrap:wrap}header .ev424-home-link{justify-content:flex-start}.steps{grid-template-columns:1fr;gap:.35rem}.case{margin:.8rem 0}.uses{grid-template-columns:1fr}}
 </style>
-</head>
-
-<body>
-  <div class="bg"></div>
-
-  <main class="wrap">
-    <header class="topbar">
-      <div class="brand">
-        <span class="brandidentity">──── <span class="branddot" aria-hidden="true">●</span> ────    EV424  Verification Kernel</span>
-      </div>
-
-      <div class="topright">
-<div class="toplinks" aria-label="trusted links">
-          <span class="pill"><a class="toplink" href="mailto:ev424.verify@gmail.com" aria-label="EV424 contact email">ev424.verify<!-- ev424-no-cfemail -->&#64;gmail.com</a></span>
-          <a class="toplink" href="https://github.com/ev424verify/ev424-hub/blob/main/README.md" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="toplink" href="https://www.linkedin.com/in/wonseo-lee-b465b73a6" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<link rel="stylesheet" href="/ev424-wordmark.css">
+  <noscript><style>.lookup form, .lookup details { display: none; }</style></noscript>
+<style>
+.landing{max-width:none}body.home:has(.landing):has(#result[hidden]) main{padding-top:1rem}.exhibit{margin:0;border-radius:.55rem;overflow:hidden;background:#13171b}.exhibit .atlas-launch{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(290px,34vw,425px);text-decoration:none;color:#fff;background:#13171b}.atlas-launch img{position:absolute;z-index:-1;inset:0 0 0 auto;width:74%;height:100%;object-fit:contain;object-position:right center;mask-image:linear-gradient(90deg,transparent,#000 21%)}.atlas-copy{margin-left:4.5%;max-width:40%}.atlas-copy p{margin:0 0 .55rem;color:#c3d1da;font-size:.88rem}.landing .atlas-copy h1{font-size:clamp(1.45rem,2.75vw,2.35rem);letter-spacing:-.035em}.atlas-action{display:inline-flex;align-items:center;min-height:44px;margin-top:.55rem;color:#91caff;text-decoration:underline;text-underline-offset:.28rem}.exhibit figcaption,.records{display:flex;align-items:center;justify-content:space-between;gap:.45rem 1.5rem}.exhibit figcaption{border-top:1px solid #333d46;color:#b9c7d0;font-size:.92rem;padding:.4rem 4.5%;flex-wrap:wrap}.exhibit figcaption a,.records a{display:inline-flex;align-items:center;min-height:44px}.records{padding:1.25rem 0}.records h2{font-size:1.3rem}.records p{color:#b8c5cf;margin:.35rem 0 0}.records a{background:#85d9a9;color:#09291a;font-weight:680;border-radius:.3rem;padding:.55rem 1rem;text-decoration:none;white-space:nowrap}.atlas-launch:focus-visible{outline-offset:-4px}.case{margin-top:0}
+@media(max-width:640px){.exhibit .atlas-launch{display:flex;flex-direction:column;align-items:flex-start;min-height:0}.atlas-launch img{position:static;width:100%;height:auto;mask-image:none;z-index:0}.atlas-copy{max-width:none;margin:0;padding:.65rem 1rem .25rem}.atlas-copy p{margin:0 0 .25rem}.atlas-action{margin:0}.exhibit figcaption{padding:.5rem 1rem;gap:0}.records{align-items:flex-start;flex-direction:column;padding:1rem 0;gap:.7rem}.records p{font-size:.94rem}}</style><style>.ev424-mast .home-actions{display:flex;align-items:center;gap:clamp(.7rem,2vw,1.5rem);flex-wrap:wrap}.ev424-mast .kernel-direct{background:#174775;color:#f5f9ff;border:1px solid #699ed4;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.45rem .85rem;border-radius:.35rem;font-weight:680;text-decoration:none}.kernel-direct small{border-left:1px solid #78a6d0;padding-left:.5rem;color:#d1e5f9;font-weight:500}.kernel-direct:hover{background:#245a89}@media(max-width:820px){.ev424-mast .frame{display:flex;flex-direction:column;align-items:stretch;gap:.15rem}.ev424-mast .home-actions{justify-content:space-between}.ev424-mast .kernel-direct{padding:.35rem .65rem}}</style><style>.landing .engine h1{font-size:clamp(1.4rem,2.6vw,2.2rem);max-width:none;letter-spacing:-.035em}.engine{padding:.35rem 0 1.3rem}.engine p{max-width:74ch}.domains,.integration{margin-top:1.5rem}.choices{display:flex;gap:.45rem;flex-wrap:wrap;margin:.85rem 0}.choices button{background:#172533;border:1px solid #47617b;color:#dce9f6;padding:.45rem 1rem}.choices button[aria-pressed=true]{border-color:#80bcff;background:#244a70;color:#fff}.domains article{padding:1.2rem;background:#131c26;border-left:3px solid #81bdff}.domains h3{font-size:1.2rem}.domains dl{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1rem 0 0}.domains dt{color:#a7cfff;font-weight:700}.domains dd{margin:.25rem 0 0}.integration a{display:inline-flex;align-items:center;min-height:44px}@media(max-width:650px){.domains dl{grid-template-columns:1fr}.engine{gap:.55rem}.engine p{font-size:.95rem}}</style><style>.domains article{background:transparent;border:0;border-top:1px solid #344456;padding:1.4rem 0;scroll-margin-top:1rem}.field-name{font-weight:700;color:#96c9ff;margin:0 0 .4rem}.jump{display:flex;align-items:center;gap:.65rem;margin:.65rem 0 1rem}.jump label{color:#b9c6d3}.jump select{font:inherit;color:#eef3f9;background:#182534;border:1px solid #546c82;min-height:44px;border-radius:.3rem;padding:.4rem .65rem}.integration{border-top:1px solid #344456;padding-top:1.3rem}</style><style>.principles{margin:2rem 0}.principle-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:1rem}.principle-grid article{border-top:1px solid #536d82;padding:.8rem 0}.principle-grid article p{margin:0;color:#a1cfff;font-weight:650}.principle-grid h3{margin:.35rem 0;font-size:1.1rem}.principle-grid article div,.domains>p{color:#c5d1dc;line-height:1.65}@media(max-width:720px){.principle-grid{grid-template-columns:1fr;gap:.25rem}}</style><style>.principle-grid article .custody-note{margin-top:.7rem;border-left:2px solid #80bcff;padding-left:.65rem;color:#d3e8ff;line-height:1.55;font-weight:500}</style><style>.domains h2{margin-bottom:1rem}.domains details{border-top:1px solid #344456}.domains details:last-child{border-bottom:1px solid #344456}.domains summary{list-style:none;display:grid;grid-template-columns:4.2rem 1fr auto;align-items:center;gap:.65rem;padding:.85rem .2rem;min-height:48px;cursor:pointer}.domains summary::-webkit-details-marker{display:none}.domains summary:after{content:"＋";font-weight:400;color:#96c9ff}.domains details[open]>summary:after{content:"−"}.domains .field-label{color:#96c9ff;font-size:.9rem}.domains details p{max-width:68ch;margin:0 1.6rem 1rem 5.05rem;color:#c5d1dc;line-height:1.65}@media(max-width:650px){.domains summary{grid-template-columns:2.8rem 1fr auto;gap:.4rem}.domains details p{margin-left:.2rem}}</style><style>.engine #film-launch{margin-top:.6rem;min-height:44px;display:inline-flex;align-items:center;gap:.55rem;color:#a7d2ff;border:1px solid #4b7298;background:#13283c;padding:.35rem .8rem;text-decoration:none;border-radius:.35rem}.engine #film-launch:hover{background:#203b53}#film{background:#101c29;color:#eff5ff;border:1px solid #537392;border-radius:.65rem;padding:1rem;width:min(100% - 1.25rem,38rem);max-height:94vh;max-height:94dvh;overflow:auto}#film::backdrop{background:#05090edc}#film header,#film footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem}#film header{margin-bottom:.4rem}#film-close,#film select{font:inherit;color:#eaf4ff;background:#1d3448;min-height:44px;border-radius:.3rem;padding:.4rem .6rem}#film video{display:block;width:100%;height:min(61vh,36rem);height:min(61dvh,36rem);background:#080f16;margin:.6rem 0}#film footer{padding:0}#film footer a{min-height:44px;display:inline-flex;align-items:center}</style><style>.domains>p{margin:.35rem 0 1rem}.domains h2{margin-bottom:.25rem}.domains summary{grid-template-columns:5.8rem 1fr auto}.field-label{border-right:1px solid #40566a}@media(max-width:650px){.domains summary{grid-template-columns:minmax(0,1fr) auto;gap:.22rem .65rem}.domains summary .field-label{grid-column:1;border:0}.domains summary span:nth-child(2){grid-column:1}.domains summary:after{grid-column:2;grid-row:1/3}}</style><style>.domains>p{margin:.35rem 0 1rem}.domains h2{margin-bottom:.25rem}.domains summary{grid-template-columns:5.8rem 1fr auto}.field-label{border-right:1px solid #40566a}@media(max-width:650px){.domains summary{grid-template-columns:minmax(0,1fr) auto;gap:.22rem .65rem}.domains summary .field-label{grid-column:1;border:0}.domains summary span:nth-child(2){grid-column:1}.domains summary:after{grid-column:2;grid-row:1/3}}</style><style>.original-receipt{margin:.65rem 0}.original-receipt>summary{display:flex;gap:.7rem;align-items:center;min-height:48px;padding:.6rem .85rem;color:#a2ebc7;border:1px solid #63ae8b;background:#132c25;border-radius:.4rem;cursor:pointer}.original-receipt>summary::-webkit-details-marker{display:none}.original-receipt>summary::before{content:"";width:.85rem;height:1.1rem;border:1.5px solid currentColor;border-radius:2px;background:repeating-linear-gradient(to bottom,transparent 0 3px,currentColor 3px 4px) center/55% 50% no-repeat}.original-receipt>summary::after{content:"＋";margin-left:auto}.original-receipt[open]>summary::after{content:"−"}</style><style>.across-fields{margin:1.75rem 0}.across-fields>p{max-width:70ch;color:#c5d1dc;line-height:1.6}.use-examples>summary{color:#a7d2ff;cursor:pointer;min-height:44px;padding:.65rem 0;border-block:1px solid #344456}.use-examples>.domains{margin-top:.45rem}</style><style>.proof-note{border-left:2px solid #74b4ea;padding:.2rem 1rem;margin:0 0 1.1rem}.proof-note h2{font-size:1.05rem}.proof-note p{color:#c5d1dc;max-width:78ch;margin:.35rem 0 0}.proof-tools{display:flex;align-items:baseline;gap:0 1.2rem;flex-wrap:wrap}.proof-tools a,.proof-tools summary{min-height:44px;padding:.55rem 0;color:#9dcfff;cursor:pointer}.proof-tools a{display:inline-flex;align-items:center}.proof-tools figure{display:flex;align-items:center;gap:1.3rem;max-width:42rem;margin:.2rem 0 .8rem}.square-graph{position:relative;border:2px solid #89bded;background:#192a39;flex:0 0 50px;height:50px;margin:.3rem}.square-graph i{position:absolute;background:#a7e5c8;border-radius:50%;width:9px;height:9px}.square-graph i:nth-child(1){left:-5px;top:-5px}.square-graph i:nth-child(2){right:-5px;top:-5px}.square-graph i:nth-child(3){right:-5px;bottom:-5px}.square-graph i:nth-child(4){left:-5px;bottom:-5px}</style><style>.scene{display:grid;place-items:center;min-width:0;container-type:inline-size}.pages{width:100%;height:72cqw;position:relative;perspective:900px}.sheet{box-sizing:border-box;position:absolute;width:45%;height:72%;padding:4% 3.4%;border:1px solid #d1d5da;background:linear-gradient(122deg,#f6f5ee,#cdd2d5 85%);box-shadow:2px 3px #8a929b,4px 6px #555c63,9px 14px 22px #0009;color:#1a2934}.prior{left:10%;top:6%;transform:rotateY(-20deg) rotateZ(-12deg);filter:brightness(.81)}.now{left:44%;top:19%;transform:rotateY(-18deg) rotateZ(9deg)}.papertop{display:flex;align-items:center;justify-content:space-between;font:bold 3.9cqw Georgia,serif;border-bottom:1px solid #7e8c97;padding-bottom:3%}.papertop span{font:1.35cqw Arial}.pubno{font:600 2.15cqw monospace;color:#2c5772;margin:10% 0 4%}.papertitle{font:bold 3.9cqw/1.05 Georgia,serif;letter-spacing:-.045em}.printlines{height:12%;width:76%;margin-top:8%;background:repeating-linear-gradient(to bottom,#85939a 0 1px,transparent 1px 5px)}.paperfoot{position:absolute;bottom:7%;left:8%;right:8%;font:1.35cqw/1.3 Arial}.beam{position:absolute;left:5%;right:5%;top:53%;height:2px;transform:rotate(-9deg);background:linear-gradient(90deg,transparent,#ffe47a 15%,#fff7ab 66%,transparent);box-shadow:0 0 9px #ffe0757a}
+.case26{background:radial-gradient(ellipse at 68% 46%,#27303a,#0f141a 52%,#080b10 86%);margin:0;border:1px solid #36424b;border-radius:9px;overflow:hidden}.case26 .art{display:grid;grid-template-columns:40% 60%;align-items:center;min-height:240px}.case26 .copy{padding:20px 0 20px clamp(18px,3vw,42px)}.case26 .copy p{font:600 12px/1.4 monospace;letter-spacing:.04em;color:#9ac3e3;margin:0 0 9px}.case26 .copy h2{font-size:clamp(19px,2.2vw,28px);line-height:1.15;letter-spacing:-.025em;margin:0 0 18px;color:#f3f6f8}.case26 .copy div{font-size:16px;font-weight:600;margin-top:6px;color:#e6edf2}.case26 .copy i{font:600 16px monospace;color:#91e5b6;margin-right:8px}.case26 .copy div+div i{color:#aacbf2}.case26 a{display:inline-flex;min-height:44px;align-items:center;color:#9bcaff;text-underline-offset:4px;font-size:14px}.case26 .scene{max-width:510px;width:100%;margin:auto}.case26 .pages{height:65cqw}.glasscase+.exhibit{margin-top:16px}.glasscase+.exhibit .atlas-launch{min-height:118px}.glasscase+.exhibit .atlas-launch img{width:42%}.glasscase+.exhibit .atlas-copy h2{font-size:22px;margin:0}
+@media(max-width:640px){.case26 .art{display:flex;flex-direction:column-reverse}.case26 .scene{width:86%}.case26 .pages{height:66cqw}.case26 .copy{width:100%;padding:4px 18px 10px;box-sizing:border-box}.case26 .copy h2{margin-bottom:8px}.case26 .copy p{margin-bottom:5px}.glasscase+.exhibit .atlas-launch{display:flex;flex-direction:row;align-items:center;min-height:108px}.glasscase+.exhibit .atlas-launch img{position:absolute;right:0;left:auto;height:100%;z-index:-1}.glasscase+.exhibit .atlas-copy{max-width:62%}}
+</style><style>
+.glasscase{position:relative;isolation:isolate;overflow:hidden;border:1px solid #374553;border-radius:10px;background:radial-gradient(ellipse at 74% 52%,#233748,#101923 48%,#090d12 83%);color:#f3f8fc}.recordfold{border:0;background:transparent;padding:0;margin:0}.recordfold summary{min-height:300px;display:grid;grid-template-columns:40% 60%;align-items:center;cursor:pointer;list-style:none;padding:0}.recordfold summary::-webkit-details-marker{display:none}.introcopy{display:grid;gap:10px;padding:26px clamp(18px,3vw,46px);justify-items:start}.introcopy>small,.edge span,.stamp small{font:600 12px/1.4 monospace;letter-spacing:.06em;color:#add6f0}.introcopy>b{font-size:clamp(20px,2vw,27px);line-height:1.16}.foldbtn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:1px solid #83bdf2;border-radius:5px;background:#193950;color:#ecf7ff;font-weight:650}.foldbtn i{font-style:normal}.recordfold summary:focus-visible{outline:3px solid #aad8ff;outline-offset:-4px}.recordfold:not([open]) .whenopen,.recordfold[open] .whenclosed{display:none}.panes{position:absolute;pointer-events:none;right:2%;top:0;width:56%;height:300px;perspective:850px;display:flex;justify-content:center;align-items:center}.pane{position:absolute;box-sizing:border-box;width:clamp(175px,19vw,230px);height:228px;padding:18px;border:1px solid #bbdfefb2;border-radius:6px;background:linear-gradient(130deg,#b6eaff38 0%,#7997aa1f 36%,#b6d9ee44 79%,#f3fdff59);box-shadow:inset 2px 2px 1px #ecfaff49,inset -3px -3px 3px #9dcced36,3px 4px 0 #466477,4px 5px 0 #9fbac6,10px 16px 24px #0006;backdrop-filter:blur(5px);transition:transform .38s ease,background .3s}.edge{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #a1c2d059;padding-bottom:7px}.edge b{font:600 22px Georgia,serif}.edge span{font-size:10px}.doctitle{font:600 21px/1.1 Georgia,serif;margin:14px 0 12px;color:#f1faff}.traces{height:23px;width:68%;background:repeating-linear-gradient(0deg,#adc7d844 0 1px,transparent 1px 7px)}.first{transform:translate(-9px,-8px) rotateY(-16deg) rotateZ(-6deg)}.second{transform:translate(9px,8px) rotateY(-16deg) rotateZ(-6deg)}.glasscase:not(:has(details[open])) .first>*{visibility:hidden}.stamp{display:none}.glasscase:has(details[open]) .first{transform:translateX(-54%) rotateZ(-2deg)}.glasscase:has(details[open]) .second{transform:translateX(54%) rotateZ(2deg)}.glasscase:has(details[open]) .stamp{position:absolute;bottom:14px;left:18px;display:grid}.stamp strong{font-size:21px;color:#a5edc6}.second .stamp strong{color:#c4e2ff}.casefoot{padding:0 clamp(18px,3vw,46px) 12px}.casefoot a{display:inline-flex;align-items:center;min-height:44px;color:#a6d3ff}.glasscase+.exhibit{margin-top:16px}
+@media(hover:hover) and (pointer:fine){.glasscase:hover:not(:has(details[open])) .first{transform:translate(-13px,-9px) rotateY(-24deg) rotateZ(-8deg)}.glasscase:hover:not(:has(details[open])) .second{transform:translate(10px,5px) rotateY(-24deg) rotateZ(-8deg)}}
+@media(max-width:770px){.recordfold summary{grid-template-columns:1fr;min-height:0}.introcopy{padding:17px 18px 0;gap:6px}.glassspace{height:230px}.panes{bottom:0;top:auto;width:100%;right:0;height:230px}.glasscase:has(details[open]) .panes{bottom:56px}.pane{width:44%;max-width:190px;height:181px;padding:11px}.doctitle{font-size:clamp(14px,3.6vw,18px);margin:8px 0}.edge b{font-size:17px}.edge span{font-size:9px}.stamp strong{font-size:18px}.stamp small{font-size:10px}.glasscase:has(details[open]) .stamp{bottom:10px;left:11px}.traces{height:16px}.casefoot{height:56px;box-sizing:border-box}}
+@media(prefers-reduced-motion:reduce){.pane{transition:none}}
+</style><style>.recordfold[open] summary{min-height:0;display:block}.recordfold[open] .glassspace,.glasscase:has(.recordfold[open]) .panes{display:none}.recordfold[open] .introcopy{padding-bottom:10px}.choices,.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2vw,25px)}#trial{margin:0;padding:0 clamp(12px,3vw,46px) 22px;display:block}.choice{display:block;cursor:pointer;position:relative;min-height:155px;padding:clamp(9px,2vw,24px);border:1px solid #8aabbc;border-radius:6px;background:linear-gradient(135deg,#314758,#1a2835);box-shadow:2px 4px #516577}.choice:has(:checked){outline:2px solid #a8deff;background:#314d62}.choice>span{display:flex;align-items:center;gap:6px;font-weight:650}.choice input{width:18px;height:18px;margin:0}.choice>b,.choice em{display:block;font-family:Georgia,serif}.choice>b{border-bottom:1px solid #7791a2;padding:10px 0 4px;font-size:22px}.choice small{font:12px monospace}.choice em{font-size:clamp(15px,2vw,24px);line-height:1.15;margin:10px 0;font-style:normal}.choice i{display:block;width:62%;height:16px;background:repeating-linear-gradient(0deg,#a8c4d355 0 1px,transparent 1px 5px)}#trial button{display:block;margin:16px 0 0;padding:8px 18px;min-height:44px;background:#aceacd;color:#14291f;border:0;border-radius:5px;font-weight:bold;cursor:pointer}#trial button:disabled{opacity:.55}.reading{min-width:0}.reading strong{display:block}.reading code{display:block;font:13px/1.5 monospace;overflow-wrap:anywhere;color:#bdcfdc}.readings{margin:12px 0}.glasscase #outcome a{display:inline-block;line-height:44px;color:#a6d3ff}</style><style>.euler-check[open]{flex-basis:100%;min-width:0}.euler-body{max-width:70ch;margin:0 0 .8rem}.euler-body h3{font-size:1rem;color:#edf3f7;margin:.7rem 0 .3rem}.euler-body p{line-height:1.48}.euler-cases{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.euler-cases article{border-left:2px solid #698cab;padding-left:.8rem}.euler-body .euler-source{font-size:.83rem;color:#acbdc9}@media(max-width:600px){.euler-cases{grid-template-columns:1fr;gap:.3rem}}</style><style>.contact-address{font-style:normal;line-height:1.55;color:var(--muted);margin:1rem 0}.contact-address strong{color:var(--text)}</style><style>.compare-line{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;max-width:100%}.case-motto{font-size:.8125em;font-weight:400;line-height:1.45;color:#c5cbd1;white-space:nowrap}.case-motto>span{color:#d6c9a2}</style></head>
+<body class="home">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="ev424-mast"><div class="frame">
+    <a class="ev424-home-link" href="/" aria-label="EV424 Verification Kernel home"><span class="brandidentity" translate="no">──── <span class="branddot" aria-hidden="true">●</span> ────    EV424  Verification Kernel</span></a>
+  <nav class="home-actions"><a href="/public_data/">Public index</a><a class="kernel-direct" href="/download/EV424_PUBLIC_LINUX_DISTRIBUTION_V3.tar.gz" download><span aria-hidden="true">↓</span><span>Download kernel</span><small>Linux V3</small></a></nav></div></header>
+  <main id="main" class="frame">
+<section class="landing"><div class="records engine"><div><h1>EV424 independent verification engine</h1><p>EV424 checks whether a file matches the bytes recorded from its official source. Each receipt gives others the source, fingerprint and method to repeat the check.</p><a id="film-launch" href="/media/EV424_Verification_EN.mp4" aria-haspopup="dialog"><span aria-hidden="true" style="width:0;height:0;border-block:5px solid transparent;border-left:8px solid currentColor"></span> <span>Watch the verification</span></a></div><a href="/find.html">Find a document →</a></div><aside class="proof-note"><h2>Mathematical proof, checked in Lean</h2><p>EV424 used Lean to check a proof of Euler’s formula for finite connected plane graphs: <strong translate="no">V − E + F = 2</strong>.</p><p class="proof-result"><strong>Recorded Lean run:</strong> 23 theorems and 1 definition checked. No declaration depended on <code translate="no">sorryAx</code>, the axiom used for an unfinished proof.</p><div class="proof-tools"><a href="/proofs/euler-plane-graphs.pdf#page=2">Inspect the checks and run record (PDF, pp. 2–3) ↗</a><details class="euler-check"><summary>How the proof handles a new edge</summary><div class="euler-body"><p>In a valid plane drawing, adding one edge has two possible effects. Both preserve Euler’s formula, <strong translate="no">V − E + F = 1 + C</strong>, where C counts connected components.</p><div class="euler-cases"><article><h3>Join two components</h3><p>If the endpoints were disconnected, the new edge joins their components. The face count stays the same. Both sides of the formula decrease by one.</p></article><article><h3>Split one face</h3><p>If a path already joins the endpoints, the new edge splits a face. One new face balances one new edge. Both sides keep their previous values.</p></article></div><h3>Finite check on six vertices</h3><p>EV424 tested all <strong>512</strong> subsets of nine edges, including a loop and a parallel edge. Across <strong>2,304</strong> single-edge insertions, <strong>1,460</strong> preserved the face count and <strong>844</strong> increased it by one.</p><p>Face counts were checked independently from the drawing coordinates and from boundary chains modulo two. The sum of absolute Euler residuals was <strong>0</strong>.</p><p class="euler-source">Proof record <span translate="no">HIST-012-C2.90-I1-R1</span> · page 2</p></div></details></div></aside><section class="glasscase"><details class="recordfold"><summary><span class="introcopy"><b>In the age of AI, can you tell by looking whether two files are the same?</b><span class="compare-line"><span class="foldbtn"><span class="whenclosed">Compare two records</span><span class="whenopen">Close comparison</span></span><span class="case-motto">Don’t trust me. <span>Verify.</span></span></span></span><span class="glassspace"></span></summary><form id="trial"><div class="choices"><label class="choice"><span><input type="radio" name="guess" value="A"> File A</span><b>NIST <small>SP 800-228</small></b><em>Guidelines for API Protection for Cloud-Native Systems</em><i aria-hidden="true"></i></label><label class="choice"><span><input type="radio" name="guess" value="B"> File B</span><b>NIST <small>SP 800-228</small></b><em>Guidelines for API Protection for Cloud-Native Systems</em><i aria-hidden="true"></i></label></div><button type="submit" disabled>Check with EV424</button><div id="outcome" aria-live="polite"></div></form></details><div class="panes"><div class="pane first"><div class="edge"><b>NIST</b><span>SP 800-228</span></div><div class="doctitle">Guidelines for API Protection for Cloud-Native Systems</div><div class="traces" aria-hidden="true"></div><div class="stamp"><small>Issuance</small><strong>Match</strong></div></div><div class="pane second"><div class="edge"><b>NIST</b><span>SP 800-228</span></div><div class="doctitle">Guidelines for API Protection for Cloud-Native Systems</div><div class="traces" aria-hidden="true"></div><div class="stamp"><small>Revalidation</small><strong>Mismatch</strong></div></div></div></section><figure class="exhibit"><a class="atlas-launch" href="https://ev424-brain-atlas-demo.leews78799262.chatgpt.site/?view=atlas"><img src="/atlas-visual/brain-render.webp" width="1000" height="563" alt=""><div class="atlas-copy"><p>Application example · Medical research</p><h2>Human Brain Atlas</h2><span class="atlas-action">Launch atlas ↗</span></div></a><figcaption><span>Explore brain sections and MNI coordinates.</span><a href="/?q=EV424-ENTRY-000189">Demo PDF receipt · 000189 →</a></figcaption></figure><section class="principles"><h2>How verification works</h2><div class="principle-grid"><article><p>Integrity</p><h3>Has the file changed?</h3><div>Compare the file’s cryptographic fingerprint (SHA-256) with the one on the receipt. A different fingerprint means the bytes changed. An official correction can also cause a mismatch.</div></article><article><p>Reproducibility</p><h3>Can someone else check it too?</h3><div>The receipt gives the source and the steps. Anyone who checks the same file by the same method obtains the same fingerprint.</div></article><article><p>Non-custody</p><h3>Can I check a file without entrusting the original to EV424?</h3><div>Get the original from the publisher. The EV424 receipt records the official source, the file fingerprint at the time of verification and the comparison method. Use them to check whether your copy matches the recorded file.</div><p class="custody-note">The public verification ledger stores no copies of source documents. Even if the ledger is disclosed, it contains no such copies to take.</p></article></div></section><section class="across-fields"><h2>Is this the same file you relied on?</h2><p>Whenever a person or an AI system needs to check a file against a recorded source, the same verification method applies across fields.</p><p>Start with a file you received, cited or used as input. Find the receipt for its official source and compare your file’s SHA-256 with the recorded fingerprint. Share the receipt ID so the next person or system can repeat the check.</p><details class="use-examples"><summary>Explore examples from different fields</summary><div class="domains"><details name="uses" id="use-work" open><summary><span class="field-label">Handoffs</span> <span>Two files in the handoff folder are marked final</span></summary><p>Compare both files with the fingerprint on the receipt from the review. The next owner can identify a matching copy without retracing the email thread.</p></details><details name="uses" id="use-ai"><summary><span class="field-label">AI</span> <span>An AI assistant gives a different answer to the same question</span></summary><p>Save the receipt ID alongside the source PDF used in each run. Compare each input file’s SHA-256 with the fingerprint in the public JSON. A reviewer can open the same ID to inspect the evidence. This checks whether the source file changed. Assessing the answer’s accuracy is a separate step.</p></details><details name="uses" id="use-research"><summary><span class="field-label">Research</span> <span>A colleague asks for the table behind your analysis</span></summary><p>Check the supplement against the publisher file’s receipt and add its ID to your analysis notes. Your colleague can check the input before rerunning the analysis.</p></details><details name="uses" id="use-finance"><summary><span class="field-label">Finance</span> <span>A revised filing appears just before you submit a report</span></summary><p>Compare the cited PDF and the new filing against the existing receipt. If the fingerprints differ, check the issuer’s notice to see whether the figures you cited need review.</p></details><details name="uses" id="use-medicine"><summary><span class="field-label">Healthcare</span> <span>A trainee asks which guideline everyone received</span></summary><p>Compare the distributed PDF with the receipt for the publisher’s guideline. The training coordinator can follow up with teams that received a different copy.</p></details></div></details></section><div class="integration"><h2>Pass on the receipt ID with the file</h2><p>For example, add EV424-ENTRY-000006 beside the NIST citation in a report. A colleague can open the receipt, and software or AI can look up the same ID in the public JSON. Both can trace which file was checked and when.</p><a href="/public_data/discovery.json">Public index JSON →</a> · <a href="/?q=EV424-ENTRY-000006">Recorded example · Why the NIST PDF differed on recheck →</a></div></section>    <p role="status" class="sr-only" id="feedback" aria-live="polite" lang="en"></p>
+    <section id="result" class="result" aria-labelledby="resultTag" lang="en" hidden>
+      <h2 id="resultTag" tabindex="-1"></h2>
+      <p id="resultTitle"></p>
+      <div id="context"></div>
+      <div id="resultBody"></div>
+      <div id="resultExtra"></div>
+    </section>
+    <section class="workspace"><h1>Find &amp; run</h1>        <div class="resource-group" style="margin:.8rem 0 1.2rem">
+          <h3>Linux kernel</h3>
+          <div class="resource-links">
+            <a href="https://github.com/ev424verify/ev424-hub/blob/main/INSTALL.md">Installation guide</a>
+            <a class="kernel" href="/download/EV424_PUBLIC_LINUX_DISTRIBUTION_V3.tar.gz" download>Download kernel (.tar.gz)</a>
+          </div>
         </div>
-      </div>
-    </header>
-
-    <section class="hero">
-      <h1>Evidence-Based Verification Engine</h1>
-      <p class="sub">
-        No performance claims.<br />
-        No subjective interpretation.<br />
-        Only reproducible, verifiable evidence.
-      </p>
-
-            <div class="panel" style="margin-top:12px">
-              <div class="k">TL;DR</div>
-              <div class="v">EV424 records a reproducible, non-custodial byte-sameness verification event (SHA-256 over raw bytes).</div>
-              <div class="v" style="font-weight:600;color:var(--muted);margin-top:6px">It does not judge truth/safety/meaning and does not host, mirror, or redistribute official documents. Not affiliated. Link-only.</div>
-              <div class="v" style="font-weight:600;color:var(--muted);margin-top:6px">Enter an ENTRY_ID or SHA-256 to view the deterministic FINAL RECEIPT and re-verify independently.</div>
-              <div class="k" style="margin-top:12px">3-step</div>
-              <div class="v" style="font-weight:600">1) Input: <a href="/?q=EV424-ENTRY-000028" style="color:var(--blue);text-decoration:underline;font-weight:700">EV424-ENTRY-000028</a> (example)</div>
-              <div class="v" style="font-weight:600">2) Output: FINAL RECEIPT (G1–G5 PASS/FAIL)</div>
-              <div class="v" style="font-weight:600">3) Re-verify: follow the receipt’s SHA-256 method (same bytes → same hash)</div>
-            </div>
-
-      <div class="cards">
-        <a class="card card--sha256" href="/sha256-fingerprint.html?v=c495d85d6dc219c1" aria-label="SHA-256 Digital Fingerprint">
-          <div class="k">Core Technology</div>
-          <div class="v">SHA-256 Digital Fingerprint</div>
-        </a>
-
-        <a class="card card--mode" href="/verification-mode.html?v=c33ef03fb77fc0fc" aria-label="Deterministic Verification">
-          <div class="k">Verification Mode</div>
-          <div class="v">Deterministic Verification</div>
-        </a>
-
-        <a class="card card--policy" href="/evidence-policy.html?v=42c799d147ed7b4b">
-          <div class="k">Evidence Policy</div>
-          <div class="v">REPRODUCIBLE ONLY</div>
-        </a>
-    </section>
-
-    <section class="panel">
-      <h2>Main Canvas</h2>
-
-      <div class="btnrow">
-        <a class="btn ghost" href="/public_data/index.html" target="_blank" rel="noopener">Open Main Site</a>
-        <a class="btn ghost" href="/public_docs/index_v2.html" target="_blank" rel="noopener">Public Docs (Viewer)</a>
-        <a class="btn ghost" href="/whitepaper.html" target="_blank" rel="noopener">Whitepaper (EN)</a>
-        <a class="btn ghost" href="/video/" target="_blank" rel="noopener">Video Passport</a>
-        <a class="btn ghost kernelDownload" href="/download/EV424_PUBLIC_LINUX_DISTRIBUTION_V3.tar.gz" download>EV424 Kernel Download</a>
-      </div>
-
-      <div class="note">
-        Note: This page verifies public evidence artifacts by hash/ID.
-      </div>
-    </section>
-    <section class="panel">
-      <h2>Verify by Hash / ID</h2>
-
-      <div class="formrow">
-        <label class="lbl" for="q">Enter SHA-256 or Evidence ID</label>
-        <div class="inputrow">
-          <input id="q" class="inp" placeholder="e.g., a401342c... or EV424-ENTRY-000001" autocomplete="off" spellcheck="false" />
-          <button id="checkBtn" class="btn blueBtn" type="button">Check Evidence</button>
+<div class="paths">
+      <section class="panel lookup" aria-labelledby="reader">
+        <h2 id="reader">Documents &amp; receipts</h2>
+        <a class="title-search" href="/public_data/"><span>Find by document title</span><span aria-hidden="true">→</span></a>
+        <form id="lookupForm" action="/" method="get">
+          <label for="q">Record ID or full SHA-256 hash</label>
+          <div class="row">
+            <input id="q" name="q" placeholder="EV424-ENTRY-000006" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+            <button id="checkBtn" type="submit">Look up</button>
+          </div>
+        </form>
+        <a class="example" href="/public_data/entries/EV424-ENTRY-000006.json" data-receipt-href="/?q=EV424-ENTRY-000006">NIST issuance receipt (JSON) · 000006</a>
+        <details>
+          <summary>Compare a file on this device</summary>
+          <p class="note" id="localHelp">Your browser calculates the file’s SHA-256 and compares it with the public index. Your file, its name and its fingerprint stay on this device.</p>
+          <label class="sr-only" for="localFile">Choose a file to compare</label>
+          <input type="file" id="localFile" aria-describedby="localHelp">
+        </details>
+        <noscript><p>Open the document catalog above to read public records. ID lookup and on-device file comparison require JavaScript.</p></noscript>
+      </section>
+      <section class="panel" aria-labelledby="technical">
+        <h2 id="technical">Developer resources</h2>
+        <div class="resource-group">
+          <h3>Public data</h3>
+          <div class="resource-links">
+            <a href="/public_data/discovery.json">Discovery index JSON</a>
+            <a href="/public_data/catalog.json">Issuance catalog JSON</a>
+            <a href="/public_data/summaries/EV424-ENTRY-000006.json">NIST example summary JSON</a>
+          </div>
         </div>
-      </div>
-
-      <div id="verify-help" class="help">
-        <div class="helpTitle">Search rules</div>
-        <div class="helpBody">Exact match only: Evidence ID (EV424-ENTRY-000001) or 64-hex SHA-256 (PASS hash).</div>
-      </div>
-
-      <div id="result" class="result" hidden>
-        <div class="resultHead">
-          <span id="resultTag" class="tag">RESULT</span>
-          <span id="resultTitle" class="resultTitle"></span>
+        <div class="resource-group">
+          <h3>Verification methods</h3>
+          <div class="resource-links">
+            <a href="/sha256-fingerprint.html">Core Technology · SHA-256</a>
+            <a href="/verification-mode.html">Verification Mode</a>
+          </div>
         </div>
-        <pre id="resultBody" class="pre"></pre>
-      </div>
-    </section>
-    <section class="panel">
-      <h2>Core Technology — Details</h2>
-      <ul class="bul">
-        <li>All documents are converted into 256-bit digital fingerprints.</li>
-        <li>Any single-bit modification is automatically detected.</li>
-        <li>Verification fails on any mismatch.</li>
-        <li>Tampering is structurally prevented.</li>
-      </ul>
-    </section>
-
-    <section class="panel">
-      <h2>Verification Mode — Details</h2>
-      <ul class="bul">
-        <li>Identical results are reproduced at all times.</li>
-        <li>Independent of environment, system, and operator.</li>
-        <li>Results remain invariant.</li>
-      </ul>
-    </section>
-
-    <section class="panel">
-      <h2>Evidence Policy — Details</h2>
-      <ul class="bul">
-        <li>Non-reproducible data is rejected.</li>
-        <li>Verification uses only official sources with clear provenance.</li>
-        <li>Only re-verifiable evidence is preserved.</li>
-      </ul></section></main>
-
+        <div class="resource-group">
+          <h3>Policies &amp; whitepaper</h3>
+          <div class="resource-links">
+            <a href="/evidence-policy.html">Evidence Policy</a>
+            <a href="/whitepaper.html">Whitepaper and policy text</a>
+          </div>
+        </div>
+      </section>
+    </div>
+</section>
+  </main><dialog id="film" aria-labelledby="film-title"><header><h2 id="film-title">EV424 verification</h2><button id="film-close" type="button">Close</button></header><label for="film-lang">Video language</label> <select id="film-lang"><option value="EN">English · 52s</option><option value="KO" lang="ko">한국어 · 48초</option></select><video id="film-video" controls playsinline preload="none"></video><footer><a id="film-direct" href="/media/EV424_Verification_EN.mp4">Open video file</a><a href="/?q=EV424-ENTRY-000006">View receipt 000006 →</a></footer><details><summary>Read the video transcript</summary><p>Does the same web address always lead to the same file? Let’s look at a real verification record from EV424.</p><p>We download the official document again and calculate its cryptographic fingerprint from every byte in the file. This fingerprint is called a hash.</p><p>In February, the fingerprints matched when the file was downloaded again. The check passed. In June, the same address returned a PDF with a different fingerprint. The check failed because the file’s bytes had changed.</p><p>The original comes from the publisher. The public verification ledger stores no copy of the document.</p><p>Receipt number six records the official source, the fingerprint, and the comparison method. Anyone can use that information to repeat the check.</p></details></dialog>
+  <footer><div class="frame">
+    <nav aria-label="Other public resources">
+      <a href="/public_docs/index_v2.html">Public guides</a>
+      <a href="/video/">Video passports</a>
+    </nav>
+    <div class="links">
+      <a href="mailto:ev424.verify@gmail.com">Email EV424</a>
+      <a href="https://github.com/ev424verify/ev424-hub">GitHub repository</a>
+      <a href="https://www.linkedin.com/in/wonseo-lee-b465b73a6">LinkedIn</a>
+    </div>
+    <address class="contact-address" lang="en"><strong>Contact address</strong><br>NOVA CENTER, 11F, Owners Tower<br>28, Hwangsaeul-ro 200beon-gil, Bundang-gu<br>Seongnam-si, Gyeonggi-do 13595, Republic of Korea</address><p class="translation-help">To read this site in your language, choose Translate in your browser.</p><small lang="en">Accuracy(4)=Truth(2)=Life(4)</small>
+  </div></footer>
   <script>
-(() => {
-// EV424_LOADING_PATCH_APPLIED
-  const TOC_URL = "/public_data/toc.json";
+  (() => {
+    "use strict";
+    const form = document.getElementById("lookupForm");
+    const input = document.getElementById("q");
+    const localFile = document.getElementById("localFile");
+    const result = document.getElementById("result");
+    const tag = document.getElementById("resultTag");
+    const title = document.getElementById("resultTitle");
+    const context = document.getElementById("context");
+    const body = document.getElementById("resultBody");
+    const historyPanel = document.getElementById("resultExtra");
+    const feedback = document.getElementById("feedback");
+    const entryPattern = /^EV424-ENTRY-\d{6}$/i;
+    const hashPattern = /^[0-9a-f]{64}$/i;
+    const hashLabels = {
+      issuance_pdf: "PDF recorded at issuance",
+      issuance_result: "Issuance result fingerprint",
+      revalidation_pdf: "PDF observed at revalidation",
+      entry_json: "Public entry JSON bytes",
+      legacy_lookup: "Legacy catalog lookup digest",
+      catalog_result: "Result digest listed by the issuance catalog"
+    };
+    let activeRequest = 0;
 
-  const qEl = document.getElementById("q");
-  const checkBtn = document.getElementById("checkBtn");
+    function element(name, text) {
+      const node = document.createElement(name);
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
 
-  const resultWrap = document.getElementById("result");
-  const resultTag = document.getElementById("resultTag");
-  const resultTitle = document.getElementById("resultTitle");
-  const resultBody = document.getElementById("resultBody");
-  let resultExtra = document.getElementById("resultExtra");
-  if (!resultExtra && resultBody && resultBody.parentNode) {
-    resultExtra = document.createElement("div");
-    resultExtra.id = "resultExtra";
-    resultExtra.style.display = "none";
-    resultExtra.style.padding = "12px";
-    resultExtra.style.borderTop = "1px solid rgba(255,255,255,.08)";
-    resultExtra.style.background = "rgba(255,255,255,.02)";
-    resultBody.parentNode.insertBefore(resultExtra, resultBody.nextSibling);
-  }
+    function link(label, href) {
+      const url = new URL(href, location.origin);
+      if (!["https:", "http:"].includes(url.protocol)) throw new Error("Invalid source link");
+      const node = element("a", label);
+      node.href = url.href;
+      node.className = "action";
+      return node;
+    }
 
-  function escapeHtml(x){
-    return String(x ?? "")
-      .replaceAll("&","&amp;")
-      .replaceAll("<","&lt;")
-      .replaceAll(">","&gt;")
-      .replaceAll('"',"&quot;")
-      .replaceAll("'","&#39;");
-  }
+    function renderHeader(state, heading, message) {
+      tag.textContent = state;
+      title.textContent = heading || "";
+      body.replaceChildren();
+      context.replaceChildren();
+      historyPanel.replaceChildren();
+      if (message) body.append(element("p", message));
+      result.hidden = false;
+      feedback.textContent = "Lookup: " + state + (heading ? " · " + heading : "");
+    }
 
-  // Deterministic receipt colorizer (no external deps)
-  function formatReceipt(txt){
-    let h = escapeHtml(txt);
+    function setAddress(query, replace) {
+      const url = new URL("/", location.origin);
+      if (query) url.searchParams.set("q", query);
+      if (url.href !== location.href) {
+        history[replace ? "replaceState" : "pushState"](null, "", url);
+      }
+    }
 
-    // Header blue
-    h = h.replace(/^==\[EV424 FINAL RECEIPT\]==$/m, '<span class="rx-blue">==[EV424 FINAL RECEIPT]==</span>');
+    async function getJSON(url) {
+      const response = await fetch(url, { cache: "no-cache" });
+      if (!response.ok) throw new Error("Resource unavailable: " + response.status);
+      return response.json();
+    }
 
-    // Key labels blue (leading UPPER code + spaces)
-    h = h.replace(/^([A-Z_]+)(\s{2,})/gm, '<span class="rx-blue">$1</span>$2');
+    function documentLink(raw) {
+      if (!raw) return;
+      const url = new URL(raw);
+      if (!["http:", "https:"].includes(url.protocol)) return;
+      const links = element("div");
+      links.className = "links";
+      links.append(link("Official source document", url.href));
+      if (url.origin === "https://zenodo.org" && /^\/records\/\d+\/files\/[^/]+\.pdf$/i.test(url.pathname)) {
+        links.append(link("Zenodo PDF preview", new URL(url.pathname.replace("/files/", "/preview/"), url.origin).href));
+      }
+      body.append(links);
+    }
 
-    // Final PASS line: PASS green
-    h = h.replace(/^PASS \| sha256=([0-9a-f]{64})$/m, '<span class="rx-green">PASS</span> | <span class="rx-blue">sha256</span>=$1');
-
-    // Motto green
-    h = h.replace(/^Accuracy\(4\)=Truth\(2\)=Life\(4\)$/m, '<span class="rx-green">Accuracy(4)=Truth(2)=Life(4)</span>');
-
-    return h;
-  }
-
-  function escapePanelText(x){
-    return escapeHtml(String(x ?? ""));
-  }
-
-    function renderRevalidationPanel(entry, reval){
-      if (!resultExtra) return;
-      if (!entry || typeof entry !== "object") {
-        resultExtra.innerHTML = "";
-        resultExtra.style.display = "none";
+    function showRevalidation(reval, item, available) {
+      if (!available) {
+        historyPanel.append(element("p", "Revalidation history is unavailable. The issuance record is shown above."));
+        return;
+      }
+      if (!item.revalidation_url) {
+        historyPanel.append(element("p", "No revalidation history file is listed for this record in this catalog."));
         return;
       }
       const safeReval = (reval && typeof reval === "object") ? reval : {};
-      const events = Array.isArray(safeReval.events) ? safeReval.events : [];
+      if (!Array.isArray(safeReval.events)) {
+        historyPanel.append(element("p", "Revalidation history could not be interpreted."));
+        return;
+      }
+      const events = safeReval.events;
       const historyN = events.length;
       const last = (historyN && events[historyN - 1] && typeof events[historyN - 1] === "object") ? events[historyN - 1] : {};
-      const timeline = last.observed_at_kst || "NONE";
-      const lastStatus = last.final_status || "NONE";
       const failReason = last.fail_reason || safeReval.last_fail_reason || "";
-      const failLabel = last.fail_label || safeReval.fail_record_label || "";
-      const skipLabel = last.skip_label || safeReval.revalidation_skip_label || "";
-      const nextAction = last.future_7d_revalidation_action || safeReval.future_7d_revalidation_action || "";
-      const failSurface = last.public_surface || safeReval.last_public_surface || "";
-      resultExtra.innerHTML = `
-  <div style="font-size:12px;line-height:1.6;color:#d7e2ef;">
-    <div style="font-weight:900;margin-bottom:8px;">Revalidation</div>
-    <div><span style="color:#7db4ff;font-weight:700;">HISTORY_N</span>   ${historyN}</div>
-    <div><span style="color:#7db4ff;font-weight:700;">TIMELINE</span>    ${escapePanelText(timeline)}</div>
-    <div><span style="color:#7db4ff;font-weight:700;">LAST_STATUS</span> ${escapePanelText(lastStatus)}</div>
-    ${failReason ? `<div><span style="color:#7db4ff;font-weight:700;">FAIL_REASON</span> ${escapePanelText(failReason)}</div>` : ``}
-    ${failLabel ? `<div><span style="color:#7db4ff;font-weight:700;">FAIL_LABEL</span> ${escapePanelText(failLabel)}</div>` : ``}
-    ${skipLabel ? `<div><span style="color:#7db4ff;font-weight:700;">SKIP_LABEL</span> ${escapePanelText(skipLabel)}</div>` : ``}
-    ${nextAction ? `<div><span style="color:#7db4ff;font-weight:700;">NEXT_ACTION</span> ${escapePanelText(nextAction)}</div>` : ``}
-    ${failSurface ? `<div><span style="color:#7db4ff;font-weight:700;">FAIL_SURFACE</span> ${escapePanelText(failSurface)}</div>` : ``}
-  </div>`;
-      resultExtra.style.display = "";
+      historyPanel.append(element("h3", "Revalidation history"));
+      historyPanel.append(element("p", historyN ? historyN + " recorded check(s). Latest: " + (last.final_status || "Unknown") + (last.observed_at_kst ? " · " + last.observed_at_kst : "") : "0 recorded checks."));
+      for (const [name, value] of [
+        ["Reason", failReason],
+        ["Record label", last.fail_label || safeReval.fail_record_label],
+        ["Scheduling", last.skip_label || safeReval.revalidation_skip_label],
+        ["Next action", last.future_7d_revalidation_action || safeReval.future_7d_revalidation_action],
+        ["Public event", last.public_surface || safeReval.last_public_surface]
+      ]) {
+        if (value) historyPanel.append(element("p", name + ": " + value));
+      }
+      historyPanel.append(link("Open full revalidation history JSON", item.revalidation_url));
     }
 
-  async function loadRevalidation(entryId){
-    if (!entryId) return null;
-    const url = "/public_data/revalidation/" + String(entryId).trim() + ".json";
-    try { return await fetchJSON(url); } catch (e) { return null; }
-  }
-
-  function appendEntrySourceLink(entry){
-    if (!entry || typeof entry !== "object") return;
-
-    const rawUrl = (typeof entry.url === "string")
-      ? entry.url.trim()
-      : "";
-
-    if (!rawUrl) return;
-
-    let parsedUrl;
-
-    try {
-      parsedUrl = new URL(rawUrl, window.location.origin);
-    } catch (e) {
-      return;
+    function showCase(summary, item, reval, entry) {
+      if (!summary) {
+        context.append(element("p", "The summary is unavailable. Read the issuance receipt and the revalidation history for their recorded results."));
+        return;
+      }
+      const events = summary.verification_events || [];
+      const issued = events.find(event => event.stage === "issuance");
+      const later = events.find(event => event.stage === "revalidation");
+      const notice = summary.publisher_notice;
+      const ledger = reval?.events?.find(event => event.observed_at_kst?.startsWith(later?.date_kst || "!") && event.final_status === later?.result && event.current_sha256 === later?.fingerprint?.value);
+      if (summary.entry_id !== item.entry_id || issued?.result !== "PASS" || later?.result !== "FAIL" ||
+          issued.fingerprint?.value !== entry.fingerprint_sha256 || !ledger || !notice || !notice.updated_edition_url) {
+        context.append(element("p", "The summary could not be reconciled with the available records. Read the linked sources."));
+        context.append(link("Published summary JSON", item.summary_url));
+        return;
+      }
+      context.append(element("h3", "What happened to this PDF?"));
+      context.append(element("p", issued.date_kst + " · Issuance PASS. The PDF fingerprint matched on re-download."));
+      context.append(element("p", later.date_kst + " · Revalidation FAIL. The PDF received from the original URL had a different fingerprint. Recurring checks for this record closed."));
+      context.append(element("p", notice.date + " · NIST published an updated edition with appendices D and E. The precise time the original URL changed and the updated edition’s own fingerprint are unknown in this record."));
+      const sources = element("div");
+      sources.className = "links";
+      sources.append(link("Compare the fingerprints", "/sha256-fingerprint.html"), link("NIST withdrawal notice", notice.withdrawal_notice_url), link("NIST updated edition", notice.updated_edition_url), link("Summary JSON", item.summary_url));
+      context.append(sources);
     }
 
-    if (parsedUrl.protocol !== "https:" && parsedUrl.protocol !== "http:") {
-      return;
+    function listRoles(target, matches) {
+      if (!matches.length) return;
+      const roles = [...new Set(matches.map(hit => (hashLabels[hit.role] || hit.role) + (hit.date ? " · " + hit.date : "")))];
+      target.append(element("p", "Matched fingerprint role(s): " + roles.join(" · ")));
     }
 
-    const wrap = document.createElement("div");
-    wrap.setAttribute("data-entry-source-link", "true");
-    wrap.style.marginTop = "18px";
-    wrap.style.paddingTop = "14px";
-    wrap.style.borderTop = "1px solid rgba(255,255,255,.14)";
-
-    const label = document.createElement("div");
-    label.textContent = "SOURCE DOCUMENT";
-    label.style.color = "#7db4ff";
-    label.style.fontWeight = "900";
-    label.style.marginBottom = "6px";
-
-    const zenodoPdf = parsedUrl.origin === "https://zenodo.org" &&
-      /^\/records\/\d+\/files\/[^/]+\.pdf$/i.test(parsedUrl.pathname);
-    const previewUrl = zenodoPdf
-      ? new URL(parsedUrl.pathname.replace("/files/", "/preview/"), parsedUrl.origin).href
-      : parsedUrl.href;
-
-    const anchor = document.createElement("a");
-    anchor.href = previewUrl;
-    anchor.target = "_blank";
-    anchor.rel = "noopener noreferrer";
-    anchor.textContent = "Open source document";
-    anchor.style.color = "#8fd3ff";
-    anchor.style.fontWeight = "800";
-    anchor.style.textDecoration = "underline";
-    anchor.style.overflowWrap = "anywhere";
-
-    const urlText = document.createElement("div");
-    urlText.textContent = parsedUrl.href;
-    urlText.style.marginTop = "6px";
-    urlText.style.color = "#d7e2ef";
-    urlText.style.fontSize = "12px";
-    urlText.style.overflowWrap = "anywhere";
-
-    wrap.appendChild(label);
-    wrap.appendChild(anchor);
-    wrap.appendChild(urlText);
-    resultBody.appendChild(wrap);
-  }
-
-  function showResult(tag, title, obj) {
-    resultWrap.hidden = false;
-    try{ resultWrap.scrollIntoView({block:"start"}); }catch(e){}
-    resultTag.textContent = tag;
-    resultTitle.textContent = title || "";
-    if (resultExtra) {
-      resultExtra.innerHTML = "";
-      resultExtra.style.display = "none";
-    }
-
-    // If obj is a string: treat as receipt/body text (colorized)
-    if (typeof obj === "string") {
-      resultBody.innerHTML = formatReceipt(obj);
-      return;
-    }
-
-    // If obj has receipt_text: render it as-is (colorized)
-    if (obj && typeof obj === "object" && typeof obj.receipt_text === "string") {
-      resultBody.innerHTML = formatReceipt(obj.receipt_text);
-      appendEntrySourceLink(obj);
-      renderRevalidationPanel(obj, obj._revalidation || null);
-      return;
-    }
-
-    // Fallback: JSON
-    resultBody.textContent = JSON.stringify(obj, null, 2);
-  }
-
-  function setTagStyle(kind){
-    const base = {
-      background: "rgba(255,255,255,.06)",
-      borderColor: "rgba(255,255,255,.10)",
-      color: "#e7edf6",
-    };
-    const ok  = { background:"rgba(54,211,122,.12)", borderColor:"rgba(54,211,122,.35)", color:"#c8ffe0" };
-    const nf  = { background:"rgba(255,255,255,.06)", borderColor:"rgba(255,255,255,.12)", color:"#e7edf6" };
-    const err = { background:"rgba(255,90,90,.10)", borderColor:"rgba(255,90,90,.30)", color:"#ffd2d2" };
-
-    const pick = kind==="ok" ? ok : kind==="err" ? err : nf;
-    Object.assign(resultTag.style, base, pick);
-  }
-
-  function resetUI() {
-    resultWrap.hidden = true;
-    resultTitle.textContent = "";
-    resultBody.textContent = "";
-    if (resultExtra) {
-      resultExtra.innerHTML = "";
-      resultExtra.style.display = "none";
-    }
-    setTagStyle("nf");
-  }
-    async function fetchJSON(url) {
-      const isCacheable =
-        (url === "/public_data/toc.json") ||
-        url.startsWith("/public_data/index_");
-
-      const cacheKey = "EV424:JSONCACHE:v2:" + url;
-
-      if (isCacheable) {
-        try {
-          const hit = sessionStorage.getItem(cacheKey);
-          if (hit) return JSON.parse(hit);
-        } catch (e) {}
+    async function openItem(item, matches, request, navigation) {
+      const [entry, reval, summary] = await Promise.all([
+        getJSON(item.json_url),
+        item.revalidation_url ? getJSON(item.revalidation_url).then(value => ({available: true, value})).catch(() => ({available: false})) : {available: true},
+        item.summary_url ? getJSON(item.summary_url).catch(() => null) : null
+      ]);
+      if (request !== activeRequest) return;
+      if (entry?.entry_id !== item.entry_id) throw new Error("Mismatched receipt identifier");
+      if (navigation !== "local") {
+        setAddress(item.entry_id, navigation === "restore");
+        input.value = item.entry_id;
+      }
+      renderHeader(item.title_en, item.entry_id);
+      const latest = reval.value?.events?.at(-1);
+      if (!item.summary_url) {
+        const checks = entry.verify && Object.entries(entry.verify);
+        const reason = latest?.one_line_reason || latest?.fail_reason || latest?.note;
+        context.append(element("p", latest ? [latest.observed_at_kst, latest.final_status, reason].filter(Boolean).join(" · ") :
+          checks?.length ? checks.map(([name,value])=>name+" · "+value).join(" / ") :
+          entry.status || "Consult the published receipt for the recorded outcome."));
       }
 
-      const r = await fetch(url, { cache: "no-store" });
-      if (!r.ok) throw new Error("fetch failed: " + url + " :: " + r.status + " " + r.statusText);
-      const data = await r.json();
-
-      if (isCacheable) {
-        try { sessionStorage.setItem(cacheKey, JSON.stringify(data)); } catch (e) {}
+      if (item.summary_url) showCase(summary, item, reval.value, entry);
+      documentLink(entry.url || entry.identity?.source_url);
+      const receipt = element("details");
+      receipt.className = "original-receipt";
+      const hasText = typeof entry.receipt_text === "string" && entry.receipt_text.trim().length > 0;
+      receipt.append(element("summary", hasText ? "Open original receipt" : "Open original record (JSON)"));
+      const raw = element("pre", hasText ? entry.receipt_text : JSON.stringify(entry, null, 2));
+      raw.translate = false;
+      raw.className = "rx";
+      receipt.append(raw);
+      body.append(receipt);
+      body.append(link("Original issuance receipt (JSON)", item.json_url));
+      const details = element("details");
+      details.className = "digests";
+      details.append(element("summary","SHA-256 details"));
+      listRoles(details, matches);
+      for (const fp of item.fingerprints || []) {
+        details.append(element("p",(hashLabels[fp.role] || fp.role) + (fp.date ? " · " + fp.date : "")),element("code",fp.value));
       }
-      return data;
+      body.append(details);
+      showRevalidation(reval.value, item, reval.available);
+      body.append(link("Permanent link to this receipt", "/?q=" + encodeURIComponent(item.entry_id)));
     }
 
-  function norm(s){ return String(s || "").trim().toLowerCase(); }
+    async function search(query, navigation, request) {
+      query = query.trim();
+      const isID = entryPattern.test(query);
+      if (!isID && !hashPattern.test(query)) {
+        if (navigation !== "restore") setAddress("", false);
+        renderHeader("Check the input", "", "Enter a full document ID such as EV424-ENTRY-000006 or a 64-character SHA-256. For names, use the document catalog.");
+        return;
+      }
+      renderHeader("Looking up record", "", "");
+      try {
+        const [snapshot, ledger] = await Promise.all([
+          getJSON("/public_data/discovery.json").catch(() => null),
+          getJSON("/public_data/catalog.json").catch(() => null)
+        ]);
+        if (request !== activeRequest) return;
+        const discovery = snapshot?.schema_version === "EV424_DISCOVERY_V1" && Array.isArray(snapshot.items) &&
+          snapshot.count === snapshot.items.length ? snapshot.items : null;
+        const issued = Array.isArray(ledger?.items) ? ledger.items : null;
+        if (!discovery && !issued) throw new Error("Lookup catalogs unavailable");
 
-  function matchInEntries(allEntries, query) {
-    const q = norm(query);
-    if (!q) return null;
-
-    // Allow only 2 keys (exact match):
-    // 1) Evidence ID: EV424-ENTRY-000001
-    // 2) PASS hash: 64-hex sha256
-    const isEntryId = /^ev424-entry-\d+$/.test(q);
-    const isSha64   = /^[0-9a-f]{64}$/.test(q);
-    if (!isEntryId && !isSha64) return null;
-
-    for (const e of allEntries) {
-      const entry_id = norm(e.entry_id);
-      const sha256 = norm(e.sha256);
-      const rsha = norm(e.result_rep_sha256 || e.result_sha || "");
-
-      if (isEntryId && entry_id && entry_id === q) return e;
-      if (isSha64 && ((sha256 && sha256===q) || (rsha && rsha===q))) return e;
-    }
-    return null;
-  }
-
-  let allEntriesPromise = null;
-// EV424_LOADING_HELPERS
-let __ev424_loading_seq = 0;
-  let __ev424_loading_timer = null;
-function beginLoading(query){
-  __ev424_loading_seq += 1;
-  const seq = __ev424_loading_seq;
-  try{ checkBtn.disabled = true; }catch(e){}
-  try{ setTagStyle('nf'); }catch(e){}
-  try{ showResult('LOADING', (query||''), 'Loading FINAL RECEIPT…'); }catch(e){}
-  try{ if (__ev424_loading_timer) clearTimeout(__ev424_loading_timer); }catch(e){}
-  __ev424_loading_timer = setTimeout(() => {
-  try{
-  if (__ev424_loading_seq !== seq) return;
-  resultTitle.textContent = query || '';
-  resultBody.textContent = 'Still loading… (network/cache).';
-  } catch(e){}
-  }, 2000);
-  return seq;
-}
-function endLoading(seq){
-  try{ if (__ev424_loading_timer) clearTimeout(__ev424_loading_timer); __ev424_loading_timer=null; }catch(e){}
-  try{ if (__ev424_loading_seq === seq) __ev424_loading_seq = 0; }catch(e){}
-  try{ checkBtn.disabled = false; }catch(e){}
-}
-
-
-  async function loadAllEntriesOnce() {
-    if (allEntriesPromise) return allEntriesPromise;
-
-    allEntriesPromise = (async () => {
-      const toc = await fetchJSON(TOC_URL);
-      const months = Array.isArray(toc?.months) ? toc.months : [];
-
-      // fetch month indexes
-
-        const monthIdxList = await Promise.all(months.map(async (m) => {
-          const href = String(m?.href || "").trim();
-          if (!href) return null;
-          const idxUrl = href.startsWith("/public_data/") ? href : ("/public_data/" + href.replace(/^\/+/, ""));
-          const idx = await fetchJSON(idxUrl);
-          return { month: m?.month || null, href, idxUrl, idx };
-        }));
-        const monthIdxList2 = monthIdxList.filter(Boolean);
-
-      // flatten entries
-      const out = [];
-      for (const pack of monthIdxList2) {
-        const entries = Array.isArray(pack?.idx?.entries) ? pack.idx.entries : [];
-        for (const it of entries) {
-          const entry_id = it?.entry_id ?? it?.id ?? "";
-          const href = it?.href ?? it?.file ?? it?.path ?? "";
-          const sha256 = it?.sha256 ?? "";
-            const rsha = it?.result_rep_sha256 ?? it?.result_sha ?? "";
-            const sha256_file = it?.sha256_file ?? "";
-          const open_url = href ? ("/public_data/" + String(href).replace(/^\/+/, "")) : null;
-
-          out.push({
-            month: pack.month,
-            source_index: pack.idxUrl,
-            entry_id,
-            href,
-            sha256,
-            sha256_file,
-              result_rep_sha256: rsha,
-              open_url
-          });
+        const items = new Map((discovery || []).map(item => [item.entry_id, item]));
+        let extraRecords = 0;
+        for (const source of issued || []) {
+          const id = source.entry_id;
+          if (!entryPattern.test(id)) throw new Error("Malformed issuance catalog");
+          let item = items.get(id);
+          if (!item) {
+            extraRecords++;
+            item = {
+              entry_id: id,
+              title_en: source.display_title || source.filename || "Title unavailable",
+              json_url: "/public_data/entries/" + id + ".json",
+              revalidation_url: "/public_data/revalidation/" + id + ".json",
+              fingerprints: [],
+              pending_index: true,
+              summary_url: id === "EV424-ENTRY-000006" ? "/public_data/summaries/EV424-ENTRY-000006.json" : null
+            };
+            items.set(id, item);
+          }
+          const digest = String(source.result_rep_sha256 || "").toLowerCase();
+          if (hashPattern.test(digest) && !item.fingerprints.some(fp => fp.value === digest)) {
+            item.fingerprints.push({role: "catalog_result", value: digest});
+          }
         }
-      }
 
-      return { toc, months_n: months.length, entries: out };
-    })();
-
-    return allEntriesPromise;
-  }
-  async function onCheck(opts){
-    // fold/reset UX
-    if (!resultWrap.hidden && !(opts && opts.autorun)) {
-      resetUI();
-      qEl.value = "";
-      qEl.focus();
-      return;
-    }
-
-    const query = String(qEl.value || "").trim();
-    const qn = norm(query);
-
-    const isEntryId = /^ev424-entry-\d+$/.test(qn);
-    const isSha64   = /^[0-9a-f]{64}$/.test(qn);
-
-    if (!query) {
-      setTagStyle("err");
-      showResult("ERROR", "", { message: "Empty query. Enter SHA-256 or Evidence ID." });
-      return;
-    }
-
-    if (!isEntryId && !isSha64) {
-      setTagStyle("err");
-      showResult("ERROR", "", { message: "Invalid query format. Use EV424-ENTRY-000001 or 64-hex SHA-256 (PASS hash)." });
-      return;
-    }
-      const __seq = beginLoading(query);
-
-
-    try {
-      const pack = await loadAllEntriesOnce();
-      const hit = matchInEntries(pack.entries, query);
-
-      if (!hit) {
-
-          // EV424_NOTFOUND_RETRY_PATCH
-          // one-shot retry bypassing sessionStorage cache (toc/index only)
-          try {
-            sessionStorage.removeItem("EV424:JSONCACHE:v2:/public_data/toc.json");
-          } catch (e) {}
-          try {
-            const months2 = Array.isArray(pack?.toc?.months) ? pack.toc.months : [];
-            const monthIdxListR = await Promise.all(months2.map(async (mm) => {
-              const href2 = String(mm?.href || "").trim();
-              if (!href2) return null;
-              const idxUrl2 = href2.startsWith("/public_data/") ? href2 : ("/public_data/" + href2.replace(/^\/+/, ""));
-              try { sessionStorage.removeItem("EV424:JSONCACHE:v2:" + idxUrl2); } catch (e) {}
-              const idx2 = await fetchJSON(idxUrl2);
-              return { month: mm?.month || null, href: href2, idxUrl: idxUrl2, idx: idx2 };
-            }));
-            const monthIdxListR2 = monthIdxListR.filter(Boolean);
-
-            const outR = [];
-            for (const packR of monthIdxListR2) {
-              const entriesR = Array.isArray(packR?.idx?.entries) ? packR.idx.entries : [];
-              for (const itR of entriesR) {
-                const entry_idR = itR?.entry_id ?? itR?.id ?? "";
-                const hrefR = itR?.href ?? itR?.file ?? itR?.path ?? "";
-                const sha256R = itR?.sha256 ?? "";
-                const rshaR = itR?.result_rep_sha256 ?? itR?.result_sha ?? "";
-                const sha256_fileR = itR?.sha256_file ?? "";
-                const open_urlR = hrefR ? ("/public_data/" + String(hrefR).replace(/^\/+/, "")) : null;
-                outR.push({ month: packR.month, source_index: packR.idxUrl, entry_id: entry_idR, href: hrefR, sha256: sha256R, sha256_file: sha256_fileR, result_rep_sha256: rshaR, open_url: open_urlR });
-              }
-            }
-
-            const hitR = matchInEntries(outR, query);
-            if (hitR) {
-              setTagStyle("ok");
-              const entryUrlR = hitR.open_url;
-              const entryR = await fetchJSON(entryUrlR);
-              if (entryR && typeof entryR.receipt_text === "string" && entryR.receipt_text.trim()) {
-                entryR._revalidation = await loadRevalidation(hitR.entry_id || "");
-                showResult("PASS", hitR.entry_id || hitR.sha256 || "", entryR);
-                return;
-              }
-            }
-          } catch (e) {}
-        setTagStyle("nf");
-        showResult("NOT FOUND", "", {
-          query,
-          message: "No matching evidence in monthly indexes (toc.months[].href → entries[]).",
-          network_expectation: [
-            "GET /public_data/toc.json (200)",
-            "GET /public_data/index_YYYY-MM.json (200)"
-          ],
-          hint: "Confirm your entry exists inside the correct index_YYYY-MM.json under entries[]."
-        });
-        return;
-      }
-
-      setTagStyle("ok");
-
-      // Load entry JSON and render receipt_text (EV424 FINAL RECEIPT raw)
-      const entryUrl = hit.open_url;
-      if (!entryUrl) {
-        showResult("ERROR", "", { message: "Missing open_url for entry. Cannot load entry JSON." });
-        return;
-      }
-
-      const entry = await fetchJSON(entryUrl);
-      if (entry && typeof entry.receipt_text === "string" && entry.receipt_text.trim()) {
-        entry._revalidation = await loadRevalidation(hit.entry_id || "");
-        showResult("PASS", hit.entry_id || hit.sha256 || "", entry);
-        return;
-      }
-
-      // fallback: deterministic debug info if receipt_text missing
-      showResult("FOUND", hit.entry_id || hit.sha256 || hit.href || "", {
-        query,
-        message: "receipt_text missing in entry JSON. (Need to store the full FINAL RECEIPT raw into entry.receipt_text at publish time.)",
-        open_url: entryUrl,
-        matched: {
-          month: hit.month,
-          entry_id: hit.entry_id || null,
-          sha256: hit.sha256 || null,
-          href: hit.href || null,
-          sha256_file: hit.sha256_file || null,
-          source_index: hit.source_index || null
+        const found = [];
+        for (const item of items.values()) {
+          const matches = isID ? [] : item.fingerprints.filter(hit => hit.value === query.toLowerCase());
+          if (matches.length || (isID && item.entry_id === query.toUpperCase())) found.push({item, matches});
         }
-      });
-    } catch (e) {
-      setTagStyle("err");
-      showResult("ERROR", "", {
-        query,
-        message: "Failed to load toc.json and/or monthly index files.",
-        error: String(e && e.message ? e.message : e)
-      });
-    } finally {
-        try{ endLoading(__seq); }catch(_){}
+        const partial = !issued || (!isID && (!discovery || extraRecords > 0));
+        if (!found.length) {
+          if (navigation === "submit") setAddress(query, false);
+          if (partial) {
+            renderHeader("Lookup incomplete", "", "No match was found in the available lookup values. Additional or newly issued records may have fingerprints outside this discovery index.");
+          } else {
+            renderHeader("No registered match", "", isID ? "The public catalog contains no entry for this ID." : "No matching digest was found in the published discovery and issuance catalogs.");
+          }
+        } else if (found.length === 1) {
+          await openItem(found[0].item, found[0].matches, request, navigation);
+        } else {
+          if (navigation === "submit") setAddress(query, false);
+          renderHeader("Multiple registered records", found.length + " matching entries", "Choose a record to inspect its evidence.");
+          for (const {item, matches} of found) {
+            const row = element("div");
+            row.append(link(item.entry_id + " · " + item.title_en, "/?q=" + encodeURIComponent(item.entry_id)));
+            listRoles(row, matches);
+            body.append(row);
+          }
+        }
+        if (request !== activeRequest) return;
+        if (!issued) {
+          context.append(element("p", "The current issuance catalog is unavailable. Results cover the published discovery index."));
+        } else if (partial || found.some(hit => hit.item.pending_index)) {
+          context.append(element("p", "Some public records are outside the available discovery index. They can be found by entry ID or their catalog result digest while additional fingerprint roles await indexing."));
+          context.append(link("Current issuance catalog JSON", "/public_data/catalog.json"));
+        }
+      } catch (error) {
+        if (request !== activeRequest) return;
+        if (navigation === "submit") setAddress(query, false);
+        renderHeader("Lookup unavailable", "", "The catalog or issuance record could not be loaded or interpreted. Try again when the source is available.");
       }
     }
 
-  // Click / Enter
-  checkBtn.addEventListener("click", onCheck);
-  qEl.addEventListener("keydown", (ev) => {
-    if (ev.key === "Enter") onCheck();
-  });
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      localFile.value = "";
+      const request = ++activeRequest;
+      await search(input.value, "submit", request);
+      if (request === activeRequest && form.contains?.(document.activeElement)) tag.focus();
+    });
 
-  // Auto-run: /?q=...
-  (function(){ try{
-    const p=new URLSearchParams(location.search);
-    let q=p.get("q");
-    if(!q && location.hash.startsWith("#q=")){
-      q=location.hash.slice(3);
+    localFile.addEventListener("change", async () => {
+      const file = localFile.files[0];
+      if (!file) return;
+      const request = ++activeRequest;
+      setAddress("", false);
+      input.value = "";
+      renderHeader("Calculating SHA-256 on this device", "", "");
+      let digest;
+      try {
+        digest = await crypto.subtle.digest("SHA-256", await file.arrayBuffer());
+      } catch (error) {
+        if (request === activeRequest) renderHeader("File comparison unavailable", "", "Your browser could not read or hash this file. You can look up its SHA-256 manually.");
+        return;
+      }
+      if (request !== activeRequest) return;
+      const hex = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, "0")).join("");
+      await search(hex, "local", request);
+      if (request === activeRequest) {
+        context.prepend(element("p", "SHA-256 calculated on this device: " + hex));
+        if (document.activeElement === localFile) tag.focus();
+      }
+    });
+
+    function restoreAddress() {
+      const request = ++activeRequest;
+      const url = new URL(location.href);
+      let query = url.searchParams.get("q");
+      if (!query && url.hash.startsWith("#q=")) query = new URLSearchParams(url.hash.slice(1)).get("q");
+      if (!query && url.pathname.startsWith("/r/")) query = url.pathname.slice(3);
+      input.value = query || "";
+      localFile.value = "";
+      if (query) search(query, "restore", request);
+      else {
+        result.hidden = true;
+        feedback.textContent = "";
+      }
     }
-    if(!q && location.pathname.startsWith("/r/")){
-      q=decodeURIComponent(location.pathname.slice(3));
-    }
-    if(!q) return;
-    qEl.value = q;
-    setTimeout(() => { try { onCheck({autorun:true}); } catch (e) { try { checkBtn.click(); } catch (_) {} } }, 50);
-  }catch(e){} })();
-})();
+    window.addEventListener("popstate", restoreAddress);
+    restoreAddress();
+  })();
   </script>
-  <div class="footerline">Accuracy(4)=Truth(2)=Life(4)</div>
-</body>
+  <script>
+  (() => {
+    const example = document.querySelector(".example");
+    example.href = example.dataset.receiptHref;
+    example.textContent = "NIST example receipt · 000006";
+  })();
+  </script>
+<script>
+(() => {
+ const launch = document.querySelector('#film-launch');
+ const dialog = document.querySelector('#film');
+ const player = document.querySelector('#film-video');
+ const language = document.querySelector('#film-lang');
+ const direct = document.querySelector('#film-direct');
+ function playSelection() {
+   const url = '/media/EV424_Verification_' + language.value + '.mp4';
+   direct.href = url;
+   player.src = url;
+   player.play().catch(() => {}); // Native playback controls remain available.
+ }
+ launch.addEventListener('click', e => {
+   if (typeof dialog.showModal !== 'function' || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+   e.preventDefault();
+   language.value = 'EN';
+   dialog.showModal();
+   playSelection();
+ });
+ language.addEventListener('change', playSelection);
+ document.querySelector('#film-close').addEventListener('click', () => dialog.close());
+ dialog.addEventListener('close', () => {
+   player.pause();
+   player.removeAttribute('src');
+   player.load();
+   launch.focus();
+ });
+})();
+</script><script>(()=>{const values={"A": "9b018dd8b0cf21292898430681589d2263d6a74cb8d2dae1a1dea9bf0e77fd51", "B": "c553a071cbc7535d586c9cdbafb41ec6ddf79594043ae51c86e07a7cea907fb4"},reference=values.A,form=document.querySelector('#trial'),out=document.querySelector('#outcome');form.addEventListener('change',()=>{form.querySelector('button').disabled=false;out.replaceChildren()});form.addEventListener('submit',event=>{event.preventDefault();const guess=form.elements.guess.value;if(!guess)return;const heading=document.createElement('p');heading.textContent='Your choice: File '+guess+' — '+(values[guess]===reference?'matches':'differs from')+' the issuance fingerprint.';const rows=document.createElement('div');rows.className='readings';for(const key of Object.keys(values)){const row=document.createElement('div'),label=document.createElement('strong'),code=document.createElement('code');row.className='reading';label.textContent='File '+key+' · '+(key==='A'?'Issuance':'Revalidation')+' · '+(values[key]===reference?'Match':'Mismatch');code.textContent=values[key];row.append(label,code);rows.append(row)}const caption=document.createElement('small');caption.textContent='SHA-256 fingerprints recorded by EV424.';const link=document.createElement('a');link.href='/?q=EV424-ENTRY-000006';link.textContent='Open verification receipt · 000006 →';out.replaceChildren(heading,caption,rows,link)});})();</script></body>
 </html>

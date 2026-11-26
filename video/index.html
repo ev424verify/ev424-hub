@@ -1,61 +1,102 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>EV424 — Video Passport Index</title>
-<style>
-:root{--bg:#0b1220;--panel:#111a2b;--line:#31415f;--text:#e8eefc;--muted:#aab7d4;--green:#36d37a;--blue:#57a6ff}
-*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(circle at 20% 0%,#14213a,#0b1220 45%,#070b13);color:var(--text);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
-.wrap{max-width:980px;margin:22px auto;padding:0 14px}
-.top{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:rgba(17,26,43,.82)}
-.dot{width:10px;height:10px;border-radius:999px;background:var(--green);display:inline-block;margin-right:8px}
-.panel{margin-top:18px;border:1px solid var(--line);border-radius:18px;padding:18px;background:rgba(17,26,43,.82)}
-h1{font-size:clamp(28px,8vw,40px);line-height:1.08;margin:0 0 14px}
-.muted{color:var(--muted);font-size:13px}
-.searchbar{display:grid;grid-template-columns:1fr auto;gap:10px;margin:16px 0 10px}
-input{width:100%;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.04);color:var(--text);padding:13px 14px;font:inherit}
-.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(54,211,122,.9);border-radius:12px;padding:11px 14px;color:var(--text);text-decoration:none;font-weight:800;background:rgba(255,255,255,.03);min-height:44px}
-.btn.blue{border-color:rgba(87,166,255,.8);background:linear-gradient(180deg,#55b7ff,#168cff);color:#06101f}
-.btn.small{min-height:40px;padding:9px 13px}
-.btnrow{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:14px 0 18px}.weekBtn{min-width:150px}
-.cards{display:grid;gap:12px;margin-top:14px}
-.vcard{border:1px solid rgba(87,166,255,.45);border-radius:18px;background:rgba(255,255,255,.03);padding:16px}.field{padding:10px 0;border-bottom:1px solid rgba(170,183,212,.16)}.field:first-child{padding-top:0}.field.url{border-bottom:0}.mutedv{color:var(--muted);font-weight:700}
-.k{color:var(--muted);font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:3px}
-.v{font-weight:800;overflow-wrap:anywhere}
-.url a{color:var(--blue);font-weight:800;overflow-wrap:anywhere}
-.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-.receipt{white-space:pre-wrap;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#07101e;border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px;overflow-x:hidden;overflow-wrap:anywhere;word-break:break-word;max-width:100%;font-size:12px}
-.notice{border:1px solid var(--line);border-radius:14px;padding:12px;background:rgba(255,255,255,.025);margin-top:12px}
-@media (min-width:760px){
-  .entrygrid{display:grid;grid-template-columns:100px 1.6fr 2.2fr;gap:12px;align-items:start}
-  .actions{grid-template-columns:auto auto;justify-content:end}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EV424 — Video passports</title>
+  <meta name="description" content="Find the public record of an official video page. Its SHA-256 identifies the published projection JSON. The original video bytes are outside the scope of this check.">
+  <style>
+
+:root {
+  color-scheme: dark;
+  --bg: #0b1017;
+  --surface: #131c28;
+  --ink: #eef3f9;
+  --soft: #afbed0;
+  --blue: #80bcff;
+  --blue-hover: #a9d1ff;
+  --on-blue: #0b1726;
+  --tint: #1b2c40;
+  --line: #344456;
+  --control-line: #74889e;
+  --focus: #99caff;
 }
-@media (max-width:520px){
-  .wrap{padding:0 10px;margin:14px auto}
-  .panel{padding:14px}
-  .top{padding:12px}
-  .searchbar{grid-template-columns:1fr}
-  .btnrow .btn{flex:1 1 auto}
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:var(--bg); font:1rem/1.65 "Inter","Noto Sans KR",system-ui,sans-serif; }
+main { max-width:66rem; margin:auto; padding:1.25rem clamp(1rem,5vw,4rem) 3rem; }
+header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.4rem 1rem; border-bottom:1px solid var(--line); padding-bottom:.65rem; }
+header .brand { color:var(--ink); font-size:1.25rem; font-weight:800; text-decoration:none; letter-spacing:-.035em; }
+h1,h2,h3 { line-height:1.22; overflow-wrap:anywhere; }
+h1 { margin:2.1rem 0 .65rem; font-size:clamp(2rem,5.4vw,3.75rem); letter-spacing:-.045em; }
+h2 { font-size:clamp(1.25rem,3vw,1.7rem); margin:.15rem 0 .55rem; }
+.intro { font-size:1.14rem; max-width:62ch; color:var(--soft); margin:0 0 2.2rem; }
+p { margin:.35rem 0 .9rem; max-width:76ch; }
+a { color:var(--blue); text-underline-offset:.18em; overflow-wrap:anywhere; }
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
+.links,.actions,.controls { display:flex; align-items:center; flex-wrap:wrap; gap:.5rem 1rem; }
+.links a,header a,.actions a,summary { min-height:44px; display:inline-flex; align-items:center; }
+section.block { border-top:1px solid var(--line); padding:1.45rem 0; }
+code,pre { font-family:"IBM Plex Mono",ui-monospace,monospace; overflow-wrap:anywhere; }
+.entry { color:var(--soft); font-family:ui-monospace,monospace; }
+button,.action,summary { cursor:pointer; font:inherit; }
+button,.action { display:inline-flex; align-items:center; min-height:44px; min-width:44px; padding:.55rem .9rem; border-radius:7px; border:1px solid var(--control-line); text-decoration:none; background:var(--surface); color:var(--blue); }
+button[aria-pressed="true"],.action[aria-current="true"] { background:var(--blue); color:var(--on-blue); border-color:var(--blue); }
+footer { border-top:1px solid var(--line); margin-top:2rem; padding-top:.85rem; }
+.fine { font-size:.89rem; color:var(--soft); }
+@media(max-width:35rem){ h1{margin-top:1.25rem;} section.block{padding:1.1rem 0;} .intro{margin-bottom:1.35rem;} }
+
+
+.searchbar{display:flex;gap:.6rem;align-items:stretch;flex-wrap:wrap;margin:.35rem 0 1rem}
+input{min-width:0;flex:1 1 17rem;background:var(--surface);color:var(--ink);border:1px solid var(--control-line);border-radius:7px;padding:.65rem;font:inherit}
+.video-record{padding:1.15rem 0 1.55rem;overflow-wrap:anywhere}.video-record + .video-record{border-top:1px solid var(--line)}
+.receipt{white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:1rem;line-height:1.5}
+summary{display:list-item;line-height:44px;color:var(--blue)}
+
+a:hover { color:var(--blue-hover); }
+button:hover,.action:hover { background:var(--tint); border-color:var(--blue); color:var(--blue-hover); }
+button[aria-pressed="true"]:hover,.action[aria-current="true"]:hover { color:var(--on-blue); background:var(--blue-hover); }
+
+#check { background:var(--blue); border-color:var(--blue); color:var(--on-blue); }
+#check:hover { background:var(--blue-hover); }
+input::placeholder { color:var(--soft); opacity:1; }
+
+@media print {
+  :root {
+    color-scheme: light;
+    --bg: #fff;
+    --surface: #fff;
+    --ink: #182638;
+    --soft: #44536a;
+    --blue: #164f86;
+    --blue-hover: #103e70;
+    --on-blue: #fff;
+    --tint: #edf4fc;
+    --line: #bbc5d1;
+    --control-line: #647d9a;
+    --focus: #174c92;
+  }
+  button[aria-pressed="true"], .action[aria-current="true"], #check {
+    color: var(--ink);
+    background: #fff;
+    border-color: var(--control-line);
+  }
 }
 </style>
+<link rel="stylesheet" href="/ev424-wordmark.css">
 </head>
 <body>
-<main class="wrap">
-  <div class="top"><div><span class="dot"></span><b>EV424 Video Passport</b></div><a class="btn" href="/">Back</a></div>
-  <section class="panel">
-    <h1>Video Passport Index</h1>
-    <p class="muted">Independent video-passport public index. Search exact video entry ID or 64-hex projection SHA-256. URL opens the exact official video page. Open shows the video-specific receipt. JSON opens the public projection JSON.</p>
-    <div class="searchbar">
-      <input id="q" placeholder="EV424-VIDEO-ENTRY-000001 or 64-hex projection sha256">
-      <button id="check" class="btn blue" type="button">Check Evidence</button>
-    </div>
-    <div class="btnrow">
-      <a class="btn blue small weekBtn" href="/public_data/video_weekly_index.json" target="_blank" rel="noopener">WEEK</a>
-    </div>
-    <div id="app">Loading...</div>
-  </section>
+<main>
+<header class="ev424-mast"><a class="ev424-home-link" href="/" aria-label="EV424 Verification Kernel home"><span class="brandidentity">──── <span class="branddot" aria-hidden="true">●</span> ────    EV424  Verification Kernel</span></a><nav class="links"><a href="/public_data/">Evidence index</a></nav></header>
+<h1>Video passports</h1>
+<p class="intro">Find the public record of an official video page. Its SHA-256 identifies the published projection JSON. The original video bytes are outside the scope of this check.</p>
+<form action="/video/" method="get">
+<label for="q">Video entry ID or public projection SHA-256</label>
+<div class="searchbar"><input id="q" name="q" type="search" required placeholder="EV424-VIDEO-ENTRY-000001"><button id="check" type="submit">Find record</button></div>
+</form><nav class="links"><a href="/public_data/video_index.json">Public video index JSON</a>
+<a href="/public_data/video_weekly_index.json">Weekly video index</a></nav><section class="block"><div id="app">Loading video records…</div></section>
+<footer><nav class="links"><a href="/">EV424 home</a>
+<a href="/public_data/">Document passports</a>
+<a href="/sha256-fingerprint">Document fingerprint example</a></nav></footer>
 </main>
 <script>
 const INDEX_URL="/public_data/video_index.json";
@@ -96,39 +137,59 @@ LAST_STATUS ${rv.last_status || "BASELINE_NO_REVALIDATION_YET"}
 
 Accuracy(4)=Truth(2)=Life(4)`;
 }
-function findEntry(entries,q){
- const x=String(q||"").trim();
- if(!x)return null;
- return entries.find(e=>e.video_entry_id===x || e.projection_sha256===x) || null;
+const titlesByProjection = {
+  "8752b9c9698635fbba6dee1aa970ea1888193776c7e091cedc2959c4a85c968a": "Moon 101: Apollo Medical Operations",
+  "0b7b73f638a269b15a033dae5f09ee82c8f46c04fa1b02f3f8dd55d12bd8b16f": "Crypto Reading Club 2022-10-19: \"Basics of MD Hashes and Hash-Based Signatures\" and \"Breaking Category Five SPHINCS+ with SHA-256\""
+};
+function matches(entries, query) {
+  const value = query.trim();
+  if (/^[0-9a-f]{64}$/i.test(value)) {
+    return entries.filter(entry => entry.projection_sha256?.toLowerCase() === value.toLowerCase());
+  }
+  return entries.filter(entry => entry.video_entry_id === value);
 }
-function card(e){
- return `<article class="vcard">
-  <div class="field"><div class="k">DATE</div><div class="v">${esc(e.date)}</div></div>
-  <div class="field"><div class="k">VIDEO ENTRY</div><div class="v">${esc(e.video_entry_id)}</div></div>
-  <div class="field"><div class="k">STATUS</div><div class="v mutedv">${esc(e.revalidation?.last_status||"")}</div></div>
-  <div class="field url"><div class="k">URL</div><a href="${esc(e.url_href_exact)}" target="_blank" rel="noopener">${esc(e.url_display_label)}</a></div>
-  <div class="actions">
-    <a class="btn" href="${esc(e.open_target)}">Open</a>
-    <a class="btn" href="${esc(e.json_target)}" target="_blank" rel="noopener">JSON</a>
-  </div>
- </article>`;
+function displayTitle(entry) {
+  return entry.title || titlesByProjection[entry.projection_sha256] || entry.url_display_label || entry.video_entry_id;
 }
-function renderIndex(entries){
- document.getElementById("app").innerHTML=`<div class="cards">${entries.map(card).join("")}</div>`;
+function card(entry) {
+  const status = entry.revalidation?.last_status;
+  const statusText = status === "BASELINE_NO_REVALIDATION_YET" ? "Baseline recorded · no follow-up check yet" : status || "Status unavailable";
+  return `<article class="video-record">
+    <h2>${esc(displayTitle(entry))}</h2>
+    <p class="entry">${esc(entry.video_entry_id)} · ${esc(entry.date)}</p>
+    <p>Revalidation status · ${esc(statusText)}</p>
+    <details><summary>Public projection SHA-256</summary><code>${esc(entry.projection_sha256 || "Unavailable")}</code></details>
+    <div class="links">
+      <a href="${esc(entry.url_href_exact)}" target="_blank" rel="noopener">Official video page</a>
+      <a href="${esc(entry.open_target)}">Open receipt</a>
+      <a href="${esc(entry.json_target)}" target="_blank" rel="noopener">Projection JSON</a>
+    </div>
+  </article>`;
 }
-function renderReceipt(e){
- document.getElementById("app").innerHTML=`<p><a class="btn" href="/video/">Back to Video Index</a> <a class="btn" href="${esc(e.json_target)}" target="_blank" rel="noopener">JSON</a></p><div class="receipt">${esc(receipt(e))}</div>`;
+function renderReceipt(entry) {
+  return `<h2>${esc(displayTitle(entry))}</h2>
+    <nav class="links"><a href="/video/">Back to video index</a>
+    <a href="${esc(entry.json_target)}" target="_blank" rel="noopener">Projection JSON</a></nav>
+    <pre class="receipt">${esc(receipt(entry))}</pre>`;
 }
-fetch(INDEX_URL,{cache:"no-store"}).then(r=>r.json()).then(data=>{
- const entries=data.entries||[];
- const params=new URLSearchParams(location.search);
- const q=params.get("q")||"";
- document.getElementById("q").value=q;
- const found=findEntry(entries,q);
- if(q && found){renderReceipt(found);} else if(q && !found){document.getElementById("app").innerHTML='<div class="notice">NO EXACT MATCH</div>';} else {renderIndex(entries);}
- document.getElementById("check").onclick=()=>{const v=document.getElementById("q").value.trim(); if(v) location.href="/video/?q="+encodeURIComponent(v);};
- document.getElementById("q").addEventListener("keydown",e=>{if(e.key==="Enter")document.getElementById("check").click();});
-}).catch(err=>{document.getElementById("app").textContent="LOAD_FAIL: "+err;});
+const app = document.getElementById("app");
+const input = document.getElementById("q");
+const query = new URLSearchParams(location.search).get("q") || "";
+input.value = query;
+fetch(INDEX_URL, {cache: "no-store"}).then(response => {
+  if (!response.ok) throw Error(String(response.status));
+  return response.json();
+}).then(data => {
+  if (!Array.isArray(data.entries)) throw Error("Missing video index");
+  const entries = query ? matches(data.entries, query) : data.entries;
+  if (!entries.length) {
+    app.textContent = query ? "No exact match in the public video index." : "No published video entries.";
+  } else if (query && entries.length === 1) {
+    app.innerHTML = renderReceipt(entries[0]);
+  } else {
+    app.innerHTML = entries.map(card).join("");
+  }
+}).catch(() => {app.textContent = "The public video index could not be loaded.";});
 </script>
 </body>
 </html>

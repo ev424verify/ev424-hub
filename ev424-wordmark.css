@@ -1,0 +1,45 @@
+/* The public wordmark keeps its original line glyphs, blue dot, tracking and spacing. */
+.ev424-mast {
+  background: #0b1116;
+  color: #e7edf6;
+  border-bottom: 1px solid #253747;
+}
+main > header.ev424-mast {
+  padding: .35rem 1rem;
+}
+.ev424-mast, .ev424-mast .wrap, .ev424-mast .frame, .ev424-mast .brand {
+  min-width: 0;
+}
+.ev424-mast a.ev424-home-link {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  color: #e7edf6;
+  font: 700 1rem/normal ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  text-decoration: none;
+}
+.ev424-mast .ev424-home-link .brandidentity {
+  color: #e7edf6;
+  letter-spacing: .2px;
+  white-space: pre;
+}
+.ev424-mast .ev424-home-link .branddot {
+  color: #57a6ff;
+  text-shadow: 0 0 18px rgba(87,166,255,.35);
+}
+.ev424-mast nav a, .ev424-mast #back { color: #bedfff; }
+.ev424-mast nav a:hover, .ev424-mast #back:hover { color: #fff; }
+.ev424-mast .brand > span, .ev424-mast .language-switch [aria-current] { color: #e7edf6; }
+.ev424-mast a:focus-visible { outline: 3px solid #a9d6ff; outline-offset: 2px; }
+@media (max-width: 820px) {
+  .ev424-mast .ev424-home-link { width: 100%; justify-content: center; }
+  .ev424-mast .ev424-home-link .brandidentity {
+    max-width: 100%;
+    font-size: clamp(.625rem, 3.7vw, .875rem);
+    white-space: pre-wrap;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+}
