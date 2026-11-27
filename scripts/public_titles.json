@@ -1384,5 +1384,12 @@
     "title_en": "Towards a Science of Scaling Agent Systems — Independent Verification by EV424 of Eight Reported Means Using Table 16 and Equal Model Weights",
     "title_origin": "publisher_title",
     "title_evidence_url": "https://zenodo.org/records/24578086"
+  },
+  "EV424-ENTRY-000202": {
+    "filename": "EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf",
+    "fingerprint": "83516b50bb7b163b8c3edf723265139931b80da8baecc02c7befac9e0e0d384c",
+    "title_en": "삼성전자 연결현금흐름표 2025·2024년 수치 재검증",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://ev424verify.com/public_docs/EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf"
   }
 }

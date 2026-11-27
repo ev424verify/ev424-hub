@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000202",
+  "type": "doc_passport",
+  "source": "EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf",
+  "source_label": "EV424",
+  "url": "https://ev424verify.com/public_docs/EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf",
+  "issued_date": "2026-11-28T00:49:51+0900",
+  "fingerprint_sha256": "83516b50bb7b163b8c3edf723265139931b80da8baecc02c7befac9e0e0d384c",
+  "result_rep_sha256": "91d60bcb883457d29ffcfd75ca6a51cc09ac530f9f0ab75d96869fec3cb7125e",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf\nISSUED_DATE  2026-11-28T00:49:51+0900\nFINGERPRINT  83516b50bb7b163b8c3edf723265139931b80da8baecc02c7befac9e0e0d384c\nURL          https://ev424verify.com/public_docs/EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=91d60bcb883457d29ffcfd75ca6a51cc09ac530f9f0ab75d96869fec3cb7125e\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

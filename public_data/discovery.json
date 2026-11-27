@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "5cb48ad074bf13c06e7bf4e5044bce9478d4748c934aa63b49b7e7e0d300cef0",
-  "count": 197,
+  "input_revision": "9544f900459b6b6f3a60765ea601338c2c0d321b94a7af7ed010685ea2b23eb9",
+  "count": 198,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "2b53b4a801004c0fe327def8cd051bab40f2d97e72d2d27c19faadc7490205ba",
+  "source_catalog_sha256": "c7f47eff00f203350dfdd2ff80912376abc35e124d48ea060dfd7b0fe8cbd331",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -10091,6 +10091,49 @@
           "role": "entry_json",
           "value": "9c2c718434e48d88c9fc13baa4c5c2740a33e9217c2e6519bed1d072cea322a0",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000201.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000202",
+      "month": "2026-11",
+      "title_en": "삼성전자 연결현금흐름표 2025·2024년 수치 재검증",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://ev424verify.com/public_docs/EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf",
+      "filename": "EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf",
+      "source_url": "https://ev424verify.com/public_docs/EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000202",
+      "json_url": "/public_data/entries/EV424-ENTRY-000202.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000202.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000202",
+        "삼성전자 연결현금흐름표 2025·2024년 수치 재검증",
+        "EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf",
+        "https://ev424verify.com/public_docs/EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf",
+        "2026-11",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "83516b50bb7b163b8c3edf723265139931b80da8baecc02c7befac9e0e0d384c",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000202.json",
+          "date": "2026-11-28T00:49:51+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "91d60bcb883457d29ffcfd75ca6a51cc09ac530f9f0ab75d96869fec3cb7125e",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000202.json",
+          "date": "2026-11-28T00:49:51+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "0f23f8a5b4d1317eb7e75da71956336894af55579a0c2faeb3cc610316065b5a",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000202.json",
           "date": null
         }
       ]

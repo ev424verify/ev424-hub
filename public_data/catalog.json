@@ -2358,6 +2358,18 @@
       "result_rep_sha256": "9c96bb4eb574e2c33fdb64fb6360652723499053c9c9babb3d835954074c2541",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000202",
+      "issued_kst": "2026-11-28T00:49:51+0900",
+      "month_id": "2026-11",
+      "url": "https://ev424verify.com/public_docs/EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf",
+      "source_domain": "ev424verify.com",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "91d60bcb883457d29ffcfd75ca6a51cc09ac530f9f0ab75d96869fec3cb7125e",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }
