@@ -2346,6 +2346,18 @@
       "result_rep_sha256": "b71decfc242d11f55a464929e06950e00e36bf5dff79e5f905112be0ca3859a6",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000201",
+      "issued_kst": "2026-11-27T15:26:08+0900",
+      "month_id": "2026-11",
+      "url": "https://zenodo.org/records/24578086/files/EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf?download=1",
+      "source_domain": "zenodo.org",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "9c96bb4eb574e2c33fdb64fb6360652723499053c9c9babb3d835954074c2541",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

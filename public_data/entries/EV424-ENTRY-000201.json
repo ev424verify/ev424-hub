@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000201",
+  "type": "doc_passport",
+  "source": "EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf?download=1",
+  "source_label": "EV424",
+  "url": "https://zenodo.org/records/24578086/files/EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf?download=1",
+  "issued_date": "2026-11-27T15:26:08+0900",
+  "fingerprint_sha256": "04ab89876545c47fd02291105f0583df55386e3f98989a52e8eda5529b7b7f57",
+  "result_rep_sha256": "9c96bb4eb574e2c33fdb64fb6360652723499053c9c9babb3d835954074c2541",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf?download=1\nISSUED_DATE  2026-11-27T15:26:08+0900\nFINGERPRINT  04ab89876545c47fd02291105f0583df55386e3f98989a52e8eda5529b7b7f57\nURL          https://zenodo.org/records/24578086/files/EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf?download=1\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=9c96bb4eb574e2c33fdb64fb6360652723499053c9c9babb3d835954074c2541\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

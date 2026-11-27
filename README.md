@@ -201,9 +201,9 @@ Historical reference with a recorded revalidation failure:
 
 - https://ev424verify.com/?q=EV424-ENTRY-000006
 
-Latest public document passport as of 2026-11-26 KST:
+Latest public document passport as of 2026-11-27 KST:
 
-- [EV424-ENTRY-000200 — NIST.FIPS.180-4](https://ev424verify.com/?q=EV424-ENTRY-000200)
+- [EV424-ENTRY-000201 — Towards a Science of Scaling Agent Systems — Independent Verification by EV424 of Eight Reported Means Using Table 16 and Equal Model Weights](https://ev424verify.com/?q=EV424-ENTRY-000201)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000200](https://ev424verify.com/?q=EV424-ENTRY-000200) | `NIST.FIPS.180-4.pdf` | Latest document passport as of 2026-11-26 KST |
+| [EV424-ENTRY-000201](https://ev424verify.com/?q=EV424-ENTRY-000201) | `EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf` | Latest document passport as of 2026-11-27 KST |
+| [EV424-ENTRY-000200](https://ev424verify.com/?q=EV424-ENTRY-000200) | `NIST.FIPS.180-4.pdf` | NIST.FIPS.180-4 |
 | [EV424-ENTRY-000199](https://ev424verify.com/?q=EV424-ENTRY-000199) | `EV424_CA40_Public_Verification_EN_V1_0.pdf` | CA40 Public Verification EN V1 0 |
 | [EV424-ENTRY-000198](https://ev424verify.com/?q=EV424-ENTRY-000198) | `ntb-v2.pdf` | ntb-v2 |
 | [EV424-ENTRY-000197](https://ev424verify.com/?q=EV424-ENTRY-000197) | `EV424_Verification_of_Riemann_Zeta_Zeros_V1_1.pdf` | Verification of Riemann Zeta Zeros V1 1 |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000194](https://ev424verify.com/?q=EV424-ENTRY-000194) | `LFResearch_35YearsofLinux_Report_2026.pdf` | LFResearch 35YearsofLinux Report 2026 |
 | [EV424-ENTRY-000193](https://ev424verify.com/?q=EV424-ENTRY-000193) | `NIST.IR.8616.pdf` | NIST.IR.8616 |
 | [EV424-ENTRY-000192](https://ev424verify.com/?q=EV424-ENTRY-000192) | `EV424_XRP_Market_Data_Validation_Reference_EN_V1_1.pdf` | XRP Market Data Validation Reference |
-| [EV424-ENTRY-000191](https://ev424verify.com/?q=EV424-ENTRY-000191) | `EV424_Python_Z3_Cross_Verification_Report_EN_Final.pdf` | Python–Z3 cross verification report |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 

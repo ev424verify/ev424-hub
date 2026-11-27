@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "3163370c1a792d3a96f2ab407691a19747c810d89b4ae4b21ca459f205da72b9",
-  "count": 196,
+  "input_revision": "5cb48ad074bf13c06e7bf4e5044bce9478d4748c934aa63b49b7e7e0d300cef0",
+  "count": 197,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "f69f5c2abef7aa579b54d7fbef821a7f69f19374265521b0aeaad7230e8ad676",
+  "source_catalog_sha256": "2b53b4a801004c0fe327def8cd051bab40f2d97e72d2d27c19faadc7490205ba",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -10048,6 +10048,49 @@
           "role": "entry_json",
           "value": "e8ef6c188fdfa5800ff0050f03417f53f6c3f7f23001a5c48d0625072bf3c067",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000200.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000201",
+      "month": "2026-11",
+      "title_en": "Towards a Science of Scaling Agent Systems — Independent Verification by EV424 of Eight Reported Means Using Table 16 and Equal Model Weights",
+      "title_ko": null,
+      "title_origin": "publisher_title",
+      "title_language": "en",
+      "title_evidence_url": "https://zenodo.org/records/24578086",
+      "filename": "EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf",
+      "source_url": "https://zenodo.org/records/24578086/files/EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf?download=1",
+      "receipt_url": "/?q=EV424-ENTRY-000201",
+      "json_url": "/public_data/entries/EV424-ENTRY-000201.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000201.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000201",
+        "Towards a Science of Scaling Agent Systems — Independent Verification by EV424 of Eight Reported Means Using Table 16 and Equal Model Weights",
+        "EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf",
+        "https://zenodo.org/records/24578086/files/EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf?download=1",
+        "2026-11",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "04ab89876545c47fd02291105f0583df55386e3f98989a52e8eda5529b7b7f57",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000201.json",
+          "date": "2026-11-27T15:26:08+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "9c96bb4eb574e2c33fdb64fb6360652723499053c9c9babb3d835954074c2541",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000201.json",
+          "date": "2026-11-27T15:26:08+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "9c2c718434e48d88c9fc13baa4c5c2740a33e9217c2e6519bed1d072cea322a0",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000201.json",
           "date": null
         }
       ]

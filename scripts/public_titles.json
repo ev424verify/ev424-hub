@@ -1377,5 +1377,12 @@
     "title_en": "Secure Hash Standard (SHS)",
     "title_origin": "publisher_title",
     "title_evidence_url": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final"
+  },
+  "EV424-ENTRY-000201": {
+    "filename": "EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf",
+    "fingerprint": "04ab89876545c47fd02291105f0583df55386e3f98989a52e8eda5529b7b7f57",
+    "title_en": "Towards a Science of Scaling Agent Systems — Independent Verification by EV424 of Eight Reported Means Using Table 16 and Equal Model Weights",
+    "title_origin": "publisher_title",
+    "title_evidence_url": "https://zenodo.org/records/24578086"
   }
 }
