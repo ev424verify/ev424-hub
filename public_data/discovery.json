@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "9544f900459b6b6f3a60765ea601338c2c0d321b94a7af7ed010685ea2b23eb9",
-  "count": 198,
+  "input_revision": "d9b2afff41ae490d7c605276dd49ac8f3090d54f61786dd70eff30ad5ab29b3b",
+  "count": 199,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "c7f47eff00f203350dfdd2ff80912376abc35e124d48ea060dfd7b0fe8cbd331",
+  "source_catalog_sha256": "dd1073dbd15097f247e7ee1c1da62204e9d84b996b65748c357d8d08d5d5a103",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -10134,6 +10134,49 @@
           "role": "entry_json",
           "value": "0f23f8a5b4d1317eb7e75da71956336894af55579a0c2faeb3cc610316065b5a",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000202.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000203",
+      "month": "2026-11",
+      "title_en": "An algebraic quantization of gravity from the null cone — EV424 Independent Reverification",
+      "title_ko": null,
+      "title_origin": "publisher_title",
+      "title_language": "en",
+      "title_evidence_url": "https://zenodo.org/records/24623682",
+      "filename": "EV424_Chandra_Reverification_EN_v1_1.pdf",
+      "source_url": "https://zenodo.org/records/24623682/files/EV424_Chandra_Reverification_EN_v1_1.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000203",
+      "json_url": "/public_data/entries/EV424-ENTRY-000203.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000203.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000203",
+        "An algebraic quantization of gravity from the null cone — EV424 Independent Reverification",
+        "EV424_Chandra_Reverification_EN_v1_1.pdf",
+        "https://zenodo.org/records/24623682/files/EV424_Chandra_Reverification_EN_v1_1.pdf",
+        "2026-11",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "6cb2fbe151680cc82b4c09477aa52e6864e8818ab549068247b413bdbfe24bfb",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000203.json",
+          "date": "2026-11-28T18:18:31+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "a6d2ddd4def4dc6786c2a1e2800a4bdd272e9997151555b7373690298eac3123",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000203.json",
+          "date": "2026-11-28T18:18:31+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "cfd6b3674f5782bffb5eab41b0d23541ef6dcdc9e14e25632fefe2028a037fde",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000203.json",
           "date": null
         }
       ]

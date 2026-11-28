@@ -2370,6 +2370,18 @@
       "result_rep_sha256": "91d60bcb883457d29ffcfd75ca6a51cc09ac530f9f0ab75d96869fec3cb7125e",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000203",
+      "issued_kst": "2026-11-28T18:18:31+0900",
+      "month_id": "2026-11",
+      "url": "https://zenodo.org/records/24623682/files/EV424_Chandra_Reverification_EN_v1_1.pdf",
+      "source_domain": "zenodo.org",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "a6d2ddd4def4dc6786c2a1e2800a4bdd272e9997151555b7373690298eac3123",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

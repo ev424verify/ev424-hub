@@ -1391,5 +1391,12 @@
     "title_en": "삼성전자 연결현금흐름표 2025·2024년 수치 재검증",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://ev424verify.com/public_docs/EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf"
+  },
+  "EV424-ENTRY-000203": {
+    "filename": "EV424_Chandra_Reverification_EN_v1_1.pdf",
+    "fingerprint": "6cb2fbe151680cc82b4c09477aa52e6864e8818ab549068247b413bdbfe24bfb",
+    "title_en": "An algebraic quantization of gravity from the null cone — EV424 Independent Reverification",
+    "title_origin": "publisher_title",
+    "title_evidence_url": "https://zenodo.org/records/24623682"
   }
 }

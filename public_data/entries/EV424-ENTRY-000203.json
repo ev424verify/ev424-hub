@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000203",
+  "type": "doc_passport",
+  "source": "EV424_Chandra_Reverification_EN_v1_1.pdf",
+  "source_label": "EV424",
+  "url": "https://zenodo.org/records/24623682/files/EV424_Chandra_Reverification_EN_v1_1.pdf",
+  "issued_date": "2026-11-28T18:18:31+0900",
+  "fingerprint_sha256": "6cb2fbe151680cc82b4c09477aa52e6864e8818ab549068247b413bdbfe24bfb",
+  "result_rep_sha256": "a6d2ddd4def4dc6786c2a1e2800a4bdd272e9997151555b7373690298eac3123",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       EV424_Chandra_Reverification_EN_v1_1.pdf\nISSUED_DATE  2026-11-28T18:18:31+0900\nFINGERPRINT  6cb2fbe151680cc82b4c09477aa52e6864e8818ab549068247b413bdbfe24bfb\nURL          https://zenodo.org/records/24623682/files/EV424_Chandra_Reverification_EN_v1_1.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=a6d2ddd4def4dc6786c2a1e2800a4bdd272e9997151555b7373690298eac3123\n\nAccuracy(4)=Truth(2)=Life(4)"
+}
