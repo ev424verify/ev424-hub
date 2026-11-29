@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000197",
-  "issued_date": "2026-11-21T13:27:50+0900",
-  "source_url": "https://zenodo.org/records/24411204/files/EV424_Verification_of_Riemann_Zeta_Zeros_V1_1.pdf?download=1",
+  "events": [
+    {
+      "content_type": "application/octet-stream",
+      "due_at_kst": "2026-11-28T13:27:50+09:00",
+      "effective_url": "https://zenodo.org/records/24411204/files/EV424_Verification_of_Riemann_Zeta_Zeros_V1_1.pdf?download=1",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "7970cb3f1af0582deaaffe4485fd843d7b9783e1673f7b26cb60b9c54f73ba95",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000197.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-11-30T00:07:54+09:00",
+      "observed_sha256": "7970cb3f1af0582deaaffe4485fd843d7b9783e1673f7b26cb60b9c54f73ba95",
+      "prev_ledger_sha256": "e2c3238aeaa78c91a47881ff0e719d661ebfb05ed2442450ac4527a67400baf9",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "105794",
+      "source_url": "https://zenodo.org/records/24411204/files/EV424_Verification_of_Riemann_Zeta_Zeros_V1_1.pdf?download=1"
+    }
+  ],
   "fingerprint_sha256": "7970cb3f1af0582deaaffe4485fd843d7b9783e1673f7b26cb60b9c54f73ba95",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-11-21T13:27:50+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://zenodo.org/records/24411204/files/EV424_Verification_of_Riemann_Zeta_Zeros_V1_1.pdf?download=1"
 }

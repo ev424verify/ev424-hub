@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000195",
-  "issued_date": "2026-11-20T18:22:28+0900",
-  "source_url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8628.pdf",
+  "events": [
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-11-27T18:22:28+09:00",
+      "effective_url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8628.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "9bca6ccc9618f396778aa64639019052748bdec25016e26556b95d6dceeffc4e",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000195.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-11-30T00:07:52+09:00",
+      "observed_sha256": "9bca6ccc9618f396778aa64639019052748bdec25016e26556b95d6dceeffc4e",
+      "prev_ledger_sha256": "9e00de59202477700bdb3c65dac1e7f3cbeb56650da060e7b789ae10857eb27b",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "984636",
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8628.pdf"
+    }
+  ],
   "fingerprint_sha256": "9bca6ccc9618f396778aa64639019052748bdec25016e26556b95d6dceeffc4e",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-11-20T18:22:28+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8628.pdf"
 }

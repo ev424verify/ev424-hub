@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000192",
-  "issued_date": "2026-11-20T12:37:01+0900",
-  "source_url": "https://zenodo.org/records/24385798/files/EV424_XRP_Market_Data_Validation_Reference_EN_V1_1.pdf?download=1",
+  "events": [
+    {
+      "content_type": "application/octet-stream",
+      "due_at_kst": "2026-11-27T12:37:01+09:00",
+      "effective_url": "https://zenodo.org/records/24385798/files/EV424_XRP_Market_Data_Validation_Reference_EN_V1_1.pdf?download=1",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "ebe5e853b3e719b665a1ee92ae5b475c6dc127540e6a3a285aadbe6be58fa465",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000192.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-11-30T00:07:45+09:00",
+      "observed_sha256": "ebe5e853b3e719b665a1ee92ae5b475c6dc127540e6a3a285aadbe6be58fa465",
+      "prev_ledger_sha256": "e22b41ea5d9a060421e1d51315f87fcd2abed65d2099b8ccf1adc6daabf4650a",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "177804",
+      "source_url": "https://zenodo.org/records/24385798/files/EV424_XRP_Market_Data_Validation_Reference_EN_V1_1.pdf?download=1"
+    }
+  ],
   "fingerprint_sha256": "ebe5e853b3e719b665a1ee92ae5b475c6dc127540e6a3a285aadbe6be58fa465",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-11-20T12:37:01+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://zenodo.org/records/24385798/files/EV424_XRP_Market_Data_Validation_Reference_EN_V1_1.pdf?download=1"
 }

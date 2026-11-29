@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000196",
-  "issued_date": "2026-11-20T23:13:24+0900",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc9562.pdf",
+  "events": [
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-11-27T23:13:24+09:00",
+      "effective_url": "https://www.rfc-editor.org/rfc/rfc9562.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "10db61467c7e297463c184536efe162d46be60746e01c044ec601281492387e8",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000196.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-11-30T00:07:53+09:00",
+      "observed_sha256": "10db61467c7e297463c184536efe162d46be60746e01c044ec601281492387e8",
+      "prev_ledger_sha256": "3dfb40802a4d5f154bd18f8443144bbac5c926a17d3958b0a032292de103a764",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "535145",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc9562.pdf"
+    }
+  ],
   "fingerprint_sha256": "10db61467c7e297463c184536efe162d46be60746e01c044ec601281492387e8",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-11-20T23:13:24+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc9562.pdf"
 }
