@@ -1,0 +1,21 @@
+/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+/find
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+/find/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+/find.html
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+/public_data/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+/public_data/index.html
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
