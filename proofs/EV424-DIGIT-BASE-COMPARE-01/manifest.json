@@ -1,5 +1,5 @@
 {
-  "classification": "Lean 재검증 사례",
+  "classification": "Lean reverification case",
   "files": {
     "DigitBaseCompare01.lean": {
       "bytes": 1511,
@@ -44,6 +44,21 @@
     "actual_lean": "4.36.0",
     "command_file": "REPRODUCE.command.txt",
     "performed_before_publication": true,
+    "receipt_hash_policy": {
+      "archived_receipt": "FINAL.json",
+      "archived_receipt_sha256": "b47637246d393190c317172f90a0a8c99be36554b1e508d754a3534fc8baf4a1",
+      "compare_exactly": [
+        "ROWS.tsv",
+        "DigitBaseCompare01.lean"
+      ],
+      "rule": "A new receipt can differ because its run metadata differs. Verify each generated file against its own run receipt; deterministic artifacts and mathematical checks must still match the published record.",
+      "run_specific_fields": [
+        "started_kst",
+        "total_ns",
+        "lean_ns",
+        "child_max_rss_kib"
+      ]
+    },
     "result": "PASS"
   },
   "scope": "finite comparison of 512 digit triples per base; known mathematical property; no general V1 or R2 claim"
