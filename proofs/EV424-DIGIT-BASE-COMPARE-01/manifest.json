@@ -1,0 +1,50 @@
+{
+  "classification": "Lean 재검증 사례",
+  "files": {
+    "DigitBaseCompare01.lean": {
+      "bytes": 1511,
+      "sha256": "fb5fbe050c4b4203a392a18c9959eb70c8bf4f206752a91a0fe4e45c26416c6c"
+    },
+    "EV424_DIGIT_BASE_COMPARE_01.py": {
+      "bytes": 8240,
+      "sha256": "75507274dbc08a77415931d7775fc446a09047aa3e75ed7b73a85c7cf1648242"
+    },
+    "FINAL.json": {
+      "bytes": 1642,
+      "sha256": "b47637246d393190c317172f90a0a8c99be36554b1e508d754a3534fc8baf4a1"
+    },
+    "Lean.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Lean.stdout": {
+      "bytes": 376,
+      "sha256": "a635ae45ddba55d9019b36df2d05b2cc4bb12e80a807c301fb8c09e053bc51b2"
+    },
+    "LeanVersion.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "LeanVersion.stdout": {
+      "bytes": 106,
+      "sha256": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2"
+    },
+    "REPRODUCE.command.txt": {
+      "bytes": 4863,
+      "sha256": "4b8e2eee2630195cb70cd175a304a8e4f673d9e28734e4fcf52db1f38d186d35"
+    },
+    "ROWS.tsv": {
+      "bytes": 20887,
+      "sha256": "0beeb654ba9c1fea7974f8265c16350547d5d632d93486619f373aa3a12f107c"
+    }
+  },
+  "original_run_kst": "2026-12-01T09:22:41+09:00",
+  "record_id": "EV424-DIGIT-BASE-COMPARE-01",
+  "reproduction": {
+    "actual_lean": "4.36.0",
+    "command_file": "REPRODUCE.command.txt",
+    "performed_before_publication": true,
+    "result": "PASS"
+  },
+  "scope": "finite comparison of 512 digit triples per base; known mathematical property; no general V1 or R2 claim"
+}

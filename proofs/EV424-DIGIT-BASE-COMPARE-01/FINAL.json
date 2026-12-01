@@ -1,0 +1,59 @@
+{
+  "artifacts": {
+    "DigitBaseCompare01.lean": {
+      "bytes": 1511,
+      "sha256": "fb5fbe050c4b4203a392a18c9959eb70c8bf4f206752a91a0fe4e45c26416c6c"
+    },
+    "Lean.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Lean.stdout": {
+      "bytes": 376,
+      "sha256": "a635ae45ddba55d9019b36df2d05b2cc4bb12e80a807c301fb8c09e053bc51b2"
+    },
+    "LeanVersion.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "LeanVersion.stdout": {
+      "bytes": 106,
+      "sha256": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2"
+    },
+    "ROWS.tsv": {
+      "bytes": 20887,
+      "sha256": "0beeb654ba9c1fea7974f8265c16350547d5d632d93486619f373aa3a12f107c"
+    }
+  },
+  "child_max_rss_kib": 504076,
+  "counts": {
+    "8": {
+      "first_mismatch": {
+        "digits": "010",
+        "pos_mod3": 2,
+        "sum_mod3": 1
+      },
+      "matches": 192,
+      "mismatches": 320
+    },
+    "10": {
+      "first_mismatch": null,
+      "matches": 512,
+      "mismatches": 0
+    }
+  },
+  "lean_ns": 3163834624,
+  "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "result": "PASS",
+  "run": "EV424-DIGIT-BASE-COMPARE-01",
+  "scope": "finite comparison only; no V1 composition proof",
+  "started_kst": "2026-12-01T09:22:41.154767+09:00",
+  "theorems": [
+    "ev424_case_count",
+    "ev424_decimal_rows",
+    "ev424_octal_rows",
+    "ev424_base_counts",
+    "ev424_octal_witness"
+  ],
+  "total_ns": 3554006140
+}
