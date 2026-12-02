@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "383ef4df9e38b28f8d1ded7c1690d9c722439b052e33e4a4dcec60dcacbaa7c5",
-  "count": 199,
+  "input_revision": "8d12d72654063b0b99f3199a17955518e40f1bad66dfeabee99f4b5c07f89482",
+  "count": 200,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "dd1073dbd15097f247e7ee1c1da62204e9d84b996b65748c357d8d08d5d5a103",
+  "source_catalog_sha256": "5eeac357d78fc410b92765d2a81f36f6473ea7c452e5b601786686614eea3cd1",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -10897,6 +10897,49 @@
           "role": "entry_json",
           "value": "cfd6b3674f5782bffb5eab41b0d23541ef6dcdc9e14e25632fefe2028a037fde",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000203.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000204",
+      "month": "2026-12",
+      "title_en": "Warren Buffett Memorial EN v1.0",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://ev424verify.com/public_docs/EV424_Warren_Buffett_Memorial_EN_v1.0.pdf",
+      "filename": "EV424_Warren_Buffett_Memorial_EN_v1.0.pdf",
+      "source_url": "https://ev424verify.com/public_docs/EV424_Warren_Buffett_Memorial_EN_v1.0.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000204",
+      "json_url": "/public_data/entries/EV424-ENTRY-000204.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000204.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000204",
+        "Warren Buffett Memorial EN v1.0",
+        "EV424_Warren_Buffett_Memorial_EN_v1.0.pdf",
+        "https://ev424verify.com/public_docs/EV424_Warren_Buffett_Memorial_EN_v1.0.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "9eb33793f3413517ab53630cf964d1684e2f92ed17ab90d06cda0d19cc7b6fb5",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000204.json",
+          "date": "2026-12-02T11:57:56+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "7a75b25b3a92781e534112595f8ffe14d5015d1f86055a85ac0f6fc6bbc35284",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000204.json",
+          "date": "2026-12-02T11:57:56+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "0325db52c2b06908c0044c844186ddd453a584fd23fa7c20bd75b372227bd851",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000204.json",
           "date": null
         }
       ]

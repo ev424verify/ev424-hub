@@ -1398,5 +1398,12 @@
     "title_en": "An algebraic quantization of gravity from the null cone — EV424 Independent Reverification",
     "title_origin": "publisher_title",
     "title_evidence_url": "https://zenodo.org/records/24623682"
+  },
+  "EV424-ENTRY-000204": {
+    "filename": "EV424_Warren_Buffett_Memorial_EN_v1.0.pdf",
+    "fingerprint": "9eb33793f3413517ab53630cf964d1684e2f92ed17ab90d06cda0d19cc7b6fb5",
+    "title_en": "Warren Buffett Memorial EN v1.0",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://ev424verify.com/public_docs/EV424_Warren_Buffett_Memorial_EN_v1.0.pdf"
   }
 }

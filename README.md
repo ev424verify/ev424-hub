@@ -201,9 +201,9 @@ Historical reference with a recorded revalidation failure:
 
 - https://ev424verify.com/?q=EV424-ENTRY-000006
 
-Latest public document passport as of 2026-11-28 KST:
+Latest public document passport as of 2026-12-02 KST:
 
-- [EV424-ENTRY-000203 — An algebraic quantization of gravity from the null cone — EV424 Independent Reverification](https://ev424verify.com/?q=EV424-ENTRY-000203)
+- [EV424-ENTRY-000204 — Warren Buffett Memorial EN v1.0](https://ev424verify.com/?q=EV424-ENTRY-000204)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000203](https://ev424verify.com/?q=EV424-ENTRY-000203) | `EV424_Chandra_Reverification_EN_v1_1.pdf` | Latest document passport as of 2026-11-28 KST |
+| [EV424-ENTRY-000204](https://ev424verify.com/?q=EV424-ENTRY-000204) | `EV424_Warren_Buffett_Memorial_EN_v1.0.pdf` | Latest document passport as of 2026-12-02 KST |
+| [EV424-ENTRY-000203](https://ev424verify.com/?q=EV424-ENTRY-000203) | `EV424_Chandra_Reverification_EN_v1_1.pdf` | An algebraic quantization of gravity from the null cone — EV424 Independent Reverification |
 | [EV424-ENTRY-000202](https://ev424verify.com/?q=EV424-ENTRY-000202) | `EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf` | 삼성전자 연결현금흐름표 2025·2024년 수치 재검증 |
 | [EV424-ENTRY-000201](https://ev424verify.com/?q=EV424-ENTRY-000201) | `EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf` | Towards a Science of Scaling Agent Systems — Independent Verification by EV424 of Eight Reported Means Using Table 16 and Equal Model Weights |
 | [EV424-ENTRY-000200](https://ev424verify.com/?q=EV424-ENTRY-000200) | `NIST.FIPS.180-4.pdf` | NIST.FIPS.180-4 |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000197](https://ev424verify.com/?q=EV424-ENTRY-000197) | `EV424_Verification_of_Riemann_Zeta_Zeros_V1_1.pdf` | Verification of Riemann Zeta Zeros V1 1 |
 | [EV424-ENTRY-000196](https://ev424verify.com/?q=EV424-ENTRY-000196) | `rfc9562.pdf` | rfc9562 |
 | [EV424-ENTRY-000195](https://ev424verify.com/?q=EV424-ENTRY-000195) | `NIST.IR.8628.pdf` | NIST.IR.8628 |
-| [EV424-ENTRY-000194](https://ev424verify.com/?q=EV424-ENTRY-000194) | `LFResearch_35YearsofLinux_Report_2026.pdf` | LFResearch 35YearsofLinux Report 2026 |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 
