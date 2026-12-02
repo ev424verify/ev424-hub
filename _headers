@@ -19,3 +19,12 @@
 /public_data/index.html
   Cache-Control: public, max-age=0, must-revalidate, no-transform
 
+/public_docs/EV424_Warren_Buffett_Memorial_EN_v1.0.pdf
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+/public_docs/EV424_Warren_Buffett_Memorial_EN_v1.0.html
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+/public_docs/EV424_Warren_Buffett_Memorial_EN_v1.0
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
