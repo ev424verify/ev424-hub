@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000205",
+  "type": "doc_passport",
+  "source": "EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf",
+  "source_label": "EV424",
+  "url": "https://ev424verify.com/public_docs/EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf",
+  "issued_date": "2026-12-03T19:07:50+0900",
+  "fingerprint_sha256": "7db7b9b8368868c6abb1a84f9badb269fd3aed40a33f5030830c12af30177a16",
+  "result_rep_sha256": "eb97e3a39b4c3598de085f795e9cff09c0eb59a4ab8762a4c4426f636a7e6516",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf\nISSUED_DATE  2026-12-03T19:07:50+0900\nFINGERPRINT  7db7b9b8368868c6abb1a84f9badb269fd3aed40a33f5030830c12af30177a16\nURL          https://ev424verify.com/public_docs/EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=eb97e3a39b4c3598de085f795e9cff09c0eb59a4ab8762a4c4426f636a7e6516\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

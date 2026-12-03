@@ -2394,6 +2394,18 @@
       "result_rep_sha256": "7a75b25b3a92781e534112595f8ffe14d5015d1f86055a85ac0f6fc6bbc35284",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000205",
+      "issued_kst": "2026-12-03T19:07:50+0900",
+      "month_id": "2026-12",
+      "url": "https://ev424verify.com/public_docs/EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf",
+      "source_domain": "ev424verify.com",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "eb97e3a39b4c3598de085f795e9cff09c0eb59a4ab8762a4c4426f636a7e6516",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

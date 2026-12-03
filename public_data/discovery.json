@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "8d12d72654063b0b99f3199a17955518e40f1bad66dfeabee99f4b5c07f89482",
-  "count": 200,
+  "input_revision": "03ab1693f19532ba62a015dd25525d047c5ce7bfe1443188f264add4aef10450",
+  "count": 201,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "5eeac357d78fc410b92765d2a81f36f6473ea7c452e5b601786686614eea3cd1",
+  "source_catalog_sha256": "3a86d502179eee98a95a5aa003f03abe4d650dccf548952a500a42df9e61f428",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -10940,6 +10940,49 @@
           "role": "entry_json",
           "value": "0325db52c2b06908c0044c844186ddd453a584fd23fa7c20bd75b372227bd851",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000204.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000205",
+      "month": "2026-12",
+      "title_en": "The invariant subspace problem on ℓ²: an independent Lean replay",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://ev424verify.com/public_docs/EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf",
+      "filename": "EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf",
+      "source_url": "https://ev424verify.com/public_docs/EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000205",
+      "json_url": "/public_data/entries/EV424-ENTRY-000205.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000205.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000205",
+        "The invariant subspace problem on ℓ²: an independent Lean replay",
+        "EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf",
+        "https://ev424verify.com/public_docs/EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "7db7b9b8368868c6abb1a84f9badb269fd3aed40a33f5030830c12af30177a16",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000205.json",
+          "date": "2026-12-03T19:07:50+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "eb97e3a39b4c3598de085f795e9cff09c0eb59a4ab8762a4c4426f636a7e6516",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000205.json",
+          "date": "2026-12-03T19:07:50+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "c1d2c53da8674c9cc337088747c45e6c61df05f73a0f21a964a20219c2254a23",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000205.json",
           "date": null
         }
       ]
