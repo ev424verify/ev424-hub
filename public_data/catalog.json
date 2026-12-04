@@ -2406,6 +2406,18 @@
       "result_rep_sha256": "eb97e3a39b4c3598de085f795e9cff09c0eb59a4ab8762a4c4426f636a7e6516",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000206",
+      "issued_kst": "2026-12-04T15:05:44+0900",
+      "month_id": "2026-12",
+      "url": "https://content.spacex.com/cms-assets/assets/SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf",
+      "source_domain": "content.spacex.com",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "6b26d7865050052e9b2a8eb078939d08ee1c94af29ab45ec06c6ce382ebaa2b4",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

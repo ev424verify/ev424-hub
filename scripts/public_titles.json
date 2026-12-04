@@ -1412,5 +1412,12 @@
     "title_en": "The invariant subspace problem on ℓ²: an independent Lean replay",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://ev424verify.com/public_docs/EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf"
+  },
+  "EV424-ENTRY-000206": {
+    "filename": "SpaceX Letter to Commission SU26-22 -Final (letter only).pdf",
+    "fingerprint": "ce1af25710ba2b717a877c15b48eb4918d117fe815286786d7bd9097c9cfc6a4",
+    "title_en": "Special Use Authorization SU26-22 (US Hwy 191 Data Center Campus) — Response to the Attorney General's Letter of November 19, 2026",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://content.spacex.com/cms-assets/assets/SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf"
   }
 }

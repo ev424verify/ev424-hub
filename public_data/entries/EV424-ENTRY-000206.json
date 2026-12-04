@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000206",
+  "type": "doc_passport",
+  "source": "SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf",
+  "source_label": "EV424",
+  "url": "https://content.spacex.com/cms-assets/assets/SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf",
+  "issued_date": "2026-12-04T15:05:44+0900",
+  "fingerprint_sha256": "ce1af25710ba2b717a877c15b48eb4918d117fe815286786d7bd9097c9cfc6a4",
+  "result_rep_sha256": "6b26d7865050052e9b2a8eb078939d08ee1c94af29ab45ec06c6ce382ebaa2b4",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf\nISSUED_DATE  2026-12-04T15:05:44+0900\nFINGERPRINT  ce1af25710ba2b717a877c15b48eb4918d117fe815286786d7bd9097c9cfc6a4\nURL          https://content.spacex.com/cms-assets/assets/SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=6b26d7865050052e9b2a8eb078939d08ee1c94af29ab45ec06c6ce382ebaa2b4\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

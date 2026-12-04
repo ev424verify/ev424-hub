@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "03ab1693f19532ba62a015dd25525d047c5ce7bfe1443188f264add4aef10450",
-  "count": 201,
+  "input_revision": "c8ac0f7af7e41f8d05ccbcb3c0f1b734c8ae3dbda52ccac974f65321d398a7f9",
+  "count": 202,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "3a86d502179eee98a95a5aa003f03abe4d650dccf548952a500a42df9e61f428",
+  "source_catalog_sha256": "9e5c74375a640f9ca6a627db7b2e6153ae31cae378fed4254a7255c39bb8947f",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -10983,6 +10983,49 @@
           "role": "entry_json",
           "value": "c1d2c53da8674c9cc337088747c45e6c61df05f73a0f21a964a20219c2254a23",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000205.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000206",
+      "month": "2026-12",
+      "title_en": "Special Use Authorization SU26-22 (US Hwy 191 Data Center Campus) — Response to the Attorney General's Letter of November 19, 2026",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://content.spacex.com/cms-assets/assets/SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf",
+      "filename": "SpaceX Letter to Commission SU26-22 -Final (letter only).pdf",
+      "source_url": "https://content.spacex.com/cms-assets/assets/SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000206",
+      "json_url": "/public_data/entries/EV424-ENTRY-000206.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000206.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000206",
+        "Special Use Authorization SU26-22 (US Hwy 191 Data Center Campus) — Response to the Attorney General's Letter of November 19, 2026",
+        "SpaceX Letter to Commission SU26-22 -Final (letter only).pdf",
+        "https://content.spacex.com/cms-assets/assets/SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "ce1af25710ba2b717a877c15b48eb4918d117fe815286786d7bd9097c9cfc6a4",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000206.json",
+          "date": "2026-12-04T15:05:44+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "6b26d7865050052e9b2a8eb078939d08ee1c94af29ab45ec06c6ce382ebaa2b4",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000206.json",
+          "date": "2026-12-04T15:05:44+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "991160c67693db8f5ec13cfa307fd91ad0dbfd98dcbb98a9ad3cbc8a5c85474b",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000206.json",
           "date": null
         }
       ]
