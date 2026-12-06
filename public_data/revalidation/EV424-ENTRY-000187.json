@@ -18,6 +18,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "172634",
       "source_url": "https://zenodo.org/records/24284685/files/EV424_Independent_Reverification_of_the_Poincare_Conjecture.pdf"
+    },
+    {
+      "content_type": "application/octet-stream",
+      "due_at_kst": "2026-12-07T00:01:16+09:00",
+      "effective_url": "https://zenodo.org/records/24284685/files/EV424_Independent_Reverification_of_the_Poincare_Conjecture.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "19251d9430a6caba290ef1a8c59941a0267856e46ea762d046d5f6a46e2e4ed2",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000187.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:08:28+09:00",
+      "observed_sha256": "19251d9430a6caba290ef1a8c59941a0267856e46ea762d046d5f6a46e2e4ed2",
+      "prev_ledger_sha256": "6e5fb6582461b73351f40b0e31989767d51d0549ace3f27ac9c65570e9450f82",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "172634",
+      "source_url": "https://zenodo.org/records/24284685/files/EV424_Independent_Reverification_of_the_Poincare_Conjecture.pdf"
     }
   ],
   "fingerprint_sha256": "19251d9430a6caba290ef1a8c59941a0267856e46ea762d046d5f6a46e2e4ed2",

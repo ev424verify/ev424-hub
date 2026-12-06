@@ -121,6 +121,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "88585",
       "source_url": "https://www.rfc-editor.org/rfc/rfc9720.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-07T00:06:16+09:00",
+      "effective_url": "https://www.rfc-editor.org/rfc/rfc9720.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "81d549e9d22e950400b71160da77d1adf0135d53d29fe7e3ab9b45f3408d5cfe",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000089.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:15:13+09:00",
+      "observed_sha256": "81d549e9d22e950400b71160da77d1adf0135d53d29fe7e3ab9b45f3408d5cfe",
+      "prev_ledger_sha256": "00c372061c22d40df73d0b3553cc27e7edf74a3682f41d7db035b2bbabd54aa8",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "88585",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc9720.pdf"
     }
   ],
   "fingerprint_sha256": "81d549e9d22e950400b71160da77d1adf0135d53d29fe7e3ab9b45f3408d5cfe",

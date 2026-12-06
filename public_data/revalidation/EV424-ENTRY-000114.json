@@ -81,6 +81,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "10153592",
       "source_url": "https://www.iaea.org/interactive/annual-report/2024/documents/AR24_Book_EN.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-11-30T00:01:14+09:00",
+      "effective_url": "https://www.iaea.org/interactive/annual-report/2024/documents/AR24_Book_EN.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "6fef0df52776ccb646db02710e8cbb04ff2c879141e809c07694abab326511b1",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000114.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:08:13+09:00",
+      "observed_sha256": "6fef0df52776ccb646db02710e8cbb04ff2c879141e809c07694abab326511b1",
+      "prev_ledger_sha256": "72c045fca33bdee3715cd1a51f5aebb09e3c9d1beac2bb4e46c1179668295497",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "10153592",
+      "source_url": "https://www.iaea.org/interactive/annual-report/2024/documents/AR24_Book_EN.pdf"
     }
   ],
   "fingerprint_sha256": "6fef0df52776ccb646db02710e8cbb04ff2c879141e809c07694abab326511b1",

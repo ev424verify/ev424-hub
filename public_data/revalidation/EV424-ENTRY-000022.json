@@ -198,6 +198,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "362548",
       "source_url": "https://rm.coe.int/1680afae3c"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-07T00:01:34+09:00",
+      "effective_url": "https://rm.coe.int/1680afae3c",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "1ac6c8a85f55446cdb53697b57c6be3ce8757068043992955eda571e7fe52f23",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000022.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:08:47+09:00",
+      "observed_sha256": "1ac6c8a85f55446cdb53697b57c6be3ce8757068043992955eda571e7fe52f23",
+      "prev_ledger_sha256": "6adf385244e0be84f82b5e09948213325d5d4b78afb526188d2bd3c448ddbd4a",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "362548",
+      "source_url": "https://rm.coe.int/1680afae3c"
     }
   ],
   "fingerprint_sha256": "1ac6c8a85f55446cdb53697b57c6be3ce8757068043992955eda571e7fe52f23",

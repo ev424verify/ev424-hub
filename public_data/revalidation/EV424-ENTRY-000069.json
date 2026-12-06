@@ -143,6 +143,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "8522132",
       "source_url": "https://www.linuxfoundation.org/hubfs/LF%20Research/lfr_genai24_111924.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-07T00:05:56+09:00",
+      "effective_url": "https://www.linuxfoundation.org/hubfs/LF%20Research/lfr_genai24_111924.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "ec1bfd3d435c2ceee06cf5a96877952df1f4c8efd964ceb56c3998081660cd19",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000069.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:14:53+09:00",
+      "observed_sha256": "ec1bfd3d435c2ceee06cf5a96877952df1f4c8efd964ceb56c3998081660cd19",
+      "prev_ledger_sha256": "3dae56a93bad3d342db2c547c76392f7ba1fed3469b8c826fe050366051d04a8",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "8522132",
+      "source_url": "https://www.linuxfoundation.org/hubfs/LF%20Research/lfr_genai24_111924.pdf"
     }
   ],
   "fingerprint_sha256": "ec1bfd3d435c2ceee06cf5a96877952df1f4c8efd964ceb56c3998081660cd19",

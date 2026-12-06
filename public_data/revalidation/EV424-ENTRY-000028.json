@@ -187,6 +187,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "5147495",
       "source_url": "https://www.enisa.europa.eu/sites/default/files/2025-11/ENISA%20Threat%20Landscape%202025.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-07T00:05:13+09:00",
+      "effective_url": "https://www.enisa.europa.eu/sites/default/files/2025-11/ENISA%20Threat%20Landscape%202025.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "7159159084473e903f1bf05be56f88d2f666e847beae00a9a70253c51f3dfef0",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000028.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:08:54+09:00",
+      "observed_sha256": "7159159084473e903f1bf05be56f88d2f666e847beae00a9a70253c51f3dfef0",
+      "prev_ledger_sha256": "12e65115d0f2b83370dcae8aaeca0f7c66018f68ee9a0eef339f9d2a460c6114",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "5147495",
+      "source_url": "https://www.enisa.europa.eu/sites/default/files/2025-11/ENISA%20Threat%20Landscape%202025.pdf"
     }
   ],
   "fingerprint_sha256": "7159159084473e903f1bf05be56f88d2f666e847beae00a9a70253c51f3dfef0",

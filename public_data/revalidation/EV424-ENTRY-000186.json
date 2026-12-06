@@ -18,6 +18,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "654751",
       "source_url": "https://zenodo.org/records/24125544/files/EV424_PI_Main_Zenodo_654751B.pdf"
+    },
+    {
+      "content_type": "application/octet-stream",
+      "due_at_kst": "2026-12-07T00:01:14+09:00",
+      "effective_url": "https://zenodo.org/records/24125544/files/EV424_PI_Main_Zenodo_654751B.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "d24deb7f73b455a9b034988f881989dc2ad0895226ef93feffdae40321e87b6b",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000186.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:08:26+09:00",
+      "observed_sha256": "d24deb7f73b455a9b034988f881989dc2ad0895226ef93feffdae40321e87b6b",
+      "prev_ledger_sha256": "1f3a3a99b9ac6c36e983a0f33ad322aa53fa3113211855118d9f4d00209e4f29",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "654751",
+      "source_url": "https://zenodo.org/records/24125544/files/EV424_PI_Main_Zenodo_654751B.pdf"
     }
   ],
   "fingerprint_sha256": "d24deb7f73b455a9b034988f881989dc2ad0895226ef93feffdae40321e87b6b",

@@ -176,6 +176,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "1229825",
       "source_url": "https://dcc.ligo.org/public/0201/P2500461/007/paper.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-07T00:05:20+09:00",
+      "effective_url": "https://dcc.ligo.org/public/0201/P2500461/007/paper.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "dc5b7765287d90beadfaa5bbb4fe9b633d019221d836bdc4fe500d43f1191e7c",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000040.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:13:00+09:00",
+      "observed_sha256": "dc5b7765287d90beadfaa5bbb4fe9b633d019221d836bdc4fe500d43f1191e7c",
+      "prev_ledger_sha256": "69b7772321e4aba7f19b2b491468c6b9c21f155ab497e6cf3a0f54232416e2be",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "1229825",
+      "source_url": "https://dcc.ligo.org/public/0201/P2500461/007/paper.pdf"
     }
   ],
   "fingerprint_sha256": "dc5b7765287d90beadfaa5bbb4fe9b633d019221d836bdc4fe500d43f1191e7c",

@@ -165,6 +165,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "8040325",
       "source_url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.700-2.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-07T00:05:25+09:00",
+      "effective_url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.700-2.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "5478e8c37a182adaf9449d1d315689beba3db2808db430c54fe3fc8da04ea3b9",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000043.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:13:04+09:00",
+      "observed_sha256": "5478e8c37a182adaf9449d1d315689beba3db2808db430c54fe3fc8da04ea3b9",
+      "prev_ledger_sha256": "e68604b5493a3e730c92fcf106079818a697ef4319a2212b3a22389128fbbe1f",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "8040325",
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.700-2.pdf"
     }
   ],
   "fingerprint_sha256": "5478e8c37a182adaf9449d1d315689beba3db2808db430c54fe3fc8da04ea3b9",

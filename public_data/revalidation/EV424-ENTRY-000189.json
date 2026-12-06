@@ -18,6 +18,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "398137",
       "source_url": "https://zenodo.org/records/24367465/files/EV424_Brain_Atlas_Demo_EN.pdf"
+    },
+    {
+      "content_type": "application/octet-stream",
+      "due_at_kst": "2026-12-07T00:07:40+09:00",
+      "effective_url": "https://zenodo.org/records/24367465/files/EV424_Brain_Atlas_Demo_EN.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "7a42ccd62a1b237ef71aa41e29d45babddd6bcf93a9122ad2b8fb4c7389fdc01",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000189.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:17:06+09:00",
+      "observed_sha256": "7a42ccd62a1b237ef71aa41e29d45babddd6bcf93a9122ad2b8fb4c7389fdc01",
+      "prev_ledger_sha256": "65b8cb1b758aa54a384af49fbaba4fa093eb15d02616b299e6ea8e308ef8f8d1",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "398137",
+      "source_url": "https://zenodo.org/records/24367465/files/EV424_Brain_Atlas_Demo_EN.pdf"
     }
   ],
   "fingerprint_sha256": "7a42ccd62a1b237ef71aa41e29d45babddd6bcf93a9122ad2b8fb4c7389fdc01",

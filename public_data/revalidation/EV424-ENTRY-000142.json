@@ -70,6 +70,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "104844",
       "source_url": "https://www.ema.europa.eu/en/documents/scientific-guideline/procedure-european-union-guidelines-and-related-documents-within-pharmaceutical-legislative-framework_en.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-11-26T12:07:30+09:00",
+      "effective_url": "https://www.ema.europa.eu/en/documents/scientific-guideline/procedure-european-union-guidelines-and-related-documents-within-pharmaceutical-legislative-framework_en.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "02b2b6f13b199cdc9a1d95392e6a90ef2fd8a4ae76198d59b8b4f3f0795a4332",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000142.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:08:05+09:00",
+      "observed_sha256": "02b2b6f13b199cdc9a1d95392e6a90ef2fd8a4ae76198d59b8b4f3f0795a4332",
+      "prev_ledger_sha256": "abceb77d3b83d218dc02e74c3f3005cfe2957b6c97827291a071326b61bd0b6d",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "104844",
+      "source_url": "https://www.ema.europa.eu/en/documents/scientific-guideline/procedure-european-union-guidelines-and-related-documents-within-pharmaceutical-legislative-framework_en.pdf"
     }
   ],
   "fingerprint_sha256": "02b2b6f13b199cdc9a1d95392e6a90ef2fd8a4ae76198d59b8b4f3f0795a4332",

@@ -18,6 +18,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "289570",
       "source_url": "https://zenodo.org/records/24382880/files/EV424_Python_Z3_Cross_Verification_Report_EN_Final.pdf?download=1"
+    },
+    {
+      "content_type": "application/octet-stream",
+      "due_at_kst": "2026-12-07T00:07:43+09:00",
+      "effective_url": "https://zenodo.org/records/24382880/files/EV424_Python_Z3_Cross_Verification_Report_EN_Final.pdf?download=1",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "cf51dbdc723dcb52a684d1b489f2d069d66cc4b75263d35fd44534f13c18b9af",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000191.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:17:09+09:00",
+      "observed_sha256": "cf51dbdc723dcb52a684d1b489f2d069d66cc4b75263d35fd44534f13c18b9af",
+      "prev_ledger_sha256": "7fb7126f8936a3ec819270fadd1d4e4e8e88aa6260053f00d719aa5e84f41f80",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "289570",
+      "source_url": "https://zenodo.org/records/24382880/files/EV424_Python_Z3_Cross_Verification_Report_EN_Final.pdf?download=1"
     }
   ],
   "fingerprint_sha256": "cf51dbdc723dcb52a684d1b489f2d069d66cc4b75263d35fd44534f13c18b9af",

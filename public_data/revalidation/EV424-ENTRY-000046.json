@@ -154,6 +154,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "129893",
       "source_url": "https://www.irs.gov/pub/irs-pdf/fw4p.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-07T00:05:28+09:00",
+      "effective_url": "https://www.irs.gov/pub/irs-pdf/fw4p.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "48f3f39792561252fa7665e0f9751cd0fccf3bd46f1331a33c4f589e8491d441",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000046.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:13:07+09:00",
+      "observed_sha256": "48f3f39792561252fa7665e0f9751cd0fccf3bd46f1331a33c4f589e8491d441",
+      "prev_ledger_sha256": "5a5a76423f6003539929b8e2541d57046fc19e2082ae49f3c8bd5f69f7edb5b1",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "129893",
+      "source_url": "https://www.irs.gov/pub/irs-pdf/fw4p.pdf"
     }
   ],
   "fingerprint_sha256": "48f3f39792561252fa7665e0f9751cd0fccf3bd46f1331a33c4f589e8491d441",

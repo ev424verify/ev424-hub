@@ -154,6 +154,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "11852141",
       "source_url": "https://www.cisa.gov/sites/default/files/2023-10/SecureByDesign_1025_508c.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-07T00:05:35+09:00",
+      "effective_url": "https://www.cisa.gov/sites/default/files/2023-10/SecureByDesign_1025_508c.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "774b82b17e5cf7776d21389a95f7db4a61e0363840c1c1554d3428dabce583b6",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000051.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:13:14+09:00",
+      "observed_sha256": "774b82b17e5cf7776d21389a95f7db4a61e0363840c1c1554d3428dabce583b6",
+      "prev_ledger_sha256": "d2394a268e25255e7686b59070fec83d01c1f48654d44d49183c8a681827312f",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "11852141",
+      "source_url": "https://www.cisa.gov/sites/default/files/2023-10/SecureByDesign_1025_508c.pdf"
     }
   ],
   "fingerprint_sha256": "774b82b17e5cf7776d21389a95f7db4a61e0363840c1c1554d3428dabce583b6",

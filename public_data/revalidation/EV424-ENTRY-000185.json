@@ -18,6 +18,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "158392",
       "source_url": "https://zenodo.org/records/24319221/files/EV424_Hawking_Radiation_Independent_Reverification_EN_V1.pdf"
+    },
+    {
+      "content_type": "application/octet-stream",
+      "due_at_kst": "2026-12-07T00:01:11+09:00",
+      "effective_url": "https://zenodo.org/records/24319221/files/EV424_Hawking_Radiation_Independent_Reverification_EN_V1.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "6ba73c3543d28a8511bf2eda29ed224809a9d2823d63457ecf3f1b83988cf046",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000185.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:08:24+09:00",
+      "observed_sha256": "6ba73c3543d28a8511bf2eda29ed224809a9d2823d63457ecf3f1b83988cf046",
+      "prev_ledger_sha256": "cfee358bce43b1f287be57a4da52e658069747e33691c743101dbf67bd3584da",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "158392",
+      "source_url": "https://zenodo.org/records/24319221/files/EV424_Hawking_Radiation_Independent_Reverification_EN_V1.pdf"
     }
   ],
   "fingerprint_sha256": "6ba73c3543d28a8511bf2eda29ed224809a9d2823d63457ecf3f1b83988cf046",

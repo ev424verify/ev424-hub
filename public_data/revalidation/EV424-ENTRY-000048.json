@@ -154,6 +154,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "2541493",
       "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/02/towards-a-common-reporting-framework-for-ai-incidents_8c488fdb/f326d4ac-en.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-07T00:05:30+09:00",
+      "effective_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/02/towards-a-common-reporting-framework-for-ai-incidents_8c488fdb/f326d4ac-en.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "e8c1a12dd0f69b56641a83c96a728e378732966b517cc48672b3f424de67f3d1",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000048.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-07T00:13:09+09:00",
+      "observed_sha256": "e8c1a12dd0f69b56641a83c96a728e378732966b517cc48672b3f424de67f3d1",
+      "prev_ledger_sha256": "9b0020c1eb877c1d43c5c8ca9cef85e36eab6fd653f52ab050e61078654b88d0",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "2541493",
+      "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/02/towards-a-common-reporting-framework-for-ai-incidents_8c488fdb/f326d4ac-en.pdf"
     }
   ],
   "fingerprint_sha256": "e8c1a12dd0f69b56641a83c96a728e378732966b517cc48672b3f424de67f3d1",
