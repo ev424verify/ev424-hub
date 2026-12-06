@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000207",
+  "type": "doc_passport",
+  "source": "Leben.pdf",
+  "source_label": "EV424",
+  "url": "https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Leben/Leben.pdf",
+  "issued_date": "2026-12-06T13:01:31+0900",
+  "fingerprint_sha256": "7b562b568da9cd01b2dc6781cd787c34c7473063d82ad45690366b090b5304ba",
+  "result_rep_sha256": "0baabedf6cad21bf0d68422be768545a402aad4323de068567c528d9bb1e35f1",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       Leben.pdf\nISSUED_DATE  2026-12-06T13:01:31+0900\nFINGERPRINT  7b562b568da9cd01b2dc6781cd787c34c7473063d82ad45690366b090b5304ba\nURL          https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Leben/Leben.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=0baabedf6cad21bf0d68422be768545a402aad4323de068567c528d9bb1e35f1\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

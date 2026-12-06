@@ -2418,6 +2418,18 @@
       "result_rep_sha256": "6b26d7865050052e9b2a8eb078939d08ee1c94af29ab45ec06c6ce382ebaa2b4",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000207",
+      "issued_kst": "2026-12-06T13:01:31+0900",
+      "month_id": "2026-12",
+      "url": "https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Leben/Leben.pdf",
+      "source_domain": "www.maths.tcd.ie",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "0baabedf6cad21bf0d68422be768545a402aad4323de068567c528d9bb1e35f1",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

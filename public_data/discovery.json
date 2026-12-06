@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "c8ac0f7af7e41f8d05ccbcb3c0f1b734c8ae3dbda52ccac974f65321d398a7f9",
-  "count": 202,
+  "input_revision": "d94f94b43b48892b641d921c42b4756ab2163e87edb49918d18be28e13591ee8",
+  "count": 203,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "9e5c74375a640f9ca6a627db7b2e6153ae31cae378fed4254a7255c39bb8947f",
+  "source_catalog_sha256": "538c142277d253546b9768760be9fcb6fb5b424b11cedc8234b456989dcd01da",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -11026,6 +11026,49 @@
           "role": "entry_json",
           "value": "991160c67693db8f5ec13cfa307fd91ad0dbfd98dcbb98a9ad3cbc8a5c85474b",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000206.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000207",
+      "month": "2026-12",
+      "title_en": "Bernhard Riemann’s Lebenslauf.",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Leben/Leben.pdf",
+      "filename": "Leben.pdf",
+      "source_url": "https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Leben/Leben.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000207",
+      "json_url": "/public_data/entries/EV424-ENTRY-000207.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000207.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000207",
+        "Bernhard Riemann’s Lebenslauf.",
+        "Leben.pdf",
+        "https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Leben/Leben.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "7b562b568da9cd01b2dc6781cd787c34c7473063d82ad45690366b090b5304ba",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000207.json",
+          "date": "2026-12-06T13:01:31+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "0baabedf6cad21bf0d68422be768545a402aad4323de068567c528d9bb1e35f1",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000207.json",
+          "date": "2026-12-06T13:01:31+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "3f738af591d3e76b2627bb5818b03c9a45fd5bfcef7cb8c2ce7bd47a90fd60c6",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000207.json",
           "date": null
         }
       ]

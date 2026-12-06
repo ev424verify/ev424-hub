@@ -1419,5 +1419,12 @@
     "title_en": "Special Use Authorization SU26-22 (US Hwy 191 Data Center Campus) — Response to the Attorney General's Letter of November 19, 2026",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://content.spacex.com/cms-assets/assets/SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf"
+  },
+  "EV424-ENTRY-000207": {
+    "filename": "Leben.pdf",
+    "fingerprint": "7b562b568da9cd01b2dc6781cd787c34c7473063d82ad45690366b090b5304ba",
+    "title_en": "Bernhard Riemann’s Lebenslauf.",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Leben/Leben.pdf"
   }
 }
