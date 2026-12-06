@@ -1426,5 +1426,12 @@
     "title_en": "Bernhard Riemann’s Lebenslauf.",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Leben/Leben.pdf"
+  },
+  "EV424-ENTRY-000208": {
+    "filename": "EV424_Riemann_Principle_20261206_EN_Public_Original.pdf",
+    "fingerprint": "9332bd3072e78f19074282832f907fed31a00508e4400a5c2db6edb42b80a8ad",
+    "title_en": "The EV424 Riemann Principle",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf"
   }
 }

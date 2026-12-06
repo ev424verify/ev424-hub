@@ -2430,6 +2430,18 @@
       "result_rep_sha256": "0baabedf6cad21bf0d68422be768545a402aad4323de068567c528d9bb1e35f1",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000208",
+      "issued_kst": "2026-12-06T22:22:46+0900",
+      "month_id": "2026-12",
+      "url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf",
+      "source_domain": "ev424verify.com",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "54c3b152163788fc3661ef224089c47996e2072ff8205fd6b141894b49a4ce43",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

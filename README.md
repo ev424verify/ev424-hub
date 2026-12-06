@@ -203,7 +203,7 @@ Historical reference with a recorded revalidation failure:
 
 Latest public document passport as of 2026-12-06 KST:
 
-- [EV424-ENTRY-000207 — Bernhard Riemann’s Lebenslauf.](https://ev424verify.com/?q=EV424-ENTRY-000207)
+- [EV424-ENTRY-000208 — The EV424 Riemann Principle](https://ev424verify.com/?q=EV424-ENTRY-000208)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000207](https://ev424verify.com/?q=EV424-ENTRY-000207) | `Leben.pdf` | Latest document passport as of 2026-12-06 KST |
+| [EV424-ENTRY-000208](https://ev424verify.com/?q=EV424-ENTRY-000208) | `EV424_Riemann_Principle_20261206_EN_Public_Original.pdf` | Latest document passport as of 2026-12-06 KST |
+| [EV424-ENTRY-000207](https://ev424verify.com/?q=EV424-ENTRY-000207) | `Leben.pdf` | Bernhard Riemann’s Lebenslauf. |
 | [EV424-ENTRY-000206](https://ev424verify.com/?q=EV424-ENTRY-000206) | `SpaceX Letter to Commission SU26-22 -Final (letter only).pdf` | Special Use Authorization SU26-22 (US Hwy 191 Data Center Campus) — Response to the Attorney General's Letter of November 19, 2026 |
 | [EV424-ENTRY-000205](https://ev424verify.com/?q=EV424-ENTRY-000205) | `EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf` | The invariant subspace problem on ℓ²: an independent Lean replay |
 | [EV424-ENTRY-000204](https://ev424verify.com/?q=EV424-ENTRY-000204) | `EV424_Warren_Buffett_Memorial_EN_v1.0.pdf` | Warren Buffett Memorial EN v1.0 |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000201](https://ev424verify.com/?q=EV424-ENTRY-000201) | `EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf` | Towards a Science of Scaling Agent Systems — Independent Verification by EV424 of Eight Reported Means Using Table 16 and Equal Model Weights |
 | [EV424-ENTRY-000200](https://ev424verify.com/?q=EV424-ENTRY-000200) | `NIST.FIPS.180-4.pdf` | NIST.FIPS.180-4 |
 | [EV424-ENTRY-000199](https://ev424verify.com/?q=EV424-ENTRY-000199) | `EV424_CA40_Public_Verification_EN_V1_0.pdf` | CA40 Public Verification EN V1 0 |
-| [EV424-ENTRY-000198](https://ev424verify.com/?q=EV424-ENTRY-000198) | `ntb-v2.pdf` | ntb-v2 |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 

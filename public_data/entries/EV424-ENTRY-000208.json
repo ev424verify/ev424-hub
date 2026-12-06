@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000208",
+  "type": "doc_passport",
+  "source": "EV424_Riemann_Principle_20261206_EN_Public_Original.pdf",
+  "source_label": "EV424",
+  "url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf",
+  "issued_date": "2026-12-06T22:22:46+0900",
+  "fingerprint_sha256": "9332bd3072e78f19074282832f907fed31a00508e4400a5c2db6edb42b80a8ad",
+  "result_rep_sha256": "54c3b152163788fc3661ef224089c47996e2072ff8205fd6b141894b49a4ce43",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       EV424_Riemann_Principle_20261206_EN_Public_Original.pdf\nISSUED_DATE  2026-12-06T22:22:46+0900\nFINGERPRINT  9332bd3072e78f19074282832f907fed31a00508e4400a5c2db6edb42b80a8ad\nURL          https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=54c3b152163788fc3661ef224089c47996e2072ff8205fd6b141894b49a4ce43\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "d94f94b43b48892b641d921c42b4756ab2163e87edb49918d18be28e13591ee8",
-  "count": 203,
+  "input_revision": "ce6f9eea05463a6a16a2f752db1f125fd295d93126a8adee148b14f2f0bbb58c",
+  "count": 204,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "538c142277d253546b9768760be9fcb6fb5b424b11cedc8234b456989dcd01da",
+  "source_catalog_sha256": "17fafa7defc3c1e8de3110ac921c5e818f2063acec76f742a58b90b7dc013a9e",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -11069,6 +11069,49 @@
           "role": "entry_json",
           "value": "3f738af591d3e76b2627bb5818b03c9a45fd5bfcef7cb8c2ce7bd47a90fd60c6",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000207.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000208",
+      "month": "2026-12",
+      "title_en": "The EV424 Riemann Principle",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf",
+      "filename": "EV424_Riemann_Principle_20261206_EN_Public_Original.pdf",
+      "source_url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000208",
+      "json_url": "/public_data/entries/EV424-ENTRY-000208.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000208.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000208",
+        "The EV424 Riemann Principle",
+        "EV424_Riemann_Principle_20261206_EN_Public_Original.pdf",
+        "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "9332bd3072e78f19074282832f907fed31a00508e4400a5c2db6edb42b80a8ad",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000208.json",
+          "date": "2026-12-06T22:22:46+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "54c3b152163788fc3661ef224089c47996e2072ff8205fd6b141894b49a4ce43",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000208.json",
+          "date": "2026-12-06T22:22:46+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "679362bc939a68edafd8d148cb1eef4d1407a74069e28d8c0d8ee7bbb3e3712e",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000208.json",
           "date": null
         }
       ]
