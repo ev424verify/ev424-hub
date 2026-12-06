@@ -14,21 +14,33 @@
       "summary": "Internal substitution and consistency checks completed: 88,036 comparisons, zero verdict mismatches and zero row-count residuals; Lean proof complete for the specified decision procedure."
     },
     "riemann": {
-      "current_description": "Lean verified that ζ(1/2 + it) = 0 for some t in the fifth open interval (32.935060587739, 32.935062587739). It also verified that the zeros obtained from the five intervals are pairwise distinct.",
-      "event_id": "RH-238-Q8-Q9-FIFTH-BRACKET-ZERO-01",
-      "evidence_at_kst": "2026-12-04T02:44:51.023150+09:00",
-      "evidence_time_kind": "run_finished",
+      "current_description": "For nonprincipal Dirichlet characters, EV424 used Lean 4.34.1 to verify a logarithmic derivative identity for the finite Euler correction throughout the half-plane Re(s) ≥ 1. The residual of this identity is exactly zero. Extension to the critical strip and the claim that EV424’s global residual vanishes remain unverified. The Riemann hypothesis remains unproved.",
+      "event_id": "EV424-RH-FINITE-EULER-LOGDERIV-12-R3",
+      "evidence_at_kst": "2026-12-06T12:24:02.334379+09:00",
+      "evidence_time_kind": "run_started",
       "overall_status": "Full RH proof: HOLD",
       "project": "riemann",
-      "record_id": "RH-238-Q8-Q9-FIFTH-BRACKET-ZERO-01",
-      "recorded_at_kst": "2026-12-04T02:54:01.009717+09:00",
-      "status": "Q8_Q9_FIFTH_BRACKET_ZERO=PASS · FIRST_FIVE_DISTINCT=PASS · COUNT_238_LEAN=HOLD · LOW238_LEAN=HOLD",
-      "summary": "Lean verified that ζ(1/2 + it) = 0 for some t in the fifth open interval (32.935060587739, 32.935062587739). It also verified that the zeros obtained from the five intervals are pairwise distinct."
+      "record_id": "Finite Euler correction",
+      "recorded_at_kst": "2026-12-06T12:59:03.526056+09:00",
+      "status": "Scoped Lean verification: PASS",
+      "summary": "For nonprincipal Dirichlet characters, EV424 used Lean 4.34.1 to verify a logarithmic derivative identity for the finite Euler correction throughout the half-plane Re(s) ≥ 1. The residual of this identity is exactly zero. Extension to the critical strip and the claim that EV424’s global residual vanishes remain unverified. The Riemann hypothesis remains unproved."
     }
   },
   "max_visible": 5,
   "schema_version": "EV424_RESEARCH_VIEW_V1",
   "updates": [
+    {
+      "current_description": "For nonprincipal Dirichlet characters, EV424 used Lean 4.34.1 to verify a logarithmic derivative identity for the finite Euler correction throughout the half-plane Re(s) ≥ 1. The residual of this identity is exactly zero. Extension to the critical strip and the claim that EV424’s global residual vanishes remain unverified. The Riemann hypothesis remains unproved.",
+      "event_id": "EV424-RH-FINITE-EULER-LOGDERIV-12-R3",
+      "evidence_at_kst": "2026-12-06T12:24:02.334379+09:00",
+      "evidence_time_kind": "run_started",
+      "overall_status": "Full RH proof: HOLD",
+      "project": "riemann",
+      "record_id": "Finite Euler correction",
+      "recorded_at_kst": "2026-12-06T12:59:03.526056+09:00",
+      "status": "Scoped Lean verification: PASS",
+      "summary": "For nonprincipal Dirichlet characters, EV424 used Lean 4.34.1 to verify a logarithmic derivative identity for the finite Euler correction throughout the half-plane Re(s) ≥ 1. The residual of this identity is exactly zero. Extension to the critical strip and the claim that EV424’s global residual vanishes remain unverified. The Riemann hypothesis remains unproved."
+    },
     {
       "current_description": "Lean verified that ζ(1/2 + it) = 0 for some t in the fifth open interval (32.935060587739, 32.935062587739). It also verified that the zeros obtained from the five intervals are pairwise distinct.",
       "event_id": "RH-238-Q8-Q9-FIFTH-BRACKET-ZERO-01",
