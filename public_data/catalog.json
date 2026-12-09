@@ -2454,6 +2454,18 @@
       "result_rep_sha256": "4d540fb4132466a14a646a0007ee169944a5e7a7e2e84d8eb07c6d4f0f3d5e04",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000210",
+      "issued_kst": "2026-12-09T21:58:08+0900",
+      "month_id": "2026-12",
+      "url": "https://arxiv.org/pdf/2407.11695v2",
+      "source_domain": "arxiv.org",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "d79a09f85d6cab09e49153305b12cbeefa8a9127e96aabcd1880c9e825c34cfa",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

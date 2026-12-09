@@ -1440,5 +1440,12 @@
     "title_en": "The Motion of a Small Charged Black Hole in Electrovacuum: A First-Order Derivation, Second-Order Structure, and an Exact-Solution Test",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://dongxiv.org/pdf/2612.0001.pdf"
+  },
+  "EV424-ENTRY-000210": {
+    "filename": "2407.11695v2",
+    "fingerprint": "95e0766f72ca2d8a7637224cfacf03bb450b3591b196716043473dd3e2f34ca0",
+    "title_en": "Non-rigidly rotating stationary cylindrical dust spacetimes",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://arxiv.org/pdf/2407.11695v2"
   }
 }
