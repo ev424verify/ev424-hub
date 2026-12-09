@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000209",
+  "type": "doc_passport",
+  "source": "2612.0001.pdf",
+  "source_label": "EV424",
+  "url": "https://dongxiv.org/pdf/2612.0001.pdf",
+  "issued_date": "2026-12-09T12:46:43+0900",
+  "fingerprint_sha256": "3fc75a595443a77a68b024bba63d63ee94fbca140831498345ad75895d8360bc",
+  "result_rep_sha256": "4d540fb4132466a14a646a0007ee169944a5e7a7e2e84d8eb07c6d4f0f3d5e04",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       2612.0001.pdf\nISSUED_DATE  2026-12-09T12:46:43+0900\nFINGERPRINT  3fc75a595443a77a68b024bba63d63ee94fbca140831498345ad75895d8360bc\nURL          https://dongxiv.org/pdf/2612.0001.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=4d540fb4132466a14a646a0007ee169944a5e7a7e2e84d8eb07c6d4f0f3d5e04\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

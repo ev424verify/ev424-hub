@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "f51d65d69a783391d9c202d607238c1b1d707055f176b2ccdeb230f9a46d33ee",
-  "count": 204,
+  "input_revision": "6ba0f19763a5836f032034ddf970baa54e813cdf878bb7df3c5ecb0de4b1a265",
+  "count": 205,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "17fafa7defc3c1e8de3110ac921c5e818f2063acec76f742a58b90b7dc013a9e",
+  "source_catalog_sha256": "928356482477a0f8583bd8628382ea79b2d2095fb693165f35d2fd87a812d8b5",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -11886,6 +11886,49 @@
           "role": "entry_json",
           "value": "679362bc939a68edafd8d148cb1eef4d1407a74069e28d8c0d8ee7bbb3e3712e",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000208.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000209",
+      "month": "2026-12",
+      "title_en": "The Motion of a Small Charged Black Hole in Electrovacuum: A First-Order Derivation, Second-Order Structure, and an Exact-Solution Test",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://dongxiv.org/pdf/2612.0001.pdf",
+      "filename": "2612.0001.pdf",
+      "source_url": "https://dongxiv.org/pdf/2612.0001.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000209",
+      "json_url": "/public_data/entries/EV424-ENTRY-000209.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000209.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000209",
+        "The Motion of a Small Charged Black Hole in Electrovacuum: A First-Order Derivation, Second-Order Structure, and an Exact-Solution Test",
+        "2612.0001.pdf",
+        "https://dongxiv.org/pdf/2612.0001.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "3fc75a595443a77a68b024bba63d63ee94fbca140831498345ad75895d8360bc",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000209.json",
+          "date": "2026-12-09T12:46:43+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "4d540fb4132466a14a646a0007ee169944a5e7a7e2e84d8eb07c6d4f0f3d5e04",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000209.json",
+          "date": "2026-12-09T12:46:43+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "aa0d555678156bbac5db7cf09586493eb1049e43334528629beca8a07eeeca58",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000209.json",
           "date": null
         }
       ]

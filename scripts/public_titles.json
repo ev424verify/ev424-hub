@@ -1433,5 +1433,12 @@
     "title_en": "The EV424 Riemann Principle",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf"
+  },
+  "EV424-ENTRY-000209": {
+    "filename": "2612.0001.pdf",
+    "fingerprint": "3fc75a595443a77a68b024bba63d63ee94fbca140831498345ad75895d8360bc",
+    "title_en": "The Motion of a Small Charged Black Hole in Electrovacuum: A First-Order Derivation, Second-Order Structure, and an Exact-Solution Test",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://dongxiv.org/pdf/2612.0001.pdf"
   }
 }

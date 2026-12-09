@@ -2442,6 +2442,18 @@
       "result_rep_sha256": "54c3b152163788fc3661ef224089c47996e2072ff8205fd6b141894b49a4ce43",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000209",
+      "issued_kst": "2026-12-09T12:46:43+0900",
+      "month_id": "2026-12",
+      "url": "https://dongxiv.org/pdf/2612.0001.pdf",
+      "source_domain": "dongxiv.org",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "4d540fb4132466a14a646a0007ee169944a5e7a7e2e84d8eb07c6d4f0f3d5e04",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }
