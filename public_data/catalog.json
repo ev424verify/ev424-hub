@@ -2466,6 +2466,18 @@
       "result_rep_sha256": "d79a09f85d6cab09e49153305b12cbeefa8a9127e96aabcd1880c9e825c34cfa",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000211",
+      "issued_kst": "2026-12-10T10:53:07+0900",
+      "month_id": "2026-12",
+      "url": "https://lygeros.org/wp-content/uploads/root/10552b.pdf",
+      "source_domain": "lygeros.org",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "1eb12226d190f2eff087eb039f2e0441364ca55b4abe53ae466b45ecb518380c",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

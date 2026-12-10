@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "f2cb239f74c450a1c0858c590d0572ecb171c2cff8ec4e83018ea38398e9a1e5",
-  "count": 206,
+  "input_revision": "ecfffc766fe62d71130d6cc63b4b0d63bca632c3cc8cbcbac47e58c8e19e187e",
+  "count": 207,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "f584f1d888c3c86410af06b13cb136996360224c8a313e5353e97a24e327934f",
+  "source_catalog_sha256": "92190d067c719041ec442ce4ae383f82c5e0a9714b3137725babf063cb2a3a63",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -11972,6 +11972,49 @@
           "role": "entry_json",
           "value": "195d21351d32ae0577a807a6e7114eada85028dc031f22ac9b0eff033766c089",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000210.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000211",
+      "month": "2026-12",
+      "title_en": "An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://lygeros.org/wp-content/uploads/root/10552b.pdf",
+      "filename": "10552b.pdf",
+      "source_url": "https://lygeros.org/wp-content/uploads/root/10552b.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000211",
+      "json_url": "/public_data/entries/EV424-ENTRY-000211.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000211.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000211",
+        "An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation",
+        "10552b.pdf",
+        "https://lygeros.org/wp-content/uploads/root/10552b.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "d4d7134316449918621493bf93db2215cda5b257dbdec65d77087b4444b6cd1a",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000211.json",
+          "date": "2026-12-10T10:53:07+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "1eb12226d190f2eff087eb039f2e0441364ca55b4abe53ae466b45ecb518380c",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000211.json",
+          "date": "2026-12-10T10:53:07+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "74e204fbd2e8aea80ce383684877f6d6c0446661294d48d0da99d0f951869071",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000211.json",
           "date": null
         }
       ]

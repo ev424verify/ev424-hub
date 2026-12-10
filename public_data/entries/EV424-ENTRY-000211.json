@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000211",
+  "type": "doc_passport",
+  "source": "10552b.pdf",
+  "source_label": "EV424",
+  "url": "https://lygeros.org/wp-content/uploads/root/10552b.pdf",
+  "issued_date": "2026-12-10T10:53:07+0900",
+  "fingerprint_sha256": "d4d7134316449918621493bf93db2215cda5b257dbdec65d77087b4444b6cd1a",
+  "result_rep_sha256": "1eb12226d190f2eff087eb039f2e0441364ca55b4abe53ae466b45ecb518380c",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       10552b.pdf\nISSUED_DATE  2026-12-10T10:53:07+0900\nFINGERPRINT  d4d7134316449918621493bf93db2215cda5b257dbdec65d77087b4444b6cd1a\nURL          https://lygeros.org/wp-content/uploads/root/10552b.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=1eb12226d190f2eff087eb039f2e0441364ca55b4abe53ae466b45ecb518380c\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

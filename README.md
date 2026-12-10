@@ -201,9 +201,9 @@ Historical reference with a recorded revalidation failure:
 
 - https://ev424verify.com/?q=EV424-ENTRY-000006
 
-Latest public document passport as of 2026-12-09 KST:
+Latest public document passport as of 2026-12-10 KST:
 
-- [EV424-ENTRY-000210 — Non-rigidly rotating stationary cylindrical dust spacetimes](https://ev424verify.com/?q=EV424-ENTRY-000210)
+- [EV424-ENTRY-000211 — An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation](https://ev424verify.com/?q=EV424-ENTRY-000211)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000210](https://ev424verify.com/?q=EV424-ENTRY-000210) | `2407.11695v2` | Latest document passport as of 2026-12-09 KST |
+| [EV424-ENTRY-000211](https://ev424verify.com/?q=EV424-ENTRY-000211) | `10552b.pdf` | Latest document passport as of 2026-12-10 KST |
+| [EV424-ENTRY-000210](https://ev424verify.com/?q=EV424-ENTRY-000210) | `2407.11695v2` | Non-rigidly rotating stationary cylindrical dust spacetimes |
 | [EV424-ENTRY-000209](https://ev424verify.com/?q=EV424-ENTRY-000209) | `2612.0001.pdf` | The Motion of a Small Charged Black Hole in Electrovacuum: A First-Order Derivation, Second-Order Structure, and an Exact-Solution Test |
 | [EV424-ENTRY-000208](https://ev424verify.com/?q=EV424-ENTRY-000208) | `EV424_Riemann_Principle_20261206_EN_Public_Original.pdf` | The EV424 Riemann Principle |
 | [EV424-ENTRY-000207](https://ev424verify.com/?q=EV424-ENTRY-000207) | `Leben.pdf` | Bernhard Riemann’s Lebenslauf. |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000204](https://ev424verify.com/?q=EV424-ENTRY-000204) | `EV424_Warren_Buffett_Memorial_EN_v1.0.pdf` | Warren Buffett Memorial EN v1.0 |
 | [EV424-ENTRY-000203](https://ev424verify.com/?q=EV424-ENTRY-000203) | `EV424_Chandra_Reverification_EN_v1_1.pdf` | An algebraic quantization of gravity from the null cone — EV424 Independent Reverification |
 | [EV424-ENTRY-000202](https://ev424verify.com/?q=EV424-ENTRY-000202) | `EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf` | 삼성전자 연결현금흐름표 2025·2024년 수치 재검증 |
-| [EV424-ENTRY-000201](https://ev424verify.com/?q=EV424-ENTRY-000201) | `EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf` | Towards a Science of Scaling Agent Systems — Independent Verification by EV424 of Eight Reported Means Using Table 16 and Equal Model Weights |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 
