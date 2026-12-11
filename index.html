@@ -255,6 +255,14 @@ body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing
     <p>Lean 4.36.0 verified the finite digit-sum identity and the bound on the endpoint correction. Convergence of the fixed-direction borrow proportion over an infinite sequence remains unresolved.</p>
   </div>
 </section>
+<section class="ev424-proofs" id="ev424-odd-perfect-verification" aria-labelledby="ev424-odd-perfect-title" lang="en">
+  <div class="review-progress">
+    <h2 id="ev424-odd-perfect-title">EV424 | Odd Perfect Number Candidate Checks</h2>
+    <p>Independent reverification completed on <time translate="no" datetime="2026-12-11">2026-12-11 KST</time> &middot; <span translate="no">EV424-OPN-01&ndash;06</span>.</p>
+    <p>Python checks on 50,000 odd inputs from 1 through 99,999 found zero differences in divisor sums, Euler-form classification and squared residuals. A separate scan through 999,999 found 52,118 Euler-form candidates. Six passed both divisibility tests, and each had a nonzero perfect-number residual. The 12,500 comparisons of the exponent of 5 also had zero differences.</p>
+    <p>Lean 4.36.0 reverified the conditional lower bound for <span translate="no">Q = 5<sup>k</sup></span>: <span translate="no">N &ge; 9 &middot; 73,205<sup>k</sup></span> under the stated factor and exponent assumptions. Deriving those assumptions in Lean from odd perfectness remains open, and the existence of odd perfect numbers remains unresolved.</p>
+  </div>
+</section>
 <!-- EV424 RESEARCH RECORDED TIME V1 DISPLAY -->
 <style>
 .ev424-proofs .ev424-current-recorded-time{display:block;margin:.2rem 0 .4rem;line-height:1.5;font-size:1em;font-weight:600}
