@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "5f4f818a9a5627b6c82ff0d9bfc729de68c9d008de9516234b8c4a104d271e5d",
-  "count": 210,
+  "input_revision": "3a37dc1cdee22d591503f04257aa66fe5a68e3f76efe7b13046f07900e242987",
+  "count": 211,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "c5f66f0fe60a4cd52f15790a2b996cd9c072ba59bedff888aa448b251fced266",
+  "source_catalog_sha256": "30d5ce3c73e509e324f32f122d859ba322756df622dcc6c2d8d630531c0ffe83",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -12144,6 +12144,49 @@
           "role": "entry_json",
           "value": "769d377bbe64df208d6e86d9ee00ac6a5f93235a1371ac348740dc0f0b508a40",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000214.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000215",
+      "month": "2026-12",
+      "title_en": "Attention Is All You Need",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://arxiv.org/pdf/1706.03762v1",
+      "filename": "1706.03762v1",
+      "source_url": "https://arxiv.org/pdf/1706.03762v1",
+      "receipt_url": "/?q=EV424-ENTRY-000215",
+      "json_url": "/public_data/entries/EV424-ENTRY-000215.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000215.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000215",
+        "Attention Is All You Need",
+        "1706.03762v1",
+        "https://arxiv.org/pdf/1706.03762v1",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "0a9bff1be3575cf9fe26a4a3d3a9175bc791ecec90de8b9deba4cff75d2b9476",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000215.json",
+          "date": "2026-12-13T09:45:29+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "780b6a1149cb63d283034820f5f992cb78a3dbf5107de582f16478803e488750",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000215.json",
+          "date": "2026-12-13T09:45:29+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "4dcf0677ec6968d96fb256fb25d5130b1b673ee45c7e9a6afb0c9d103e30e92e",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000215.json",
           "date": null
         }
       ]
