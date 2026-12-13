@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "35b5140b9f7e43fbd1de1d9ee688fd6410d3cfe3e740213cc06b9104e6cc77ea",
-  "count": 208,
+  "input_revision": "8c47df0ab15052370425d1f47c57b61a98370c9e737d1237b0857ad6b5276f15",
+  "count": 209,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "bf5a4c48c038aaafa854615c3b7a2b1f6ff1154fa14768d1e3e832cffc0bb850",
+  "source_catalog_sha256": "cf53d35ec9bf6d10bd040d43d933c916296cffaa59d946104e92166674db383e",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -12058,6 +12058,49 @@
           "role": "entry_json",
           "value": "af32b6399d2fa2e7a39b6c327c032943036d8886a9766d60661d4818b77349df",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000212.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000213",
+      "month": "2026-12",
+      "title_en": "Ricci flow with surgery on three-manifolds",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://arxiv.org/pdf/math/0303109v1",
+      "filename": "0303109v1",
+      "source_url": "https://arxiv.org/pdf/math/0303109v1",
+      "receipt_url": "/?q=EV424-ENTRY-000213",
+      "json_url": "/public_data/entries/EV424-ENTRY-000213.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000213.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000213",
+        "Ricci flow with surgery on three-manifolds",
+        "0303109v1",
+        "https://arxiv.org/pdf/math/0303109v1",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "6290421ec45e459a16a5ecad86d1162eecfed9f2c2646c7b2728f0503de8f706",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000213.json",
+          "date": "2026-12-13T09:45:16+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "f31b168b54593dfcea362d842b72d1d4a3eee34df8b604ec7329e57e6fa4571e",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000213.json",
+          "date": "2026-12-13T09:45:16+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "da5286741dff746ebea0d823ed585790e03ea6475388b2fb86132137e22e8136",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000213.json",
           "date": null
         }
       ]

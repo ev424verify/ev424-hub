@@ -1,9 +1,16 @@
 {
   "counts": {
-    "EVIDENCE": 9
+    "EVIDENCE": 10
   },
   "derived_month": "2026-12",
   "entries": [
+    {
+      "entry_id": "EV424-ENTRY-000213",
+      "href": "entries/EV424-ENTRY-000213.json",
+      "sha256": "da5286741dff746ebea0d823ed585790e03ea6475388b2fb86132137e22e8136",
+      "sha256_file": "entries/EV424-ENTRY-000213.json.sha256",
+      "result_rep_sha256": "f31b168b54593dfcea362d842b72d1d4a3eee34df8b604ec7329e57e6fa4571e"
+    },
     {
       "entry_id": "EV424-ENTRY-000212",
       "href": "entries/EV424-ENTRY-000212.json",

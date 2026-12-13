@@ -1461,5 +1461,12 @@
     "title_en": "The entropy formula for the Ricci flow and its geometric applications",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://arxiv.org/pdf/math/0211159v1"
+  },
+  "EV424-ENTRY-000213": {
+    "filename": "0303109v1",
+    "fingerprint": "6290421ec45e459a16a5ecad86d1162eecfed9f2c2646c7b2728f0503de8f706",
+    "title_en": "Ricci flow with surgery on three-manifolds",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://arxiv.org/pdf/math/0303109v1"
   }
 }
