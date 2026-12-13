@@ -106,6 +106,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "7291706",
       "source_url": "https://cdn.who.int/media/docs/default-source/medicines/regulatory-updates/rpq/who_rpq_annualreport2025.pdf?download=true&sfvrsn=afe3907_3"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-14T00:15:43+09:00",
+      "effective_url": "https://cdn.who.int/media/docs/default-source/medicines/regulatory-updates/rpq/who_rpq_annualreport2025.pdf?download=true&sfvrsn=afe3907_3",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "489f48ce81a7d8294ced574a7dad00a821de912b07cdb81437386854708895c3",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000139.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-14T00:22:53+09:00",
+      "observed_sha256": "489f48ce81a7d8294ced574a7dad00a821de912b07cdb81437386854708895c3",
+      "prev_ledger_sha256": "c9d645e6d58e6e15457b4384d538f70f51657bed5ee5d1e9a481b1535b511251",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "7291706",
+      "source_url": "https://cdn.who.int/media/docs/default-source/medicines/regulatory-updates/rpq/who_rpq_annualreport2025.pdf?download=true&sfvrsn=afe3907_3"
     }
   ],
   "fingerprint_sha256": "489f48ce81a7d8294ced574a7dad00a821de912b07cdb81437386854708895c3",

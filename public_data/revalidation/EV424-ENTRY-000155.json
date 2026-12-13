@@ -84,6 +84,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "1316921",
       "source_url": "https://mktg.mlbstatic.com/mlb/official-information/2026-official-baseball-rules.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-14T00:15:50+09:00",
+      "effective_url": "https://mktg.mlbstatic.com/mlb/official-information/2026-official-baseball-rules.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "f85860f3b754dfb5e07269e9d3a86c77c89b856376f6e3ba8345af36db997859",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000155.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-14T00:23:01+09:00",
+      "observed_sha256": "f85860f3b754dfb5e07269e9d3a86c77c89b856376f6e3ba8345af36db997859",
+      "prev_ledger_sha256": "2c412f5e1ccf570a2e902f90530268e524f1fa1700f1c7be363994f4b08bf0c4",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "1316921",
+      "source_url": "https://mktg.mlbstatic.com/mlb/official-information/2026-official-baseball-rules.pdf"
     }
   ],
   "fingerprint_sha256": "f85860f3b754dfb5e07269e9d3a86c77c89b856376f6e3ba8345af36db997859",

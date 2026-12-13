@@ -106,6 +106,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "288548",
       "source_url": "https://www.cisa.gov/sites/default/files/publications/STC%2520Tip%2520Card%2520for%2520Kids%2520-%2520Spanish%2520-Final%2520508%2520compliant%25209.8.16.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-14T00:15:36+09:00",
+      "effective_url": "https://www.cisa.gov/sites/default/files/publications/STC%2520Tip%2520Card%2520for%2520Kids%2520-%2520Spanish%2520-Final%2520508%2520compliant%25209.8.16.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "c902306361f3bac55a5873375515042f1fee4e757958a3b1065686ac080cb791",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000132.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-14T00:22:49+09:00",
+      "observed_sha256": "c902306361f3bac55a5873375515042f1fee4e757958a3b1065686ac080cb791",
+      "prev_ledger_sha256": "39891f628e8015e3c8a326914f014765cdc0fb610a7211e11fbc3b1c274f6bbd",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "288548",
+      "source_url": "https://www.cisa.gov/sites/default/files/publications/STC%2520Tip%2520Card%2520for%2520Kids%2520-%2520Spanish%2520-Final%2520508%2520compliant%25209.8.16.pdf"
     }
   ],
   "fingerprint_sha256": "c902306361f3bac55a5873375515042f1fee4e757958a3b1065686ac080cb791",

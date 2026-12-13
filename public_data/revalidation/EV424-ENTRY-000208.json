@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000208",
-  "issued_date": "2026-12-06T22:22:46+0900",
-  "source_url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf",
+  "events": [
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-13T22:22:46+09:00",
+      "effective_url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "9332bd3072e78f19074282832f907fed31a00508e4400a5c2db6edb42b80a8ad",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000208.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-14T00:19:48+09:00",
+      "observed_sha256": "9332bd3072e78f19074282832f907fed31a00508e4400a5c2db6edb42b80a8ad",
+      "prev_ledger_sha256": "93d4a2b84c71cd04a6c08a70dd0491f1abb88ce92895a9f34e7f60e662abcbbb",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "2812139",
+      "source_url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf"
+    }
+  ],
   "fingerprint_sha256": "9332bd3072e78f19074282832f907fed31a00508e4400a5c2db6edb42b80a8ad",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-12-06T22:22:46+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf"
 }

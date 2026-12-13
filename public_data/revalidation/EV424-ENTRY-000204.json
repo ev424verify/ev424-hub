@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000204",
-  "issued_date": "2026-12-02T11:57:56+0900",
-  "source_url": "https://ev424verify.com/public_docs/EV424_Warren_Buffett_Memorial_EN_v1.0.pdf",
+  "events": [
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-09T11:57:56+09:00",
+      "effective_url": "https://ev424verify.com/public_docs/EV424_Warren_Buffett_Memorial_EN_v1.0.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "9eb33793f3413517ab53630cf964d1684e2f92ed17ab90d06cda0d19cc7b6fb5",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000204.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-14T00:17:29+09:00",
+      "observed_sha256": "9eb33793f3413517ab53630cf964d1684e2f92ed17ab90d06cda0d19cc7b6fb5",
+      "prev_ledger_sha256": "3adfe8331ebebc266375a1c5efdb3840b2b95a1e63461149ca0df57db21ae5cb",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "29306",
+      "source_url": "https://ev424verify.com/public_docs/EV424_Warren_Buffett_Memorial_EN_v1.0.pdf"
+    }
+  ],
   "fingerprint_sha256": "9eb33793f3413517ab53630cf964d1684e2f92ed17ab90d06cda0d19cc7b6fb5",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-12-02T11:57:56+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://ev424verify.com/public_docs/EV424_Warren_Buffett_Memorial_EN_v1.0.pdf"
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "0493179ab73a37bc32882fa96b4731934db5fed4370afb13be90066e516103af",
+  "input_revision": "774dd6b64f8955ff3de9c164a031f8bcfe2b34cff748f1f1ad80f7bd327d0e71",
   "count": 213,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
@@ -201,6 +201,12 @@
           "value": "ae4136844a3e7456c052a68505c82e2899fa9fca3104b9090a5ea3f38b6bc6ae",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000004.json",
           "date": "2026-12-07T00:08:29+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "ae4136844a3e7456c052a68505c82e2899fa9fca3104b9090a5ea3f38b6bc6ae",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000004.json",
+          "date": "2026-12-14T00:21:15+09:00"
         }
       ]
     },
@@ -267,6 +273,12 @@
           "value": "3c31f46fee98cac0c4323453e5109291a213b4de7fef8c058af9bf67f717433c",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000005.json",
           "date": "2026-12-07T00:08:33+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "3c31f46fee98cac0c4323453e5109291a213b4de7fef8c058af9bf67f717433c",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000005.json",
+          "date": "2026-12-14T00:21:19+09:00"
         }
       ]
     },
@@ -384,6 +396,12 @@
           "value": "d27dae85980c6b2c0c6d2a9a55338244c52e4f416c3573394311d3252916cafe",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000007.json",
           "date": "2026-12-07T00:08:34+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "d27dae85980c6b2c0c6d2a9a55338244c52e4f416c3573394311d3252916cafe",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000007.json",
+          "date": "2026-12-14T00:21:20+09:00"
         }
       ]
     },
@@ -451,6 +469,12 @@
           "value": "7576edb531d9848825814ee88e28b1795d3a84b435b4b797d3670eafdc4a89f1",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000008.json",
           "date": "2026-12-07T00:08:37+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "7576edb531d9848825814ee88e28b1795d3a84b435b4b797d3670eafdc4a89f1",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000008.json",
+          "date": "2026-12-14T00:21:22+09:00"
         }
       ]
     },
@@ -518,6 +542,12 @@
           "value": "2277247542d844d2258c0f6892d649d6885f783fc629664924e60638086f47f0",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000009.json",
           "date": "2026-12-07T00:08:37+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "2277247542d844d2258c0f6892d649d6885f783fc629664924e60638086f47f0",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000009.json",
+          "date": "2026-12-14T00:21:22+09:00"
         }
       ]
     },
@@ -585,6 +615,12 @@
           "value": "3e4631df8b5d61f40a6e542b52779ef30ddbbfff31e09214fa94ad6e6f5e6d08",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000010.json",
           "date": "2026-12-07T00:08:38+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "3e4631df8b5d61f40a6e542b52779ef30ddbbfff31e09214fa94ad6e6f5e6d08",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000010.json",
+          "date": "2026-12-14T00:21:24+09:00"
         }
       ]
     },
@@ -652,6 +688,12 @@
           "value": "aa5dcf898c4fa076c86193aaf7023f38380a395e5f495d361de06f665225dee3",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000011.json",
           "date": "2026-12-07T00:08:38+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "aa5dcf898c4fa076c86193aaf7023f38380a395e5f495d361de06f665225dee3",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000011.json",
+          "date": "2026-12-14T00:21:24+09:00"
         }
       ]
     },
@@ -762,6 +804,12 @@
           "value": "0ec892280f1a8360a2189cdce6be896e2f4fb1a3260fb8b9ba17a3beb78354e3",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000013.json",
           "date": "2026-12-07T00:08:40+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "0ec892280f1a8360a2189cdce6be896e2f4fb1a3260fb8b9ba17a3beb78354e3",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000013.json",
+          "date": "2026-12-14T00:21:26+09:00"
         }
       ]
     },
@@ -878,6 +926,12 @@
           "value": "80f49c0b9069767e5f44f89785646220ce0e243530ccd5a66127effeed14b832",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000017.json",
           "date": "2026-12-07T00:08:41+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "80f49c0b9069767e5f44f89785646220ce0e243530ccd5a66127effeed14b832",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000017.json",
+          "date": "2026-12-14T00:21:26+09:00"
         }
       ]
     },
@@ -945,6 +999,12 @@
           "value": "49d4d31cc295bd77b702301fd4bf8543a5dfc3aa36bf1300f4fab2eca399d912",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000018.json",
           "date": "2026-12-07T00:08:44+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "49d4d31cc295bd77b702301fd4bf8543a5dfc3aa36bf1300f4fab2eca399d912",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000018.json",
+          "date": "2026-12-14T00:21:27+09:00"
         }
       ]
     },
@@ -1012,6 +1072,12 @@
           "value": "405faa4cd79de3279ab5b268ecf3477044f09de96672e740eacff54af0d54045",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000019.json",
           "date": "2026-12-07T00:08:45+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "405faa4cd79de3279ab5b268ecf3477044f09de96672e740eacff54af0d54045",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000019.json",
+          "date": "2026-12-14T00:21:28+09:00"
         }
       ]
     },
@@ -1170,6 +1236,12 @@
           "value": "1ac6c8a85f55446cdb53697b57c6be3ce8757068043992955eda571e7fe52f23",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000022.json",
           "date": "2026-12-07T00:08:47+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "1ac6c8a85f55446cdb53697b57c6be3ce8757068043992955eda571e7fe52f23",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000022.json",
+          "date": "2026-12-14T00:21:31+09:00"
         }
       ]
     },
@@ -1390,6 +1462,12 @@
           "value": "43a7673c4125519160c159b9c117a7a2437e93a51af39da47a8fe3f9c34b85b2",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000026.json",
           "date": "2026-12-07T00:08:50+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "43a7673c4125519160c159b9c117a7a2437e93a51af39da47a8fe3f9c34b85b2",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000026.json",
+          "date": "2026-12-14T00:21:32+09:00"
         }
       ]
     },
@@ -1457,6 +1535,12 @@
           "value": "6195881430cb53f4050bfa9fbb825f724c6778c0e1218986ca2a15b177a9bc9f",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000027.json",
           "date": "2026-12-07T00:08:52+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "6195881430cb53f4050bfa9fbb825f724c6778c0e1218986ca2a15b177a9bc9f",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000027.json",
+          "date": "2026-12-14T00:21:33+09:00"
         }
       ]
     },
@@ -1523,6 +1607,12 @@
           "value": "7159159084473e903f1bf05be56f88d2f666e847beae00a9a70253c51f3dfef0",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000028.json",
           "date": "2026-12-07T00:08:54+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "7159159084473e903f1bf05be56f88d2f666e847beae00a9a70253c51f3dfef0",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000028.json",
+          "date": "2026-12-14T00:21:36+09:00"
         }
       ]
     },
@@ -1590,6 +1680,12 @@
           "value": "95c17767c4776e7dce06d50902f14479c972c0510f478c3c654cc78d8ae254ec",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000029.json",
           "date": "2026-12-07T00:08:55+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "95c17767c4776e7dce06d50902f14479c972c0510f478c3c654cc78d8ae254ec",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000029.json",
+          "date": "2026-12-14T00:21:36+09:00"
         }
       ]
     },
@@ -1657,6 +1753,12 @@
           "value": "7d8f8598cb678e2fe9b164cd96d2eeba829ae466747876e8e31fdbf8b05e5744",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000030.json",
           "date": "2026-12-07T00:08:55+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "7d8f8598cb678e2fe9b164cd96d2eeba829ae466747876e8e31fdbf8b05e5744",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000030.json",
+          "date": "2026-12-14T00:21:36+09:00"
         }
       ]
     },
@@ -1724,6 +1826,12 @@
           "value": "b1674191a88ec5cdd733e4240a81803105dc412d6c6708d53ab94fc248f4f553",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000031.json",
           "date": "2026-12-07T00:08:57+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "b1674191a88ec5cdd733e4240a81803105dc412d6c6708d53ab94fc248f4f553",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000031.json",
+          "date": "2026-12-14T00:21:38+09:00"
         }
       ]
     },
@@ -1791,6 +1899,12 @@
           "value": "0961ddb6f543b177a612e4084b778a6fb57b2de9acbb037a96d027824fd571cd",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000032.json",
           "date": "2026-12-07T00:08:58+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "0961ddb6f543b177a612e4084b778a6fb57b2de9acbb037a96d027824fd571cd",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000032.json",
+          "date": "2026-12-14T00:21:39+09:00"
         }
       ]
     },
@@ -1994,6 +2108,12 @@
           "value": "60b30efa1048900833d1758440247fe8ac85a3134f2327388dcb24e07d814c89",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000036.json",
           "date": "2026-11-30T00:05:18+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "60b30efa1048900833d1758440247fe8ac85a3134f2327388dcb24e07d814c89",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000036.json",
+          "date": "2026-12-14T00:17:26+09:00"
         }
       ]
     },
@@ -2147,6 +2267,12 @@
           "value": "4efa7d2e082dcb7f6d53f2812c9eeb4bb420b3e8d811df6df664021b13d9edca",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000039.json",
           "date": "2026-12-07T00:12:58+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "4efa7d2e082dcb7f6d53f2812c9eeb4bb420b3e8d811df6df664021b13d9edca",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000039.json",
+          "date": "2026-12-14T00:21:39+09:00"
         }
       ]
     },
@@ -2215,6 +2341,12 @@
           "value": "dc5b7765287d90beadfaa5bbb4fe9b633d019221d836bdc4fe500d43f1191e7c",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000040.json",
           "date": "2026-12-07T00:13:00+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "dc5b7765287d90beadfaa5bbb4fe9b633d019221d836bdc4fe500d43f1191e7c",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000040.json",
+          "date": "2026-12-14T00:21:41+09:00"
         }
       ]
     },
@@ -2282,6 +2414,12 @@
           "value": "08880e6fe51a0f17ba40168ea21953e5a4b600d97d66e2193000cbc87ab75f99",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000041.json",
           "date": "2026-12-07T00:13:02+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "08880e6fe51a0f17ba40168ea21953e5a4b600d97d66e2193000cbc87ab75f99",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000041.json",
+          "date": "2026-12-14T00:21:42+09:00"
         }
       ]
     },
@@ -2350,6 +2488,12 @@
           "value": "a40779754d1ca789cc6cb6f4a035175541986157528b4112e2d099cae1d90749",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000042.json",
           "date": "2026-12-07T00:13:02+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "a40779754d1ca789cc6cb6f4a035175541986157528b4112e2d099cae1d90749",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000042.json",
+          "date": "2026-12-14T00:21:42+09:00"
         }
       ]
     },
@@ -2417,6 +2561,12 @@
           "value": "5478e8c37a182adaf9449d1d315689beba3db2808db430c54fe3fc8da04ea3b9",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000043.json",
           "date": "2026-12-07T00:13:04+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "5478e8c37a182adaf9449d1d315689beba3db2808db430c54fe3fc8da04ea3b9",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000043.json",
+          "date": "2026-12-14T00:21:44+09:00"
         }
       ]
     },
@@ -2484,6 +2634,12 @@
           "value": "57bd5551c30674733b340e3543bb57ff1f8d059b19c03dda78dc55c5c58326ff",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000044.json",
           "date": "2026-12-07T00:13:06+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "57bd5551c30674733b340e3543bb57ff1f8d059b19c03dda78dc55c5c58326ff",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000044.json",
+          "date": "2026-12-14T00:21:46+09:00"
         }
       ]
     },
@@ -2546,6 +2702,12 @@
           "value": "26264213edd1c6a509b3ac00b6cba8c414a46393c67f5b556e320cb4623daf9f",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000045.json",
           "date": "2026-12-07T00:08:11+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "26264213edd1c6a509b3ac00b6cba8c414a46393c67f5b556e320cb4623daf9f",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000045.json",
+          "date": "2026-12-14T00:19:54+09:00"
         }
       ]
     },
@@ -2613,6 +2775,12 @@
           "value": "48f3f39792561252fa7665e0f9751cd0fccf3bd46f1331a33c4f589e8491d441",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000046.json",
           "date": "2026-12-07T00:13:07+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "48f3f39792561252fa7665e0f9751cd0fccf3bd46f1331a33c4f589e8491d441",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000046.json",
+          "date": "2026-12-14T00:21:47+09:00"
         }
       ]
     },
@@ -2730,6 +2898,12 @@
           "value": "e8c1a12dd0f69b56641a83c96a728e378732966b517cc48672b3f424de67f3d1",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000048.json",
           "date": "2026-12-07T00:13:09+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "e8c1a12dd0f69b56641a83c96a728e378732966b517cc48672b3f424de67f3d1",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000048.json",
+          "date": "2026-12-14T00:21:49+09:00"
         }
       ]
     },
@@ -2866,6 +3040,12 @@
           "value": "119bade3f50ca2bea338c0c97ede5267e8c55c85799ffa038e9e05d3f740c024",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000050.json",
           "date": "2026-12-07T00:13:13+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "119bade3f50ca2bea338c0c97ede5267e8c55c85799ffa038e9e05d3f740c024",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000050.json",
+          "date": "2026-12-14T00:21:51+09:00"
         }
       ]
     },
@@ -2933,6 +3113,12 @@
           "value": "774b82b17e5cf7776d21389a95f7db4a61e0363840c1c1554d3428dabce583b6",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000051.json",
           "date": "2026-12-07T00:13:14+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "774b82b17e5cf7776d21389a95f7db4a61e0363840c1c1554d3428dabce583b6",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000051.json",
+          "date": "2026-12-14T00:21:52+09:00"
         }
       ]
     },
@@ -3049,6 +3235,12 @@
           "value": "298bf8677884b333fae6d5f84aac947f45a59dff6027ca038ba08615092fd82f",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000053.json",
           "date": "2026-12-07T00:13:16+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "298bf8677884b333fae6d5f84aac947f45a59dff6027ca038ba08615092fd82f",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000053.json",
+          "date": "2026-12-14T00:21:54+09:00"
         }
       ]
     },
@@ -3116,6 +3308,12 @@
           "value": "0a468d43d30cabfe1560da5f21e46ab3ccefd244650f2b8991b018cc42dd230f",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000054.json",
           "date": "2026-12-07T00:13:17+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "0a468d43d30cabfe1560da5f21e46ab3ccefd244650f2b8991b018cc42dd230f",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000054.json",
+          "date": "2026-12-14T00:21:57+09:00"
         }
       ]
     },
@@ -3183,6 +3381,12 @@
           "value": "facac39ddd4e020f7a3d743f3d14f69c2611ce756b4e6b0c28750f939b4fb671",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000055.json",
           "date": "2026-12-07T00:13:18+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "facac39ddd4e020f7a3d743f3d14f69c2611ce756b4e6b0c28750f939b4fb671",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000055.json",
+          "date": "2026-12-14T00:21:57+09:00"
         }
       ]
     },
@@ -3250,6 +3454,12 @@
           "value": "fe39f41d061184a913c32f1f92aaaa30a096858fa168c6053e22a19eef58910e",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000056.json",
           "date": "2026-12-07T00:13:20+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "fe39f41d061184a913c32f1f92aaaa30a096858fa168c6053e22a19eef58910e",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000056.json",
+          "date": "2026-12-14T00:21:59+09:00"
         }
       ]
     },
@@ -3317,6 +3527,12 @@
           "value": "75858b8b55634f6445e732f7c2f57dab240fe1b875263d7ffb23b21300b3ebdf",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000057.json",
           "date": "2026-12-07T00:13:21+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "75858b8b55634f6445e732f7c2f57dab240fe1b875263d7ffb23b21300b3ebdf",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000057.json",
+          "date": "2026-12-14T00:22:01+09:00"
         }
       ]
     },
@@ -3384,6 +3600,12 @@
           "value": "5d91f0a8c65f01737c5deb23fb9f66cb850109dd6dfa22b3c20435095ac20034",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000058.json",
           "date": "2026-12-07T00:13:22+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "5d91f0a8c65f01737c5deb23fb9f66cb850109dd6dfa22b3c20435095ac20034",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000058.json",
+          "date": "2026-12-14T00:22:01+09:00"
         }
       ]
     },
@@ -3439,6 +3661,12 @@
           "value": "e12401951977d1207deaa4374d477bc60c7abee30675c286257d6eff41fc2449",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000059.json",
           "date": "2026-11-19T12:06:33+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "e12401951977d1207deaa4374d477bc60c7abee30675c286257d6eff41fc2449",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000059.json",
+          "date": "2026-12-14T00:17:26+09:00"
         }
       ]
     },
@@ -3500,6 +3728,12 @@
           "value": "4f00bb52cd9892b920496b4a07f018c3505d9a7aef6a2bbdfb6745d1a64614fe",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000060.json",
           "date": "2026-11-30T00:05:47+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "4f00bb52cd9892b920496b4a07f018c3505d9a7aef6a2bbdfb6745d1a64614fe",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000060.json",
+          "date": "2026-12-14T00:17:28+09:00"
         }
       ]
     },
@@ -3567,6 +3801,12 @@
           "value": "2fa1af651680831812bd2838d12efffb7809bdb80f12aa923213f823bd099992",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000061.json",
           "date": "2026-12-07T00:13:23+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "2fa1af651680831812bd2838d12efffb7809bdb80f12aa923213f823bd099992",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000061.json",
+          "date": "2026-12-14T00:22:02+09:00"
         }
       ]
     },
@@ -3683,6 +3923,12 @@
           "value": "b96e4085f39ee326162af0453266117b7526e06802e5f909db6b1a05077be896",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000063.json",
           "date": "2026-12-07T00:13:36+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "b96e4085f39ee326162af0453266117b7526e06802e5f909db6b1a05077be896",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000063.json",
+          "date": "2026-12-14T00:22:03+09:00"
         }
       ]
     },
@@ -3842,6 +4088,12 @@
           "value": "6e73620ab6b64e90ef2c04bf0e0d6246185a2f4b1b13cab0df494496cff89b6a",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000066.json",
           "date": "2026-12-07T00:14:51+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "6e73620ab6b64e90ef2c04bf0e0d6246185a2f4b1b13cab0df494496cff89b6a",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000066.json",
+          "date": "2026-12-14T00:22:05+09:00"
         }
       ]
     },
@@ -3909,6 +4161,12 @@
           "value": "9953e8d2e70b18c5bf0af3b2b2a1e96de0555f51cbb39a625497b434e19fb43a",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000067.json",
           "date": "2026-12-07T00:14:51+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "9953e8d2e70b18c5bf0af3b2b2a1e96de0555f51cbb39a625497b434e19fb43a",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000067.json",
+          "date": "2026-12-14T00:22:05+09:00"
         }
       ]
     },
@@ -3976,6 +4234,12 @@
           "value": "bef6d1eba85bd56c2464d7870223e0b6d9411dc74a6ecc2bcadb5b8c30360e2d",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000068.json",
           "date": "2026-12-07T00:14:52+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "bef6d1eba85bd56c2464d7870223e0b6d9411dc74a6ecc2bcadb5b8c30360e2d",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000068.json",
+          "date": "2026-12-14T00:22:06+09:00"
         }
       ]
     },
@@ -4043,6 +4307,12 @@
           "value": "ec1bfd3d435c2ceee06cf5a96877952df1f4c8efd964ceb56c3998081660cd19",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000069.json",
           "date": "2026-12-07T00:14:53+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "ec1bfd3d435c2ceee06cf5a96877952df1f4c8efd964ceb56c3998081660cd19",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000069.json",
+          "date": "2026-12-14T00:22:07+09:00"
         }
       ]
     },
@@ -4110,6 +4380,12 @@
           "value": "86c75fe503f3ee1225fc3eea0c770bbbdc795490a7a6402a5d9348b80bb540f8",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000070.json",
           "date": "2026-12-07T00:14:54+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "86c75fe503f3ee1225fc3eea0c770bbbdc795490a7a6402a5d9348b80bb540f8",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000070.json",
+          "date": "2026-12-14T00:22:08+09:00"
         }
       ]
     },
@@ -4177,6 +4453,12 @@
           "value": "65dd654744c3d7cfad92dbee66706a6f7e808b59adbb213cdffcdedeb968135a",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000071.json",
           "date": "2026-12-07T00:14:55+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "65dd654744c3d7cfad92dbee66706a6f7e808b59adbb213cdffcdedeb968135a",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000071.json",
+          "date": "2026-12-14T00:22:09+09:00"
         }
       ]
     },
@@ -4244,6 +4526,12 @@
           "value": "f9f9c72d08cba81dcbb189129119357c8c32eca4e0b16c813aca386aed6b0459",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000072.json",
           "date": "2026-12-07T00:14:56+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "f9f9c72d08cba81dcbb189129119357c8c32eca4e0b16c813aca386aed6b0459",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000072.json",
+          "date": "2026-12-14T00:22:09+09:00"
         }
       ]
     },
@@ -4311,6 +4599,12 @@
           "value": "a056b59e4170c0123217a8e861a39af4a4a48d2df0d27b641017a618a280a396",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000073.json",
           "date": "2026-12-07T00:14:56+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "a056b59e4170c0123217a8e861a39af4a4a48d2df0d27b641017a618a280a396",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000073.json",
+          "date": "2026-12-14T00:22:10+09:00"
         }
       ]
     },
@@ -4378,6 +4672,12 @@
           "value": "b0d195b7bd6da444f128443c4767f1a2d2d02711f7a168e7356d3e6cbe3f25fa",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000074.json",
           "date": "2026-12-07T00:14:57+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "b0d195b7bd6da444f128443c4767f1a2d2d02711f7a168e7356d3e6cbe3f25fa",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000074.json",
+          "date": "2026-12-14T00:22:10+09:00"
         }
       ]
     },
@@ -4445,6 +4745,12 @@
           "value": "dc02e8c56f2071c6604e5cc81d3625fda5ad1e78018bf1993d2157d8e9b5d606",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000075.json",
           "date": "2026-12-07T00:14:59+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "dc02e8c56f2071c6604e5cc81d3625fda5ad1e78018bf1993d2157d8e9b5d606",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000075.json",
+          "date": "2026-12-14T00:22:12+09:00"
         }
       ]
     },
@@ -4512,6 +4818,12 @@
           "value": "6809d563ec3df310f55002d3fcfbcea748877f2b2215a07e62a31a3c4bba5517",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000076.json",
           "date": "2026-12-07T00:15:01+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "6809d563ec3df310f55002d3fcfbcea748877f2b2215a07e62a31a3c4bba5517",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000076.json",
+          "date": "2026-12-14T00:22:14+09:00"
         }
       ]
     },
@@ -4628,6 +4940,12 @@
           "value": "a341279839a160bda4d081dd6a25b8daca67b090f88f8e783ac9d4d93b4f8844",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000078.json",
           "date": "2026-12-07T00:15:03+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "a341279839a160bda4d081dd6a25b8daca67b090f88f8e783ac9d4d93b4f8844",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000078.json",
+          "date": "2026-12-14T00:22:16+09:00"
         }
       ]
     },
@@ -4695,6 +5013,12 @@
           "value": "2a9d43a83bc39c2f033046ff685f94651ddac94e57ee261d7303790af6cbf648",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000079.json",
           "date": "2026-12-07T00:15:03+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "2a9d43a83bc39c2f033046ff685f94651ddac94e57ee261d7303790af6cbf648",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000079.json",
+          "date": "2026-12-14T00:22:16+09:00"
         }
       ]
     },
@@ -4811,6 +5135,12 @@
           "value": "362c24f9cfc1e3ba4e0756a49654eaacf3837e963fbd6ff20fe5fcefe06d3b82",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000081.json",
           "date": "2026-12-07T00:15:04+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "362c24f9cfc1e3ba4e0756a49654eaacf3837e963fbd6ff20fe5fcefe06d3b82",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000081.json",
+          "date": "2026-12-14T00:22:18+09:00"
         }
       ]
     },
@@ -4878,6 +5208,12 @@
           "value": "05a5eb4fff82710fafa5639deb2127d531b297fd6f6d93af58e72a2869926a18",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000082.json",
           "date": "2026-12-07T00:15:05+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "05a5eb4fff82710fafa5639deb2127d531b297fd6f6d93af58e72a2869926a18",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000082.json",
+          "date": "2026-12-14T00:22:19+09:00"
         }
       ]
     },
@@ -4945,6 +5281,12 @@
           "value": "aff555bf6845d4011ccd390d4730c9583233948fdfc75842fc2e7f4b7c7a8b5b",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000083.json",
           "date": "2026-12-07T00:15:07+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "aff555bf6845d4011ccd390d4730c9583233948fdfc75842fc2e7f4b7c7a8b5b",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000083.json",
+          "date": "2026-12-14T00:22:21+09:00"
         }
       ]
     },
@@ -5061,6 +5403,12 @@
           "value": "aeb76a071a5fabbe7a63e41445b0b5742a3a78c2b49c4c7457695d930bb381b0",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000085.json",
           "date": "2026-12-07T00:15:10+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "aeb76a071a5fabbe7a63e41445b0b5742a3a78c2b49c4c7457695d930bb381b0",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000085.json",
+          "date": "2026-12-14T00:22:24+09:00"
         }
       ]
     },
@@ -5128,6 +5476,12 @@
           "value": "ffac862ed5ae71aa6095b7a0d98f93249a7f648e4c4939499e849d49800dbfb2",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000086.json",
           "date": "2026-12-07T00:16:24+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "ffac862ed5ae71aa6095b7a0d98f93249a7f648e4c4939499e849d49800dbfb2",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000086.json",
+          "date": "2026-12-14T00:23:54+09:00"
         }
       ]
     },
@@ -5195,6 +5549,12 @@
           "value": "856b75cf92a32f1ccf1c10bb220461f275c73243709e0e3f3ef6fed14d7c3fd0",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000087.json",
           "date": "2026-12-07T00:15:11+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "856b75cf92a32f1ccf1c10bb220461f275c73243709e0e3f3ef6fed14d7c3fd0",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000087.json",
+          "date": "2026-12-14T00:22:24+09:00"
         }
       ]
     },
@@ -5262,6 +5622,12 @@
           "value": "a818b36a2c42296a13861a22ca27a04b67288bcc96a36398e6a21a04d7a23e18",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000088.json",
           "date": "2026-12-07T00:15:13+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "a818b36a2c42296a13861a22ca27a04b67288bcc96a36398e6a21a04d7a23e18",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000088.json",
+          "date": "2026-12-14T00:22:25+09:00"
         }
       ]
     },
@@ -5329,6 +5695,12 @@
           "value": "81d549e9d22e950400b71160da77d1adf0135d53d29fe7e3ab9b45f3408d5cfe",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000089.json",
           "date": "2026-12-07T00:15:13+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "81d549e9d22e950400b71160da77d1adf0135d53d29fe7e3ab9b45f3408d5cfe",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000089.json",
+          "date": "2026-12-14T00:22:25+09:00"
         }
       ]
     },
@@ -5396,6 +5768,12 @@
           "value": "caa672a14c337952fc8c1d42f58233c73a5a1c6520eee49ace337c67f6c0a79f",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000090.json",
           "date": "2026-12-07T00:15:14+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "caa672a14c337952fc8c1d42f58233c73a5a1c6520eee49ace337c67f6c0a79f",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000090.json",
+          "date": "2026-12-14T00:22:27+09:00"
         }
       ]
     },
@@ -5463,6 +5841,12 @@
           "value": "8bb2778772fc60c0290cfeac3b24d345a07b8918a7708ec8fcef7239243922f9",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000091.json",
           "date": "2026-12-07T00:15:15+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "8bb2778772fc60c0290cfeac3b24d345a07b8918a7708ec8fcef7239243922f9",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000091.json",
+          "date": "2026-12-14T00:22:27+09:00"
         }
       ]
     },
@@ -5530,6 +5914,12 @@
           "value": "65a04e9c3325e9ff03619e3cfd5e2873e4f7cd297555a0eabf0628c35af0d585",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000092.json",
           "date": "2026-12-07T00:15:15+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "65a04e9c3325e9ff03619e3cfd5e2873e4f7cd297555a0eabf0628c35af0d585",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000092.json",
+          "date": "2026-12-14T00:22:27+09:00"
         }
       ]
     },
@@ -5713,6 +6103,12 @@
           "value": "120d19d7919bb367971c2375e63e94d874730518b7e1334fa25a41a46aaf0f62",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000095.json",
           "date": "2026-12-07T00:15:19+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "120d19d7919bb367971c2375e63e94d874730518b7e1334fa25a41a46aaf0f62",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000095.json",
+          "date": "2026-12-14T00:22:30+09:00"
         }
       ]
     },
@@ -5829,6 +6225,12 @@
           "value": "31b55bc09b54959f69f0c98d4e9ce4dc4b3b3624dd5f94a56b89543fd15556d1",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000097.json",
           "date": "2026-12-07T00:15:22+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "31b55bc09b54959f69f0c98d4e9ce4dc4b3b3624dd5f94a56b89543fd15556d1",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000097.json",
+          "date": "2026-12-14T00:22:32+09:00"
         }
       ]
     },
@@ -5896,6 +6298,12 @@
           "value": "abcca427f14b717c54fe7c4d6792af5316246fb2a1667e840afa9eed7fee4733",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000098.json",
           "date": "2026-12-07T00:15:22+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "abcca427f14b717c54fe7c4d6792af5316246fb2a1667e840afa9eed7fee4733",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000098.json",
+          "date": "2026-12-14T00:22:32+09:00"
         }
       ]
     },
@@ -5963,6 +6371,12 @@
           "value": "7499cc2bebb5981c43667e64b04b377e2a33d880bff8658ea573b3db730c7c76",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000099.json",
           "date": "2026-12-07T00:15:22+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "7499cc2bebb5981c43667e64b04b377e2a33d880bff8658ea573b3db730c7c76",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000099.json",
+          "date": "2026-12-14T00:22:32+09:00"
         }
       ]
     },
@@ -6073,6 +6487,12 @@
           "value": "e19213a8a56cba263fd9628bf27dd986c5b9ad66082b069fdc255a1c11b4a261",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000101.json",
           "date": "2026-12-07T00:15:23+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "e19213a8a56cba263fd9628bf27dd986c5b9ad66082b069fdc255a1c11b4a261",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000101.json",
+          "date": "2026-12-14T00:22:32+09:00"
         }
       ]
     },
@@ -6189,6 +6609,12 @@
           "value": "4b81544ecb28b50fb2fa5dab530a0f32c9351506a875d1de841b946d18e7ecef",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000103.json",
           "date": "2026-12-07T00:15:26+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "4b81544ecb28b50fb2fa5dab530a0f32c9351506a875d1de841b946d18e7ecef",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000103.json",
+          "date": "2026-12-14T00:22:38+09:00"
         }
       ]
     },
@@ -6299,6 +6725,12 @@
           "value": "d4d6ae8a3879b231ab5001636c156d60d52e1531255ab42b81cf47a370b4e589",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000105.json",
           "date": "2026-12-07T00:15:28+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "d4d6ae8a3879b231ab5001636c156d60d52e1531255ab42b81cf47a370b4e589",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000105.json",
+          "date": "2026-12-14T00:22:40+09:00"
         }
       ]
     },
@@ -6464,6 +6896,12 @@
           "value": "632f00e2828a0136e86b3bfb1073dbb9fc95fd5e6fdd95e49a637cf85df5e55d",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000108.json",
           "date": "2026-12-07T00:15:29+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "632f00e2828a0136e86b3bfb1073dbb9fc95fd5e6fdd95e49a637cf85df5e55d",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000108.json",
+          "date": "2026-12-14T00:22:41+09:00"
         }
       ]
     },
@@ -6531,6 +6969,12 @@
           "value": "06c02b3a1f770a6e4cdb2e3c16ffee30477573372c2fc512fcb336a31c7e99cd",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000109.json",
           "date": "2026-12-07T00:15:32+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "06c02b3a1f770a6e4cdb2e3c16ffee30477573372c2fc512fcb336a31c7e99cd",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000109.json",
+          "date": "2026-12-14T00:22:46+09:00"
         }
       ]
     },
@@ -6647,6 +7091,12 @@
           "value": "2d53df4bed14b1c9b29039f263eb76878b03d5902b8e8c46b23898d7123b5873",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000111.json",
           "date": "2026-12-07T00:15:33+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "2d53df4bed14b1c9b29039f263eb76878b03d5902b8e8c46b23898d7123b5873",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000111.json",
+          "date": "2026-12-14T00:22:47+09:00"
         }
       ]
     },
@@ -6800,6 +7250,12 @@
           "value": "6fef0df52776ccb646db02710e8cbb04ff2c879141e809c07694abab326511b1",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000114.json",
           "date": "2026-12-07T00:08:13+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "6fef0df52776ccb646db02710e8cbb04ff2c879141e809c07694abab326511b1",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000114.json",
+          "date": "2026-12-14T00:19:57+09:00"
         }
       ]
     },
@@ -6867,6 +7323,12 @@
           "value": "453c5e0c2409d32c6c17a1a24f1bf894bf60b8ff463b51e0df45e8d9fae6cf34",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000115.json",
           "date": "2026-12-07T00:15:35+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "453c5e0c2409d32c6c17a1a24f1bf894bf60b8ff463b51e0df45e8d9fae6cf34",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000115.json",
+          "date": "2026-12-14T00:22:49+09:00"
         }
       ]
     },
@@ -7536,6 +7998,12 @@
           "value": "c902306361f3bac55a5873375515042f1fee4e757958a3b1065686ac080cb791",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000132.json",
           "date": "2026-12-07T00:15:36+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "c902306361f3bac55a5873375515042f1fee4e757958a3b1065686ac080cb791",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000132.json",
+          "date": "2026-12-14T00:22:49+09:00"
         }
       ]
     },
@@ -7603,6 +8071,12 @@
           "value": "27abd683ce1f937387160c567f8a8518740ce0cd78dba65487cf8b0a2fb0597a",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000133.json",
           "date": "2026-12-07T00:15:36+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "27abd683ce1f937387160c567f8a8518740ce0cd78dba65487cf8b0a2fb0597a",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000133.json",
+          "date": "2026-12-14T00:22:49+09:00"
         }
       ]
     },
@@ -7713,6 +8187,12 @@
           "value": "9fe4a5dbdb8f3df6df94b710a4ba0adb367033ff7698bae4c49768c09cfcbf6f",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000135.json",
           "date": "2026-12-07T00:15:36+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "9fe4a5dbdb8f3df6df94b710a4ba0adb367033ff7698bae4c49768c09cfcbf6f",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000135.json",
+          "date": "2026-12-14T00:22:50+09:00"
         }
       ]
     },
@@ -7780,6 +8260,12 @@
           "value": "6c72c53eb58fa08f3d779ade73aeceeae3538768562bbd627dfd850268068841",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000136.json",
           "date": "2026-12-07T00:15:36+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "6c72c53eb58fa08f3d779ade73aeceeae3538768562bbd627dfd850268068841",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000136.json",
+          "date": "2026-12-14T00:22:50+09:00"
         }
       ]
     },
@@ -7896,6 +8382,12 @@
           "value": "e88c61312da7090dc94b022f4403863605e9c47b61d62e5c541bb40ed26ae38f",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000138.json",
           "date": "2026-12-07T00:15:38+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "e88c61312da7090dc94b022f4403863605e9c47b61d62e5c541bb40ed26ae38f",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000138.json",
+          "date": "2026-12-14T00:22:51+09:00"
         }
       ]
     },
@@ -7963,6 +8455,12 @@
           "value": "489f48ce81a7d8294ced574a7dad00a821de912b07cdb81437386854708895c3",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000139.json",
           "date": "2026-12-07T00:15:43+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "489f48ce81a7d8294ced574a7dad00a821de912b07cdb81437386854708895c3",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000139.json",
+          "date": "2026-12-14T00:22:53+09:00"
         }
       ]
     },
@@ -8110,6 +8608,12 @@
           "value": "02b2b6f13b199cdc9a1d95392e6a90ef2fd8a4ae76198d59b8b4f3f0795a4332",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000142.json",
           "date": "2026-12-07T00:08:05+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "02b2b6f13b199cdc9a1d95392e6a90ef2fd8a4ae76198d59b8b4f3f0795a4332",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000142.json",
+          "date": "2026-12-14T00:19:50+09:00"
         }
       ]
     },
@@ -8177,6 +8681,12 @@
           "value": "b2b5beba3ed386a58de760e664f5c98b90a6ce1275c7ee66da8beb70e106e0f2",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000143.json",
           "date": "2026-12-07T00:15:44+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "b2b5beba3ed386a58de760e664f5c98b90a6ce1275c7ee66da8beb70e106e0f2",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000143.json",
+          "date": "2026-12-14T00:22:53+09:00"
         }
       ]
     },
@@ -8238,6 +8748,12 @@
           "value": "0f321059a2f330b43193ddc03ea9987aa772c7365a130bbbbc9210b50a3cb19e",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000144.json",
           "date": "2026-12-07T00:08:07+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "0f321059a2f330b43193ddc03ea9987aa772c7365a130bbbbc9210b50a3cb19e",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000144.json",
+          "date": "2026-12-14T00:19:52+09:00"
         }
       ]
     },
@@ -8348,6 +8864,12 @@
           "value": "3a800ad7668ec37037fa5870a8e3bb681b75f19668b3d11492ab9b0da0d58815",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000146.json",
           "date": "2026-12-07T00:15:45+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "3a800ad7668ec37037fa5870a8e3bb681b75f19668b3d11492ab9b0da0d58815",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000146.json",
+          "date": "2026-12-14T00:22:56+09:00"
         }
       ]
     },
@@ -8415,6 +8937,12 @@
           "value": "906ff2a409d7a7e4cbc56f5d3a179d574120d19aaba99520670e1a0c064595fa",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000147.json",
           "date": "2026-12-07T00:15:46+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "906ff2a409d7a7e4cbc56f5d3a179d574120d19aaba99520670e1a0c064595fa",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000147.json",
+          "date": "2026-12-14T00:22:57+09:00"
         }
       ]
     },
@@ -8482,6 +9010,12 @@
           "value": "395340e2a67dad04c422100ebbdb19c955ace0cc2a11fe752e0157b1a8cf3126",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000148.json",
           "date": "2026-12-07T00:15:46+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "395340e2a67dad04c422100ebbdb19c955ace0cc2a11fe752e0157b1a8cf3126",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000148.json",
+          "date": "2026-12-14T00:22:57+09:00"
         }
       ]
     },
@@ -8549,6 +9083,12 @@
           "value": "9a4e122e9a9ba668e1d725df2ae1a105d4b27a191a8578f12213c98e47ec416c",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000149.json",
           "date": "2026-12-07T00:15:47+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "9a4e122e9a9ba668e1d725df2ae1a105d4b27a191a8578f12213c98e47ec416c",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000149.json",
+          "date": "2026-12-14T00:22:58+09:00"
         }
       ]
     },
@@ -8616,6 +9156,12 @@
           "value": "6d534226b8a6daef2f47588d7215c72500fbc7ac422c00f6ab5563d962fe9ad6",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000150.json",
           "date": "2026-12-07T00:15:48+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "6d534226b8a6daef2f47588d7215c72500fbc7ac422c00f6ab5563d962fe9ad6",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000150.json",
+          "date": "2026-12-14T00:22:59+09:00"
         }
       ]
     },
@@ -8726,6 +9272,12 @@
           "value": "ac395c1d5aea548b30b686c6d2bdbc84ff85bcbf2d70f9a41ab10fc64d0104db",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000152.json",
           "date": "2026-12-07T00:15:49+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "ac395c1d5aea548b30b686c6d2bdbc84ff85bcbf2d70f9a41ab10fc64d0104db",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000152.json",
+          "date": "2026-12-14T00:22:59+09:00"
         }
       ]
     },
@@ -8793,6 +9345,12 @@
           "value": "90c91f35ad84977ecd150f18f4b21375777227d0ba4c95622fb36326def6b371",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000153.json",
           "date": "2026-12-07T00:15:49+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "90c91f35ad84977ecd150f18f4b21375777227d0ba4c95622fb36326def6b371",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000153.json",
+          "date": "2026-12-14T00:22:59+09:00"
         }
       ]
     },
@@ -8903,6 +9461,12 @@
           "value": "f85860f3b754dfb5e07269e9d3a86c77c89b856376f6e3ba8345af36db997859",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000155.json",
           "date": "2026-12-07T00:15:50+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "f85860f3b754dfb5e07269e9d3a86c77c89b856376f6e3ba8345af36db997859",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000155.json",
+          "date": "2026-12-14T00:23:01+09:00"
         }
       ]
     },
@@ -8970,6 +9534,12 @@
           "value": "2d150ae43359dea485020dd219a59323e260871c9ae2bc7d5369382ca29758f6",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000156.json",
           "date": "2026-12-07T00:15:51+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "2d150ae43359dea485020dd219a59323e260871c9ae2bc7d5369382ca29758f6",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000156.json",
+          "date": "2026-12-14T00:23:01+09:00"
         }
       ]
     },
@@ -9037,6 +9607,12 @@
           "value": "932b5c967b77ac5a90bdeec9dfda9a84c686d7b8ef83de8ebdb20e0455bb4ff4",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000157.json",
           "date": "2026-12-07T00:15:52+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "932b5c967b77ac5a90bdeec9dfda9a84c686d7b8ef83de8ebdb20e0455bb4ff4",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000157.json",
+          "date": "2026-12-14T00:23:04+09:00"
         }
       ]
     },
@@ -9147,6 +9723,12 @@
           "value": "5cd921c76f1ef2f19b31afd97fbbffbe870b312642d895b331e310d0d8f6ce28",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000159.json",
           "date": "2026-12-07T00:16:00+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "5cd921c76f1ef2f19b31afd97fbbffbe870b312642d895b331e310d0d8f6ce28",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000159.json",
+          "date": "2026-12-14T00:23:08+09:00"
         }
       ]
     },
@@ -9214,6 +9796,12 @@
           "value": "be00a4eb0ac5f8c6c11017366ed16a0ad00d69e6041e5da470be43e8f0a8f3b1",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000160.json",
           "date": "2026-12-07T00:16:03+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "be00a4eb0ac5f8c6c11017366ed16a0ad00d69e6041e5da470be43e8f0a8f3b1",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000160.json",
+          "date": "2026-12-14T00:23:09+09:00"
         }
       ]
     },
@@ -9324,6 +9912,12 @@
           "value": "06b9b65415ed7c289b904a6ece00ea755a03a2f6a21ede660c68c8a8db10adbb",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000162.json",
           "date": "2026-12-07T00:16:04+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "06b9b65415ed7c289b904a6ece00ea755a03a2f6a21ede660c68c8a8db10adbb",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000162.json",
+          "date": "2026-12-14T00:23:11+09:00"
         }
       ]
     },
@@ -9544,6 +10138,12 @@
           "value": "f49721b22837d9de4ad4aca40f257f0fdbae0e9b9b234edb5961fd40d6608f10",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000166.json",
           "date": "2026-12-07T00:16:06+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "f49721b22837d9de4ad4aca40f257f0fdbae0e9b9b234edb5961fd40d6608f10",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000166.json",
+          "date": "2026-12-14T00:23:12+09:00"
         }
       ]
     },
@@ -9727,6 +10327,12 @@
           "value": "5d9f608c766713455f4f3255904ef2a4479b1a79e6de2ea03e44f86aea74ca1b",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000169.json",
           "date": "2026-12-07T00:16:09+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "5d9f608c766713455f4f3255904ef2a4479b1a79e6de2ea03e44f86aea74ca1b",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000169.json",
+          "date": "2026-12-14T00:23:16+09:00"
         }
       ]
     },
@@ -9800,6 +10406,12 @@
           "value": "4143386dbd68a7efb08c6cfc59a3aa7504f21300d4eb4f73d3ac79e260698661",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000170.json",
           "date": "2026-12-07T00:16:11+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "4143386dbd68a7efb08c6cfc59a3aa7504f21300d4eb4f73d3ac79e260698661",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000170.json",
+          "date": "2026-12-14T00:23:18+09:00"
         }
       ]
     },
@@ -9873,6 +10485,12 @@
           "value": "4811fb6ad73f9c9121843ab77e029b5adc6f2c86d33c2fc5b2099ef133847646",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000171.json",
           "date": "2026-12-07T00:16:13+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "4811fb6ad73f9c9121843ab77e029b5adc6f2c86d33c2fc5b2099ef133847646",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000171.json",
+          "date": "2026-12-14T00:23:20+09:00"
         }
       ]
     },
@@ -10032,6 +10650,12 @@
           "value": "0275de148b5c60c65051814a5fb6655ce6d6a06f67319ace64648df81ca46275",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000174.json",
           "date": "2026-12-07T00:16:30+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "0275de148b5c60c65051814a5fb6655ce6d6a06f67319ace64648df81ca46275",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000174.json",
+          "date": "2026-12-14T00:24:00+09:00"
         }
       ]
     },
@@ -10105,6 +10729,12 @@
           "value": "520987fffd87b88ce3866ef9139f90f1a270cf522c1bd96f6f52745feb457a6e",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000175.json",
           "date": "2026-12-07T00:16:15+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "520987fffd87b88ce3866ef9139f90f1a270cf522c1bd96f6f52745feb457a6e",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000175.json",
+          "date": "2026-12-14T00:23:21+09:00"
         }
       ]
     },
@@ -10178,6 +10808,12 @@
           "value": "53d239e569a2d7b31a74fa09d585368c0f5a164e4624723fa2894660dd10fd23",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000176.json",
           "date": "2026-12-07T00:16:16+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "53d239e569a2d7b31a74fa09d585368c0f5a164e4624723fa2894660dd10fd23",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000176.json",
+          "date": "2026-12-14T00:23:46+09:00"
         }
       ]
     },
@@ -10312,6 +10948,12 @@
           "value": "25c576dd0e743d255f13dcec139f6886b87683e25916c37858d739776e6c4943",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000178.json",
           "date": "2026-12-07T00:16:17+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "25c576dd0e743d255f13dcec139f6886b87683e25916c37858d739776e6c4943",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000178.json",
+          "date": "2026-12-14T00:23:47+09:00"
         }
       ]
     },
@@ -10385,6 +11027,12 @@
           "value": "968a690f5cbd8c606eeb66d3a33169f12c20816463aa64aab68f6261f0c86022",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000179.json",
           "date": "2026-12-07T00:16:19+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "968a690f5cbd8c606eeb66d3a33169f12c20816463aa64aab68f6261f0c86022",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000179.json",
+          "date": "2026-12-14T00:23:49+09:00"
         }
       ]
     },
@@ -10594,6 +11242,12 @@
           "value": "a387a4977db70d65cdbc178c8b0cb8aa5dedb85fa80d6f473c244e2767a4fd54",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000183.json",
           "date": "2026-12-07T00:08:31+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "a387a4977db70d65cdbc178c8b0cb8aa5dedb85fa80d6f473c244e2767a4fd54",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000183.json",
+          "date": "2026-12-14T00:21:17+09:00"
         }
       ]
     },
@@ -10661,6 +11315,12 @@
           "value": "73602e37f6192afec4b38a4a1b536a2a068826dc12787b33a5c339d63f5e795d",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000184.json",
           "date": "2026-12-07T00:08:31+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "73602e37f6192afec4b38a4a1b536a2a068826dc12787b33a5c339d63f5e795d",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000184.json",
+          "date": "2026-12-14T00:21:18+09:00"
         }
       ]
     },
@@ -10716,6 +11376,12 @@
           "value": "6ba73c3543d28a8511bf2eda29ed224809a9d2823d63457ecf3f1b83988cf046",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000185.json",
           "date": "2026-12-07T00:08:24+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "6ba73c3543d28a8511bf2eda29ed224809a9d2823d63457ecf3f1b83988cf046",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000185.json",
+          "date": "2026-12-14T00:20:43+09:00"
         }
       ]
     },
@@ -10826,6 +11492,12 @@
           "value": "19251d9430a6caba290ef1a8c59941a0267856e46ea762d046d5f6a46e2e4ed2",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000187.json",
           "date": "2026-12-07T00:08:28+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "19251d9430a6caba290ef1a8c59941a0267856e46ea762d046d5f6a46e2e4ed2",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000187.json",
+          "date": "2026-12-14T00:21:15+09:00"
         }
       ]
     },
@@ -10881,6 +11553,12 @@
           "value": "0fa1747bca759ea6930fd149ba2acc0ede2d496502267252d85743343c2ebecc",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000188.json",
           "date": "2026-12-07T00:16:32+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "0fa1747bca759ea6930fd149ba2acc0ede2d496502267252d85743343c2ebecc",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000188.json",
+          "date": "2026-12-14T00:24:08+09:00"
         }
       ]
     },
@@ -10936,6 +11614,12 @@
           "value": "7a42ccd62a1b237ef71aa41e29d45babddd6bcf93a9122ad2b8fb4c7389fdc01",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000189.json",
           "date": "2026-12-07T00:17:06+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "7a42ccd62a1b237ef71aa41e29d45babddd6bcf93a9122ad2b8fb4c7389fdc01",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000189.json",
+          "date": "2026-12-14T00:24:13+09:00"
         }
       ]
     },
@@ -10991,6 +11675,12 @@
           "value": "96169a4d704ab9a31c4c13c088f3f327a3c3162653533a66b638fc8b079d836d",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000190.json",
           "date": "2026-12-07T00:17:07+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "96169a4d704ab9a31c4c13c088f3f327a3c3162653533a66b638fc8b079d836d",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000190.json",
+          "date": "2026-12-14T00:24:14+09:00"
         }
       ]
     },
@@ -11046,6 +11736,12 @@
           "value": "cf51dbdc723dcb52a684d1b489f2d069d66cc4b75263d35fd44534f13c18b9af",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000191.json",
           "date": "2026-12-07T00:17:09+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "cf51dbdc723dcb52a684d1b489f2d069d66cc4b75263d35fd44534f13c18b9af",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000191.json",
+          "date": "2026-12-14T00:24:17+09:00"
         }
       ]
     },
@@ -11101,6 +11797,12 @@
           "value": "ebe5e853b3e719b665a1ee92ae5b475c6dc127540e6a3a285aadbe6be58fa465",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000192.json",
           "date": "2026-12-07T00:17:11+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "ebe5e853b3e719b665a1ee92ae5b475c6dc127540e6a3a285aadbe6be58fa465",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000192.json",
+          "date": "2026-12-14T00:24:27+09:00"
         }
       ]
     },
@@ -11156,6 +11858,12 @@
           "value": "871d7c74696ce7058eb67a13158493cb21b80f2a0958a587be59faf5ae3234b6",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000193.json",
           "date": "2026-12-07T00:17:12+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "871d7c74696ce7058eb67a13158493cb21b80f2a0958a587be59faf5ae3234b6",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000193.json",
+          "date": "2026-12-14T00:24:29+09:00"
         }
       ]
     },
@@ -11211,6 +11919,12 @@
           "value": "26aad0754ffa072ecfc9254ee0ed23dc8f75d87d910aa5141675c206a1e9cd1f",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000194.json",
           "date": "2026-12-07T00:17:13+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "26aad0754ffa072ecfc9254ee0ed23dc8f75d87d910aa5141675c206a1e9cd1f",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000194.json",
+          "date": "2026-12-14T00:24:30+09:00"
         }
       ]
     },
@@ -11266,6 +11980,12 @@
           "value": "9bca6ccc9618f396778aa64639019052748bdec25016e26556b95d6dceeffc4e",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000195.json",
           "date": "2026-12-07T00:17:15+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "9bca6ccc9618f396778aa64639019052748bdec25016e26556b95d6dceeffc4e",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000195.json",
+          "date": "2026-12-14T00:24:32+09:00"
         }
       ]
     },
@@ -11321,6 +12041,12 @@
           "value": "10db61467c7e297463c184536efe162d46be60746e01c044ec601281492387e8",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000196.json",
           "date": "2026-12-07T00:17:15+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "10db61467c7e297463c184536efe162d46be60746e01c044ec601281492387e8",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000196.json",
+          "date": "2026-12-14T00:24:32+09:00"
         }
       ]
     },
@@ -11376,6 +12102,12 @@
           "value": "7970cb3f1af0582deaaffe4485fd843d7b9783e1673f7b26cb60b9c54f73ba95",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000197.json",
           "date": "2026-12-07T00:17:17+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "7970cb3f1af0582deaaffe4485fd843d7b9783e1673f7b26cb60b9c54f73ba95",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000197.json",
+          "date": "2026-12-14T00:24:51+09:00"
         }
       ]
     },
@@ -11426,6 +12158,12 @@
           "value": "8e1abc54f4510c3f274dfbed07ea602a6a439ee24b2c916e61abe829b402ec06",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000198.json",
           "date": "2026-12-07T00:08:15+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "8e1abc54f4510c3f274dfbed07ea602a6a439ee24b2c916e61abe829b402ec06",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000198.json",
+          "date": "2026-12-14T00:19:59+09:00"
         }
       ]
     },
@@ -11476,6 +12214,12 @@
           "value": "1cd6a8fe495fbc7fb7fc83c5cadb4c48431a905c5a56afb1f235387b53c4372c",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000199.json",
           "date": "2026-12-07T00:08:16+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "1cd6a8fe495fbc7fb7fc83c5cadb4c48431a905c5a56afb1f235387b53c4372c",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000199.json",
+          "date": "2026-12-14T00:20:03+09:00"
         }
       ]
     },
@@ -11525,6 +12269,12 @@
           "value": "0455b406d89648d20cbde375561e19c245b9815e894164c2670772e3d54deb82",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000200.json",
           "date": "2026-12-07T00:08:17+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "0455b406d89648d20cbde375561e19c245b9815e894164c2670772e3d54deb82",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000200.json",
+          "date": "2026-12-14T00:20:04+09:00"
         }
       ]
     },
@@ -11574,6 +12324,12 @@
           "value": "04ab89876545c47fd02291105f0583df55386e3f98989a52e8eda5529b7b7f57",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000201.json",
           "date": "2026-12-07T00:08:18+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "04ab89876545c47fd02291105f0583df55386e3f98989a52e8eda5529b7b7f57",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000201.json",
+          "date": "2026-12-14T00:20:15+09:00"
         }
       ]
     },
@@ -11623,6 +12379,12 @@
           "value": "83516b50bb7b163b8c3edf723265139931b80da8baecc02c7befac9e0e0d384c",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000202.json",
           "date": "2026-12-07T00:08:19+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "83516b50bb7b163b8c3edf723265139931b80da8baecc02c7befac9e0e0d384c",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000202.json",
+          "date": "2026-12-14T00:20:17+09:00"
         }
       ]
     },
@@ -11672,6 +12434,12 @@
           "value": "6cb2fbe151680cc82b4c09477aa52e6864e8818ab549068247b413bdbfe24bfb",
           "evidence_url": "/public_data/revalidation/EV424-ENTRY-000203.json",
           "date": "2026-12-07T00:08:22+09:00"
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "6cb2fbe151680cc82b4c09477aa52e6864e8818ab549068247b413bdbfe24bfb",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000203.json",
+          "date": "2026-12-14T00:20:36+09:00"
         }
       ]
     },
@@ -11715,6 +12483,12 @@
           "value": "0325db52c2b06908c0044c844186ddd453a584fd23fa7c20bd75b372227bd851",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000204.json",
           "date": null
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "9eb33793f3413517ab53630cf964d1684e2f92ed17ab90d06cda0d19cc7b6fb5",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000204.json",
+          "date": "2026-12-14T00:17:29+09:00"
         }
       ]
     },
@@ -11758,6 +12532,12 @@
           "value": "c1d2c53da8674c9cc337088747c45e6c61df05f73a0f21a964a20219c2254a23",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000205.json",
           "date": null
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "7db7b9b8368868c6abb1a84f9badb269fd3aed40a33f5030830c12af30177a16",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000205.json",
+          "date": "2026-12-14T00:17:29+09:00"
         }
       ]
     },
@@ -11801,6 +12581,12 @@
           "value": "991160c67693db8f5ec13cfa307fd91ad0dbfd98dcbb98a9ad3cbc8a5c85474b",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000206.json",
           "date": null
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "ce1af25710ba2b717a877c15b48eb4918d117fe815286786d7bd9097c9cfc6a4",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000206.json",
+          "date": "2026-12-14T00:17:31+09:00"
         }
       ]
     },
@@ -11887,6 +12673,12 @@
           "value": "679362bc939a68edafd8d148cb1eef4d1407a74069e28d8c0d8ee7bbb3e3712e",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000208.json",
           "date": null
+        },
+        {
+          "role": "revalidation_pdf",
+          "value": "9332bd3072e78f19074282832f907fed31a00508e4400a5c2db6edb42b80a8ad",
+          "evidence_url": "/public_data/revalidation/EV424-ENTRY-000208.json",
+          "date": "2026-12-14T00:19:48+09:00"
         }
       ]
     },

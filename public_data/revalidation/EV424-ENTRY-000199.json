@@ -18,6 +18,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "56300",
       "source_url": "https://zenodo.org/records/24525577/files/EV424_CA40_Public_Verification_EN_V1_0.pdf?download=1"
+    },
+    {
+      "content_type": "application/octet-stream",
+      "due_at_kst": "2026-12-14T00:08:16+09:00",
+      "effective_url": "https://zenodo.org/records/24525577/files/EV424_CA40_Public_Verification_EN_V1_0.pdf?download=1",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "1cd6a8fe495fbc7fb7fc83c5cadb4c48431a905c5a56afb1f235387b53c4372c",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000199.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-14T00:20:03+09:00",
+      "observed_sha256": "1cd6a8fe495fbc7fb7fc83c5cadb4c48431a905c5a56afb1f235387b53c4372c",
+      "prev_ledger_sha256": "b79732b6f1d1ac6887b1313861f00216f0e4424e10b13d72c186d02501a8b71f",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "56300",
+      "source_url": "https://zenodo.org/records/24525577/files/EV424_CA40_Public_Verification_EN_V1_0.pdf?download=1"
     }
   ],
   "fingerprint_sha256": "1cd6a8fe495fbc7fb7fc83c5cadb4c48431a905c5a56afb1f235387b53c4372c",
