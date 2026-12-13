@@ -2478,6 +2478,18 @@
       "result_rep_sha256": "1eb12226d190f2eff087eb039f2e0441364ca55b4abe53ae466b45ecb518380c",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000212",
+      "issued_kst": "2026-12-13T02:13:43+0900",
+      "month_id": "2026-12",
+      "url": "https://arxiv.org/pdf/math/0211159v1",
+      "source_domain": "arxiv.org",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "ab8c6e6d8a511053561032eb85a2ad8742bdb8b9c0b68d46e4273b4b739dbff7",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

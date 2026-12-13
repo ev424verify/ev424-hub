@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000212",
+  "type": "doc_passport",
+  "source": "0211159v1",
+  "source_label": "EV424",
+  "url": "https://arxiv.org/pdf/math/0211159v1",
+  "issued_date": "2026-12-13T02:13:43+0900",
+  "fingerprint_sha256": "945e278613c45ea1ab617b28c3095783d0e68958dc0546dfcfa9b42b9674fbe1",
+  "result_rep_sha256": "ab8c6e6d8a511053561032eb85a2ad8742bdb8b9c0b68d46e4273b4b739dbff7",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       0211159v1\nISSUED_DATE  2026-12-13T02:13:43+0900\nFINGERPRINT  945e278613c45ea1ab617b28c3095783d0e68958dc0546dfcfa9b42b9674fbe1\nURL          https://arxiv.org/pdf/math/0211159v1\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=ab8c6e6d8a511053561032eb85a2ad8742bdb8b9c0b68d46e4273b4b739dbff7\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

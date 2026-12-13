@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "ecfffc766fe62d71130d6cc63b4b0d63bca632c3cc8cbcbac47e58c8e19e187e",
-  "count": 207,
+  "input_revision": "35b5140b9f7e43fbd1de1d9ee688fd6410d3cfe3e740213cc06b9104e6cc77ea",
+  "count": 208,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "92190d067c719041ec442ce4ae383f82c5e0a9714b3137725babf063cb2a3a63",
+  "source_catalog_sha256": "bf5a4c48c038aaafa854615c3b7a2b1f6ff1154fa14768d1e3e832cffc0bb850",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -12015,6 +12015,49 @@
           "role": "entry_json",
           "value": "74e204fbd2e8aea80ce383684877f6d6c0446661294d48d0da99d0f951869071",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000211.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000212",
+      "month": "2026-12",
+      "title_en": "The entropy formula for the Ricci flow and its geometric applications",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://arxiv.org/pdf/math/0211159v1",
+      "filename": "0211159v1",
+      "source_url": "https://arxiv.org/pdf/math/0211159v1",
+      "receipt_url": "/?q=EV424-ENTRY-000212",
+      "json_url": "/public_data/entries/EV424-ENTRY-000212.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000212.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000212",
+        "The entropy formula for the Ricci flow and its geometric applications",
+        "0211159v1",
+        "https://arxiv.org/pdf/math/0211159v1",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "945e278613c45ea1ab617b28c3095783d0e68958dc0546dfcfa9b42b9674fbe1",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000212.json",
+          "date": "2026-12-13T02:13:43+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "ab8c6e6d8a511053561032eb85a2ad8742bdb8b9c0b68d46e4273b4b739dbff7",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000212.json",
+          "date": "2026-12-13T02:13:43+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "af32b6399d2fa2e7a39b6c327c032943036d8886a9766d60661d4818b77349df",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000212.json",
           "date": null
         }
       ]

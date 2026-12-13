@@ -201,9 +201,9 @@ Historical reference with a recorded revalidation failure:
 
 - https://ev424verify.com/?q=EV424-ENTRY-000006
 
-Latest public document passport as of 2026-12-10 KST:
+Latest public document passport as of 2026-12-13 KST:
 
-- [EV424-ENTRY-000211 — An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation](https://ev424verify.com/?q=EV424-ENTRY-000211)
+- [EV424-ENTRY-000212 — The entropy formula for the Ricci flow and its geometric applications](https://ev424verify.com/?q=EV424-ENTRY-000212)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000211](https://ev424verify.com/?q=EV424-ENTRY-000211) | `10552b.pdf` | Latest document passport as of 2026-12-10 KST |
+| [EV424-ENTRY-000212](https://ev424verify.com/?q=EV424-ENTRY-000212) | `0211159v1` | Latest document passport as of 2026-12-13 KST |
+| [EV424-ENTRY-000211](https://ev424verify.com/?q=EV424-ENTRY-000211) | `10552b.pdf` | An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation |
 | [EV424-ENTRY-000210](https://ev424verify.com/?q=EV424-ENTRY-000210) | `2407.11695v2` | Non-rigidly rotating stationary cylindrical dust spacetimes |
 | [EV424-ENTRY-000209](https://ev424verify.com/?q=EV424-ENTRY-000209) | `2612.0001.pdf` | The Motion of a Small Charged Black Hole in Electrovacuum: A First-Order Derivation, Second-Order Structure, and an Exact-Solution Test |
 | [EV424-ENTRY-000208](https://ev424verify.com/?q=EV424-ENTRY-000208) | `EV424_Riemann_Principle_20261206_EN_Public_Original.pdf` | The EV424 Riemann Principle |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000205](https://ev424verify.com/?q=EV424-ENTRY-000205) | `EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf` | The invariant subspace problem on ℓ²: an independent Lean replay |
 | [EV424-ENTRY-000204](https://ev424verify.com/?q=EV424-ENTRY-000204) | `EV424_Warren_Buffett_Memorial_EN_v1.0.pdf` | Warren Buffett Memorial EN v1.0 |
 | [EV424-ENTRY-000203](https://ev424verify.com/?q=EV424-ENTRY-000203) | `EV424_Chandra_Reverification_EN_v1_1.pdf` | An algebraic quantization of gravity from the null cone — EV424 Independent Reverification |
-| [EV424-ENTRY-000202](https://ev424verify.com/?q=EV424-ENTRY-000202) | `EV424_ACCOUNTING_01_Public_KO_v1.0_r2.pdf` | 삼성전자 연결현금흐름표 2025·2024년 수치 재검증 |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 
