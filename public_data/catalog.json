@@ -2538,6 +2538,18 @@
       "result_rep_sha256": "78820cf19f40eef28fc99829cfe4475d8eee520f21e605dabf6a2f52727b3079",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000217",
+      "issued_kst": "2026-12-13T20:21:00+0900",
+      "month_id": "2026-12",
+      "url": "https://www.cs.columbia.edu/~tal/3261/Turing_Paper_1936.pdf",
+      "source_domain": "www.cs.columbia.edu",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "427e2f56827cc1e95c8c74dc4fd9b82094149e41fc32d93e9dbb8fc307576526",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

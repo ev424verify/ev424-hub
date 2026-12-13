@@ -203,7 +203,7 @@ Historical reference with a recorded revalidation failure:
 
 Latest public document passport as of 2026-12-13 KST:
 
-- [EV424-ENTRY-000216 — Sketch of the Analytical Engine Invented by Charles Babbage](https://ev424verify.com/?q=EV424-ENTRY-000216)
+- [EV424-ENTRY-000217 — On Computable Numbers, with an Application to the Entscheidungsproblem](https://ev424verify.com/?q=EV424-ENTRY-000217)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000216](https://ev424verify.com/?q=EV424-ENTRY-000216) | `TheAnalyticalEngine.pdf` | Latest document passport as of 2026-12-13 KST |
+| [EV424-ENTRY-000217](https://ev424verify.com/?q=EV424-ENTRY-000217) | `Turing_Paper_1936.pdf` | Latest document passport as of 2026-12-13 KST |
+| [EV424-ENTRY-000216](https://ev424verify.com/?q=EV424-ENTRY-000216) | `TheAnalyticalEngine.pdf` | Sketch of the Analytical Engine Invented by Charles Babbage |
 | [EV424-ENTRY-000215](https://ev424verify.com/?q=EV424-ENTRY-000215) | `1706.03762v1` | Attention Is All You Need |
 | [EV424-ENTRY-000214](https://ev424verify.com/?q=EV424-ENTRY-000214) | `0307245v1` | Finite extinction time for the solutions to the Ricci flow on certain three-manifolds |
 | [EV424-ENTRY-000213](https://ev424verify.com/?q=EV424-ENTRY-000213) | `0303109v1` | Ricci flow with surgery on three-manifolds |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000210](https://ev424verify.com/?q=EV424-ENTRY-000210) | `2407.11695v2` | Non-rigidly rotating stationary cylindrical dust spacetimes |
 | [EV424-ENTRY-000209](https://ev424verify.com/?q=EV424-ENTRY-000209) | `2612.0001.pdf` | The Motion of a Small Charged Black Hole in Electrovacuum: A First-Order Derivation, Second-Order Structure, and an Exact-Solution Test |
 | [EV424-ENTRY-000208](https://ev424verify.com/?q=EV424-ENTRY-000208) | `EV424_Riemann_Principle_20261206_EN_Public_Original.pdf` | The EV424 Riemann Principle |
-| [EV424-ENTRY-000207](https://ev424verify.com/?q=EV424-ENTRY-000207) | `Leben.pdf` | Bernhard Riemann’s Lebenslauf. |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 

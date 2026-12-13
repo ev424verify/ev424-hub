@@ -1489,5 +1489,12 @@
     "title_en": "Sketch of the Analytical Engine Invented by Charles Babbage",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://www.cs.ox.ac.uk/RIMC-Y9-2021/LovelaceProgramme/TheAnalyticalEngine.pdf"
+  },
+  "EV424-ENTRY-000217": {
+    "filename": "Turing_Paper_1936.pdf",
+    "fingerprint": "a126650c315e998ba96ea8248a60bde0afe60fec3e810acfc2b6c70d3b0e9f36",
+    "title_en": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://www.cs.columbia.edu/~tal/3261/Turing_Paper_1936.pdf"
   }
 }

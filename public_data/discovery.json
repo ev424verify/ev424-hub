@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "7e58be39cd282d37c8d7d38faf0e9ba133d7d35ae569e269ad972367b20b55f1",
-  "count": 212,
+  "input_revision": "0493179ab73a37bc32882fa96b4731934db5fed4370afb13be90066e516103af",
+  "count": 213,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "29cbabb7cdd15f572647765d7af85d7734779d26a151c53a40adb5f52e2f76ba",
+  "source_catalog_sha256": "ef0f98d5e4c35b0559490acd75d850ac8d4594af089dc961b189aa52f8946251",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -12230,6 +12230,49 @@
           "role": "entry_json",
           "value": "6958faee4d65fbf3f426e13d1580a1fc766c16687d054db7e8fb338bc02a37c2",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000216.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000217",
+      "month": "2026-12",
+      "title_en": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://www.cs.columbia.edu/~tal/3261/Turing_Paper_1936.pdf",
+      "filename": "Turing_Paper_1936.pdf",
+      "source_url": "https://www.cs.columbia.edu/~tal/3261/Turing_Paper_1936.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000217",
+      "json_url": "/public_data/entries/EV424-ENTRY-000217.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000217.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000217",
+        "On Computable Numbers, with an Application to the Entscheidungsproblem",
+        "Turing_Paper_1936.pdf",
+        "https://www.cs.columbia.edu/~tal/3261/Turing_Paper_1936.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "a126650c315e998ba96ea8248a60bde0afe60fec3e810acfc2b6c70d3b0e9f36",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000217.json",
+          "date": "2026-12-13T20:21:00+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "427e2f56827cc1e95c8c74dc4fd9b82094149e41fc32d93e9dbb8fc307576526",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000217.json",
+          "date": "2026-12-13T20:21:00+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "18f7f8923c510ce04d549e2280c27b0bdebf27992ef7cbd050397146142cd749",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000217.json",
           "date": null
         }
       ]
