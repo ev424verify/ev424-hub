@@ -1482,5 +1482,12 @@
     "title_en": "Attention Is All You Need",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://arxiv.org/pdf/1706.03762v1"
+  },
+  "EV424-ENTRY-000216": {
+    "filename": "TheAnalyticalEngine.pdf",
+    "fingerprint": "1a173ddf96095c4646bf12c9cc2fbe8f350d311075d2d51379cc0f0c8a56c89c",
+    "title_en": "Sketch of the Analytical Engine Invented by Charles Babbage",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://www.cs.ox.ac.uk/RIMC-Y9-2021/LovelaceProgramme/TheAnalyticalEngine.pdf"
   }
 }

@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "3a37dc1cdee22d591503f04257aa66fe5a68e3f76efe7b13046f07900e242987",
-  "count": 211,
+  "input_revision": "7e58be39cd282d37c8d7d38faf0e9ba133d7d35ae569e269ad972367b20b55f1",
+  "count": 212,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "30d5ce3c73e509e324f32f122d859ba322756df622dcc6c2d8d630531c0ffe83",
+  "source_catalog_sha256": "29cbabb7cdd15f572647765d7af85d7734779d26a151c53a40adb5f52e2f76ba",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -12187,6 +12187,49 @@
           "role": "entry_json",
           "value": "4dcf0677ec6968d96fb256fb25d5130b1b673ee45c7e9a6afb0c9d103e30e92e",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000215.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000216",
+      "month": "2026-12",
+      "title_en": "Sketch of the Analytical Engine Invented by Charles Babbage",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://www.cs.ox.ac.uk/RIMC-Y9-2021/LovelaceProgramme/TheAnalyticalEngine.pdf",
+      "filename": "TheAnalyticalEngine.pdf",
+      "source_url": "https://www.cs.ox.ac.uk/RIMC-Y9-2021/LovelaceProgramme/TheAnalyticalEngine.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000216",
+      "json_url": "/public_data/entries/EV424-ENTRY-000216.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000216.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000216",
+        "Sketch of the Analytical Engine Invented by Charles Babbage",
+        "TheAnalyticalEngine.pdf",
+        "https://www.cs.ox.ac.uk/RIMC-Y9-2021/LovelaceProgramme/TheAnalyticalEngine.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "1a173ddf96095c4646bf12c9cc2fbe8f350d311075d2d51379cc0f0c8a56c89c",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000216.json",
+          "date": "2026-12-13T20:20:40+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "78820cf19f40eef28fc99829cfe4475d8eee520f21e605dabf6a2f52727b3079",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000216.json",
+          "date": "2026-12-13T20:20:40+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "6958faee4d65fbf3f426e13d1580a1fc766c16687d054db7e8fb338bc02a37c2",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000216.json",
           "date": null
         }
       ]
