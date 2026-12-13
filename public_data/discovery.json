@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "8c47df0ab15052370425d1f47c57b61a98370c9e737d1237b0857ad6b5276f15",
-  "count": 209,
+  "input_revision": "5f4f818a9a5627b6c82ff0d9bfc729de68c9d008de9516234b8c4a104d271e5d",
+  "count": 210,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "cf53d35ec9bf6d10bd040d43d933c916296cffaa59d946104e92166674db383e",
+  "source_catalog_sha256": "c5f66f0fe60a4cd52f15790a2b996cd9c072ba59bedff888aa448b251fced266",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -12101,6 +12101,49 @@
           "role": "entry_json",
           "value": "da5286741dff746ebea0d823ed585790e03ea6475388b2fb86132137e22e8136",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000213.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000214",
+      "month": "2026-12",
+      "title_en": "Finite extinction time for the solutions to the Ricci flow on certain three-manifolds",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://arxiv.org/pdf/math/0307245v1",
+      "filename": "0307245v1",
+      "source_url": "https://arxiv.org/pdf/math/0307245v1",
+      "receipt_url": "/?q=EV424-ENTRY-000214",
+      "json_url": "/public_data/entries/EV424-ENTRY-000214.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000214.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000214",
+        "Finite extinction time for the solutions to the Ricci flow on certain three-manifolds",
+        "0307245v1",
+        "https://arxiv.org/pdf/math/0307245v1",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "460606386f35a6b719970471a94452ecea7769e8c2caeff8820b8a483aebe0c6",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000214.json",
+          "date": "2026-12-13T09:45:23+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "64ab17a0179a85eb12ab3a1080329668d2074f7c72a0063ac25316e3d0e07bad",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000214.json",
+          "date": "2026-12-13T09:45:23+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "769d377bbe64df208d6e86d9ee00ac6a5f93235a1371ac348740dc0f0b508a40",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000214.json",
           "date": null
         }
       ]

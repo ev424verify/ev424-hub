@@ -2502,6 +2502,18 @@
       "result_rep_sha256": "f31b168b54593dfcea362d842b72d1d4a3eee34df8b604ec7329e57e6fa4571e",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000214",
+      "issued_kst": "2026-12-13T09:45:23+0900",
+      "month_id": "2026-12",
+      "url": "https://arxiv.org/pdf/math/0307245v1",
+      "source_domain": "arxiv.org",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "64ab17a0179a85eb12ab3a1080329668d2074f7c72a0063ac25316e3d0e07bad",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

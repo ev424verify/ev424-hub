@@ -1468,5 +1468,12 @@
     "title_en": "Ricci flow with surgery on three-manifolds",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://arxiv.org/pdf/math/0303109v1"
+  },
+  "EV424-ENTRY-000214": {
+    "filename": "0307245v1",
+    "fingerprint": "460606386f35a6b719970471a94452ecea7769e8c2caeff8820b8a483aebe0c6",
+    "title_en": "Finite extinction time for the solutions to the Ricci flow on certain three-manifolds",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://arxiv.org/pdf/math/0307245v1"
   }
 }
