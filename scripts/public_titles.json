@@ -1524,5 +1524,12 @@
     "title_en": "Some Studies in Machine Learning Using the Game of Checkers",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://people.eecs.berkeley.edu/~russell/classes/cs294/s11/readings/Samuel:1959.pdf"
+  },
+  "EV424-ENTRY-000222": {
+    "filename": "recursive.pdf",
+    "fingerprint": "3d981849e59505eff3f14397a177b409f5d978d43d114bdd67c956e74320fc92",
+    "title_en": "Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://www-formal.stanford.edu/jmc/recursive.pdf"
   }
 }

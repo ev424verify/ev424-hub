@@ -2598,6 +2598,18 @@
       "result_rep_sha256": "cc9ae6b77156859ba5593829b690a6669db1df1507679091032ff510aa9f3706",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000222",
+      "issued_kst": "2026-12-13T20:22:39+0900",
+      "month_id": "2026-12",
+      "url": "https://www-formal.stanford.edu/jmc/recursive.pdf",
+      "source_domain": "www-formal.stanford.edu",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "40aef16d264e52d6639c12cd55d83cad65af285f55ffd3536122e3be4c370560",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

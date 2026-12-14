@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000222",
+  "type": "doc_passport",
+  "source": "recursive.pdf",
+  "source_label": "EV424",
+  "url": "https://www-formal.stanford.edu/jmc/recursive.pdf",
+  "issued_date": "2026-12-13T20:22:39+0900",
+  "fingerprint_sha256": "3d981849e59505eff3f14397a177b409f5d978d43d114bdd67c956e74320fc92",
+  "result_rep_sha256": "40aef16d264e52d6639c12cd55d83cad65af285f55ffd3536122e3be4c370560",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       recursive.pdf\nISSUED_DATE  2026-12-13T20:22:39+0900\nFINGERPRINT  3d981849e59505eff3f14397a177b409f5d978d43d114bdd67c956e74320fc92\nURL          https://www-formal.stanford.edu/jmc/recursive.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=40aef16d264e52d6639c12cd55d83cad65af285f55ffd3536122e3be4c370560\n\nAccuracy(4)=Truth(2)=Life(4)"
+}
