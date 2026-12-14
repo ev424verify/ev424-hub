@@ -81,7 +81,13 @@ def project(entry, legacy, ledger, entry_sha, month, title):
         raise ValueError(f"Non-web source: {entry_id}")
     source_name = entry.get("source") or identity.get("source_name") or legacy.get("filename")
     raw_name = source_name or urlsplit(source_url or "").path
-    filename = unquote(urlsplit(raw_name).path.rsplit("/", 1)[-1])
+    source_leaf = urlsplit(source_url or "").path.rsplit("/", 1)[-1]
+    if re.fullmatch(r"[A-Za-z0-9._~-]+:[A-Za-z0-9._~-]+[.]pdf", source_leaf):
+        if source_name != source_leaf:
+            raise ValueError(f"Source filename and URL disagree: {entry_id}")
+        filename = source_name
+    else:
+        filename = unquote(urlsplit(raw_name).path.rsplit("/", 1)[-1])
     fingerprint = entry.get("fingerprint_sha256") or identity.get("fingerprint_sha256")
     issued = entry.get("issued_date") or entry.get("issued_at") or identity.get("issued_date")
     receipt_url = f"/?q={entry_id}"
