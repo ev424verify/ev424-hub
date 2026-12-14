@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000223",
+  "type": "doc_passport",
+  "source": "sm6701.pdf",
+  "source_label": "EV424",
+  "url": "https://www.gfdl.noaa.gov/bibliography/related_files/sm6701.pdf",
+  "issued_date": "2026-12-13T20:07:03+0900",
+  "fingerprint_sha256": "169b6b1907b42fdc13f66018dca9a567a358aa12ea4b561f16d6c5a9ea384dfe",
+  "result_rep_sha256": "a0d0394296388c8a4388ee73acc399fff047fb691a4823469fe12642314c7c5c",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       sm6701.pdf\nISSUED_DATE  2026-12-13T20:07:03+0900\nFINGERPRINT  169b6b1907b42fdc13f66018dca9a567a358aa12ea4b561f16d6c5a9ea384dfe\nURL          https://www.gfdl.noaa.gov/bibliography/related_files/sm6701.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=a0d0394296388c8a4388ee73acc399fff047fb691a4823469fe12642314c7c5c\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

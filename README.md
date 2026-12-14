@@ -203,7 +203,7 @@ Historical reference with a recorded revalidation failure:
 
 Latest public document passport as of 2026-12-14 KST:
 
-- [EV424-ENTRY-000222 — Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I](https://ev424verify.com/?q=EV424-ENTRY-000222)
+- [EV424-ENTRY-000223 — Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity](https://ev424verify.com/?q=EV424-ENTRY-000223)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000222](https://ev424verify.com/?q=EV424-ENTRY-000222) | `recursive.pdf` | Latest document passport as of 2026-12-14 KST |
+| [EV424-ENTRY-000223](https://ev424verify.com/?q=EV424-ENTRY-000223) | `sm6701.pdf` | Latest document passport as of 2026-12-14 KST |
+| [EV424-ENTRY-000222](https://ev424verify.com/?q=EV424-ENTRY-000222) | `recursive.pdf` | Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I |
 | [EV424-ENTRY-000221](https://ev424verify.com/?q=EV424-ENTRY-000221) | `Samuel:1959.pdf` | Some Studies in Machine Learning Using the Game of Checkers |
 | [EV424-ENTRY-000220](https://ev424verify.com/?q=EV424-ENTRY-000220) | `dartmouth.pdf` | A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence |
 | [EV424-ENTRY-000219](https://ev424verify.com/?q=EV424-ENTRY-000219) | `Turing-1950.pdf` | Computing Machinery and Intelligence |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000216](https://ev424verify.com/?q=EV424-ENTRY-000216) | `TheAnalyticalEngine.pdf` | Sketch of the Analytical Engine Invented by Charles Babbage |
 | [EV424-ENTRY-000215](https://ev424verify.com/?q=EV424-ENTRY-000215) | `1706.03762v1` | Attention Is All You Need |
 | [EV424-ENTRY-000214](https://ev424verify.com/?q=EV424-ENTRY-000214) | `0307245v1` | Finite extinction time for the solutions to the Ricci flow on certain three-manifolds |
-| [EV424-ENTRY-000213](https://ev424verify.com/?q=EV424-ENTRY-000213) | `0303109v1` | Ricci flow with surgery on three-manifolds |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 

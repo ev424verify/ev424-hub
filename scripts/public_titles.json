@@ -1531,5 +1531,12 @@
     "title_en": "Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://www-formal.stanford.edu/jmc/recursive.pdf"
+  },
+  "EV424-ENTRY-000223": {
+    "filename": "sm6701.pdf",
+    "fingerprint": "169b6b1907b42fdc13f66018dca9a567a358aa12ea4b561f16d6c5a9ea384dfe",
+    "title_en": "Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://www.gfdl.noaa.gov/bibliography/related_files/sm6701.pdf"
   }
 }

@@ -2610,6 +2610,18 @@
       "result_rep_sha256": "40aef16d264e52d6639c12cd55d83cad65af285f55ffd3536122e3be4c370560",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000223",
+      "issued_kst": "2026-12-13T20:07:03+0900",
+      "month_id": "2026-12",
+      "url": "https://www.gfdl.noaa.gov/bibliography/related_files/sm6701.pdf",
+      "source_domain": "www.gfdl.noaa.gov",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "a0d0394296388c8a4388ee73acc399fff047fb691a4823469fe12642314c7c5c",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

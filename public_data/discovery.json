@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "33ab2e4eefaea49b892ff0ffe9f142fd057b5a0a2afd2eb9282662f78e5d2a60",
-  "count": 218,
+  "input_revision": "9b990701f600d1decceace726c967d6cd458e61d1265435dd179e50534d282a4",
+  "count": 219,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "58c2995242bdacc7e3d702d26f2968e5d28d08d00272da3264466ffcbd6665d5",
+  "source_catalog_sha256": "ecf813d348b99771ae3c6a45d111be744e9d7cc5cfdd67291d20de777fd694a3",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -13280,6 +13280,49 @@
           "role": "entry_json",
           "value": "1a871f728bcb5f6e52bfb23af75e2ae3e33835639094f42f578e3dfff92e7f03",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000222.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000223",
+      "month": "2026-12",
+      "title_en": "Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://www.gfdl.noaa.gov/bibliography/related_files/sm6701.pdf",
+      "filename": "sm6701.pdf",
+      "source_url": "https://www.gfdl.noaa.gov/bibliography/related_files/sm6701.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000223",
+      "json_url": "/public_data/entries/EV424-ENTRY-000223.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000223.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000223",
+        "Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity",
+        "sm6701.pdf",
+        "https://www.gfdl.noaa.gov/bibliography/related_files/sm6701.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "169b6b1907b42fdc13f66018dca9a567a358aa12ea4b561f16d6c5a9ea384dfe",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000223.json",
+          "date": "2026-12-13T20:07:03+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "a0d0394296388c8a4388ee73acc399fff047fb691a4823469fe12642314c7c5c",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000223.json",
+          "date": "2026-12-13T20:07:03+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "445b2ed392c6ef47b02b1894ad21013bfb25e2b6c7141875750b63daed3cc432",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000223.json",
           "date": null
         }
       ]
