@@ -1517,5 +1517,12 @@
     "title_en": "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf"
+  },
+  "EV424-ENTRY-000221": {
+    "filename": "Samuel:1959.pdf",
+    "fingerprint": "05c91ac271072aea7dd6d85b60e6456c9d5c66db10c620e754467ecf7791eab2",
+    "title_en": "Some Studies in Machine Learning Using the Game of Checkers",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://people.eecs.berkeley.edu/~russell/classes/cs294/s11/readings/Samuel:1959.pdf"
   }
 }

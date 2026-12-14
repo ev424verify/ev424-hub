@@ -2586,6 +2586,18 @@
       "result_rep_sha256": "deba94adf9588ce7d15a3205ecf6c58e479aee59ed785cfa975949374c54c86c",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000221",
+      "issued_kst": "2026-12-13T20:22:26+0900",
+      "month_id": "2026-12",
+      "url": "https://people.eecs.berkeley.edu/~russell/classes/cs294/s11/readings/Samuel:1959.pdf",
+      "source_domain": "people.eecs.berkeley.edu",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "cc9ae6b77156859ba5593829b690a6669db1df1507679091032ff510aa9f3706",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

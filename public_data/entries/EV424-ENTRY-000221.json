@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000221",
+  "type": "doc_passport",
+  "source": "Samuel:1959.pdf",
+  "source_label": "EV424",
+  "url": "https://people.eecs.berkeley.edu/~russell/classes/cs294/s11/readings/Samuel:1959.pdf",
+  "issued_date": "2026-12-13T20:22:26+0900",
+  "fingerprint_sha256": "05c91ac271072aea7dd6d85b60e6456c9d5c66db10c620e754467ecf7791eab2",
+  "result_rep_sha256": "cc9ae6b77156859ba5593829b690a6669db1df1507679091032ff510aa9f3706",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       Samuel:1959.pdf\nISSUED_DATE  2026-12-13T20:22:26+0900\nFINGERPRINT  05c91ac271072aea7dd6d85b60e6456c9d5c66db10c620e754467ecf7791eab2\nURL          https://people.eecs.berkeley.edu/~russell/classes/cs294/s11/readings/Samuel:1959.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=cc9ae6b77156859ba5593829b690a6669db1df1507679091032ff510aa9f3706\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

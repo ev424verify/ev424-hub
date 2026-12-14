@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "f44f7c38f0b3d6108298c2f9bab4cb2b07946f3425475e66e25657b54e9ba716",
-  "count": 216,
+  "input_revision": "a3f29ada6d902e3fc7e409eeef1fecdd77567d91d1d4eb9f1617270a650b01ba",
+  "count": 217,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "afe9872bd5ff2bc760a188e8eb9f1f4159858d9787a671e79c57d69e5885a7d6",
+  "source_catalog_sha256": "d36837cf66d97151c21a30d7901fa72cc27ff22ef83d96f6e94a196a2a49efcc",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -13194,6 +13194,49 @@
           "role": "entry_json",
           "value": "1f4c1d8e075b95f7916efa61f49e9b3ed3f1c33f1fd06f45ad33da3f261680d4",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000220.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000221",
+      "month": "2026-12",
+      "title_en": "Some Studies in Machine Learning Using the Game of Checkers",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://people.eecs.berkeley.edu/~russell/classes/cs294/s11/readings/Samuel:1959.pdf",
+      "filename": "Samuel:1959.pdf",
+      "source_url": "https://people.eecs.berkeley.edu/~russell/classes/cs294/s11/readings/Samuel:1959.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000221",
+      "json_url": "/public_data/entries/EV424-ENTRY-000221.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000221.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000221",
+        "Some Studies in Machine Learning Using the Game of Checkers",
+        "Samuel:1959.pdf",
+        "https://people.eecs.berkeley.edu/~russell/classes/cs294/s11/readings/Samuel:1959.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "05c91ac271072aea7dd6d85b60e6456c9d5c66db10c620e754467ecf7791eab2",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000221.json",
+          "date": "2026-12-13T20:22:26+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "cc9ae6b77156859ba5593829b690a6669db1df1507679091032ff510aa9f3706",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000221.json",
+          "date": "2026-12-13T20:22:26+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "9ba4492220c50340ac0c94607a4c6ed297754ac02bb2334f2bf7300c672e19d4",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000221.json",
           "date": null
         }
       ]

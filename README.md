@@ -203,7 +203,7 @@ Historical reference with a recorded revalidation failure:
 
 Latest public document passport as of 2026-12-14 KST:
 
-- [EV424-ENTRY-000220 — A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence](https://ev424verify.com/?q=EV424-ENTRY-000220)
+- [EV424-ENTRY-000221 — Some Studies in Machine Learning Using the Game of Checkers](https://ev424verify.com/?q=EV424-ENTRY-000221)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000220](https://ev424verify.com/?q=EV424-ENTRY-000220) | `dartmouth.pdf` | Latest document passport as of 2026-12-14 KST |
+| [EV424-ENTRY-000221](https://ev424verify.com/?q=EV424-ENTRY-000221) | `Samuel:1959.pdf` | Latest document passport as of 2026-12-14 KST |
+| [EV424-ENTRY-000220](https://ev424verify.com/?q=EV424-ENTRY-000220) | `dartmouth.pdf` | A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence |
 | [EV424-ENTRY-000219](https://ev424verify.com/?q=EV424-ENTRY-000219) | `Turing-1950.pdf` | Computing Machinery and Intelligence |
 | [EV424-ENTRY-000218](https://ev424verify.com/?q=EV424-ENTRY-000218) | `shannon1948.pdf` | A Mathematical Theory of Communication |
 | [EV424-ENTRY-000217](https://ev424verify.com/?q=EV424-ENTRY-000217) | `Turing_Paper_1936.pdf` | On Computable Numbers, with an Application to the Entscheidungsproblem |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000214](https://ev424verify.com/?q=EV424-ENTRY-000214) | `0307245v1` | Finite extinction time for the solutions to the Ricci flow on certain three-manifolds |
 | [EV424-ENTRY-000213](https://ev424verify.com/?q=EV424-ENTRY-000213) | `0303109v1` | Ricci flow with surgery on three-manifolds |
 | [EV424-ENTRY-000212](https://ev424verify.com/?q=EV424-ENTRY-000212) | `0211159v1` | The entropy formula for the Ricci flow and its geometric applications |
-| [EV424-ENTRY-000211](https://ev424verify.com/?q=EV424-ENTRY-000211) | `10552b.pdf` | An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 
