@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000220",
+  "type": "doc_passport",
+  "source": "dartmouth.pdf",
+  "source_label": "EV424",
+  "url": "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf",
+  "issued_date": "2026-12-13T20:21:42+0900",
+  "fingerprint_sha256": "ae7efb8fdad2045dcfcf84811d20651aef448495c8b0dbf4461624996b1b6ea8",
+  "result_rep_sha256": "deba94adf9588ce7d15a3205ecf6c58e479aee59ed785cfa975949374c54c86c",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       dartmouth.pdf\nISSUED_DATE  2026-12-13T20:21:42+0900\nFINGERPRINT  ae7efb8fdad2045dcfcf84811d20651aef448495c8b0dbf4461624996b1b6ea8\nURL          https://www-formal.stanford.edu/jmc/history/dartmouth.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=deba94adf9588ce7d15a3205ecf6c58e479aee59ed785cfa975949374c54c86c\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

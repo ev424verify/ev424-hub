@@ -2574,6 +2574,18 @@
       "result_rep_sha256": "f39f1b35f8bfdb7e949f738aae0d7527ae4316d3c54398d3d3b245a3e251e2f4",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000220",
+      "issued_kst": "2026-12-13T20:21:42+0900",
+      "month_id": "2026-12",
+      "url": "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf",
+      "source_domain": "www-formal.stanford.edu",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "deba94adf9588ce7d15a3205ecf6c58e479aee59ed785cfa975949374c54c86c",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

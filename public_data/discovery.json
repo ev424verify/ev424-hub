@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "3d9f056d545fa3357fe6ab902f4e34edfa145a22a006c05e28588db11af9487c",
-  "count": 215,
+  "input_revision": "f44f7c38f0b3d6108298c2f9bab4cb2b07946f3425475e66e25657b54e9ba716",
+  "count": 216,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "f32ccd2d9f8b52d2611bc4b9ec6a39deed604a7725705bea428ea8de2d893513",
+  "source_catalog_sha256": "afe9872bd5ff2bc760a188e8eb9f1f4159858d9787a671e79c57d69e5885a7d6",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -13151,6 +13151,49 @@
           "role": "entry_json",
           "value": "f4c867cf5c02ec7efdf89836d9ff6025978e8952b81a1b8e28d46839346278ed",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000219.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000220",
+      "month": "2026-12",
+      "title_en": "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf",
+      "filename": "dartmouth.pdf",
+      "source_url": "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000220",
+      "json_url": "/public_data/entries/EV424-ENTRY-000220.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000220.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000220",
+        "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence",
+        "dartmouth.pdf",
+        "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "ae7efb8fdad2045dcfcf84811d20651aef448495c8b0dbf4461624996b1b6ea8",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000220.json",
+          "date": "2026-12-13T20:21:42+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "deba94adf9588ce7d15a3205ecf6c58e479aee59ed785cfa975949374c54c86c",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000220.json",
+          "date": "2026-12-13T20:21:42+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "1f4c1d8e075b95f7916efa61f49e9b3ed3f1c33f1fd06f45ad33da3f261680d4",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000220.json",
           "date": null
         }
       ]

@@ -1510,5 +1510,12 @@
     "title_en": "Computing Machinery and Intelligence",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://www.cs.toronto.edu/~frank/csc2501/Readings/R1_Turing/Turing-1950.pdf"
+  },
+  "EV424-ENTRY-000220": {
+    "filename": "dartmouth.pdf",
+    "fingerprint": "ae7efb8fdad2045dcfcf84811d20651aef448495c8b0dbf4461624996b1b6ea8",
+    "title_en": "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf"
   }
 }
