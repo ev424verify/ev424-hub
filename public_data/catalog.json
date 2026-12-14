@@ -2550,6 +2550,18 @@
       "result_rep_sha256": "427e2f56827cc1e95c8c74dc4fd9b82094149e41fc32d93e9dbb8fc307576526",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000218",
+      "issued_kst": "2026-12-13T20:07:28+0900",
+      "month_id": "2026-12",
+      "url": "https://web.mit.edu/6.441/spring05/reading/shannon1948.pdf",
+      "source_domain": "web.mit.edu",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "f81f16e7bedd29b218f2ce7143cf7054b7f609e08c3c3783f5efe154b9a5b857",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

@@ -1496,5 +1496,12 @@
     "title_en": "On Computable Numbers, with an Application to the Entscheidungsproblem",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://www.cs.columbia.edu/~tal/3261/Turing_Paper_1936.pdf"
+  },
+  "EV424-ENTRY-000218": {
+    "filename": "shannon1948.pdf",
+    "fingerprint": "6e4e3411984f3edf99dbfe8b941cb5e8a321379ff0cae6ae5c1f592ad8882ca8",
+    "title_en": "A Mathematical Theory of Communication",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://web.mit.edu/6.441/spring05/reading/shannon1948.pdf"
   }
 }

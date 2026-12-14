@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000218",
+  "type": "doc_passport",
+  "source": "shannon1948.pdf",
+  "source_label": "EV424",
+  "url": "https://web.mit.edu/6.441/spring05/reading/shannon1948.pdf",
+  "issued_date": "2026-12-13T20:07:28+0900",
+  "fingerprint_sha256": "6e4e3411984f3edf99dbfe8b941cb5e8a321379ff0cae6ae5c1f592ad8882ca8",
+  "result_rep_sha256": "f81f16e7bedd29b218f2ce7143cf7054b7f609e08c3c3783f5efe154b9a5b857",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       shannon1948.pdf\nISSUED_DATE  2026-12-13T20:07:28+0900\nFINGERPRINT  6e4e3411984f3edf99dbfe8b941cb5e8a321379ff0cae6ae5c1f592ad8882ca8\nURL          https://web.mit.edu/6.441/spring05/reading/shannon1948.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=f81f16e7bedd29b218f2ce7143cf7054b7f609e08c3c3783f5efe154b9a5b857\n\nAccuracy(4)=Truth(2)=Life(4)"
+}
