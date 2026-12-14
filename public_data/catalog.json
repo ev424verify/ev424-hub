@@ -2562,6 +2562,18 @@
       "result_rep_sha256": "f81f16e7bedd29b218f2ce7143cf7054b7f609e08c3c3783f5efe154b9a5b857",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000219",
+      "issued_kst": "2026-12-13T20:21:27+0900",
+      "month_id": "2026-12",
+      "url": "https://www.cs.toronto.edu/~frank/csc2501/Readings/R1_Turing/Turing-1950.pdf",
+      "source_domain": "www.cs.toronto.edu",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "f39f1b35f8bfdb7e949f738aae0d7527ae4316d3c54398d3d3b245a3e251e2f4",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

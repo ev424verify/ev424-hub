@@ -203,7 +203,7 @@ Historical reference with a recorded revalidation failure:
 
 Latest public document passport as of 2026-12-14 KST:
 
-- [EV424-ENTRY-000218 — A Mathematical Theory of Communication](https://ev424verify.com/?q=EV424-ENTRY-000218)
+- [EV424-ENTRY-000219 — Computing Machinery and Intelligence](https://ev424verify.com/?q=EV424-ENTRY-000219)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000218](https://ev424verify.com/?q=EV424-ENTRY-000218) | `shannon1948.pdf` | Latest document passport as of 2026-12-14 KST |
+| [EV424-ENTRY-000219](https://ev424verify.com/?q=EV424-ENTRY-000219) | `Turing-1950.pdf` | Latest document passport as of 2026-12-14 KST |
+| [EV424-ENTRY-000218](https://ev424verify.com/?q=EV424-ENTRY-000218) | `shannon1948.pdf` | A Mathematical Theory of Communication |
 | [EV424-ENTRY-000217](https://ev424verify.com/?q=EV424-ENTRY-000217) | `Turing_Paper_1936.pdf` | On Computable Numbers, with an Application to the Entscheidungsproblem |
 | [EV424-ENTRY-000216](https://ev424verify.com/?q=EV424-ENTRY-000216) | `TheAnalyticalEngine.pdf` | Sketch of the Analytical Engine Invented by Charles Babbage |
 | [EV424-ENTRY-000215](https://ev424verify.com/?q=EV424-ENTRY-000215) | `1706.03762v1` | Attention Is All You Need |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000212](https://ev424verify.com/?q=EV424-ENTRY-000212) | `0211159v1` | The entropy formula for the Ricci flow and its geometric applications |
 | [EV424-ENTRY-000211](https://ev424verify.com/?q=EV424-ENTRY-000211) | `10552b.pdf` | An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation |
 | [EV424-ENTRY-000210](https://ev424verify.com/?q=EV424-ENTRY-000210) | `2407.11695v2` | Non-rigidly rotating stationary cylindrical dust spacetimes |
-| [EV424-ENTRY-000209](https://ev424verify.com/?q=EV424-ENTRY-000209) | `2612.0001.pdf` | The Motion of a Small Charged Black Hole in Electrovacuum: A First-Order Derivation, Second-Order Structure, and an Exact-Solution Test |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 

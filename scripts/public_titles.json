@@ -1503,5 +1503,12 @@
     "title_en": "A Mathematical Theory of Communication",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://web.mit.edu/6.441/spring05/reading/shannon1948.pdf"
+  },
+  "EV424-ENTRY-000219": {
+    "filename": "Turing-1950.pdf",
+    "fingerprint": "f2d8540600ca8a94897ce7eaf35d99d336d4b39191fee4481696487c2369b3b4",
+    "title_en": "Computing Machinery and Intelligence",
+    "title_origin": "descriptive_label",
+    "title_evidence_url": "https://www.cs.toronto.edu/~frank/csc2501/Readings/R1_Turing/Turing-1950.pdf"
   }
 }

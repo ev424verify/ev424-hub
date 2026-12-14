@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "a05cf5ec115031e776468ab9a06a5583f4d14d473a7399499623a51a1729f104",
-  "count": 214,
+  "input_revision": "3d9f056d545fa3357fe6ab902f4e34edfa145a22a006c05e28588db11af9487c",
+  "count": 215,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "7db54aaab029ab7e2657832218f39659a06210114a4cefe0fe8b6fe5ea98c256",
+  "source_catalog_sha256": "f32ccd2d9f8b52d2611bc4b9ec6a39deed604a7725705bea428ea8de2d893513",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -13108,6 +13108,49 @@
           "role": "entry_json",
           "value": "3d0f3383e208f21e58806438fe1c36c730c3e880b8fc5972d01244b8732f89e4",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000218.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000219",
+      "month": "2026-12",
+      "title_en": "Computing Machinery and Intelligence",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://www.cs.toronto.edu/~frank/csc2501/Readings/R1_Turing/Turing-1950.pdf",
+      "filename": "Turing-1950.pdf",
+      "source_url": "https://www.cs.toronto.edu/~frank/csc2501/Readings/R1_Turing/Turing-1950.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000219",
+      "json_url": "/public_data/entries/EV424-ENTRY-000219.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000219.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000219",
+        "Computing Machinery and Intelligence",
+        "Turing-1950.pdf",
+        "https://www.cs.toronto.edu/~frank/csc2501/Readings/R1_Turing/Turing-1950.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "f2d8540600ca8a94897ce7eaf35d99d336d4b39191fee4481696487c2369b3b4",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000219.json",
+          "date": "2026-12-13T20:21:27+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "f39f1b35f8bfdb7e949f738aae0d7527ae4316d3c54398d3d3b245a3e251e2f4",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000219.json",
+          "date": "2026-12-13T20:21:27+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "f4c867cf5c02ec7efdf89836d9ff6025978e8952b81a1b8e28d46839346278ed",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000219.json",
           "date": null
         }
       ]
