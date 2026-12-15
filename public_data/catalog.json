@@ -2622,6 +2622,18 @@
       "result_rep_sha256": "a0d0394296388c8a4388ee73acc399fff047fb691a4823469fe12642314c7c5c",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000224",
+      "issued_kst": "2026-12-15T23:56:17+0900",
+      "month_id": "2026-12",
+      "url": "https://complexanalysis.org/howell-complex-analysis-web.pdf",
+      "source_domain": "complexanalysis.org",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "e67b5a19e6be3cf877de8adb50766b7c70f193e659b20b69df2c8c1ade942f1e",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

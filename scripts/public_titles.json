@@ -1538,5 +1538,12 @@
     "title_en": "Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://www.gfdl.noaa.gov/bibliography/related_files/sm6701.pdf"
+  },
+  "EV424-ENTRY-000224": {
+    "filename": "howell-complex-analysis-web.pdf",
+    "fingerprint": "7d494e3ebcecb0654ba4d7d325987aa7292b030dd461796963fc4e1e4a5102ce",
+    "title_en": "Complex Analysis",
+    "title_origin": "publisher_title",
+    "title_evidence_url": "https://complexanalysis.org/web/root-1-2-2.html"
   }
 }
