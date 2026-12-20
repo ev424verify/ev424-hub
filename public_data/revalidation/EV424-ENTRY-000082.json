@@ -168,6 +168,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "5648867",
       "source_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:22:19+09:00",
+      "effective_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "05a5eb4fff82710fafa5639deb2127d531b297fd6f6d93af58e72a2869926a18",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000082.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:31:23+09:00",
+      "observed_sha256": "05a5eb4fff82710fafa5639deb2127d531b297fd6f6d93af58e72a2869926a18",
+      "prev_ledger_sha256": "a57fd95d60ac1029cece939b8dc24b68dd22a749799c3b99145ef739b755d4b4",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "5648867",
+      "source_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf"
     }
   ],
   "fingerprint_sha256": "05a5eb4fff82710fafa5639deb2127d531b297fd6f6d93af58e72a2869926a18",

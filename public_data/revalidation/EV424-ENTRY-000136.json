@@ -124,6 +124,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "308385",
       "source_url": "https://www.cisa.gov/sites/default/files/publications/Online%2520Gaming_0.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:22:50+09:00",
+      "effective_url": "https://www.cisa.gov/sites/default/files/publications/Online%2520Gaming_0.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "6c72c53eb58fa08f3d779ade73aeceeae3538768562bbd627dfd850268068841",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000136.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:31:48+09:00",
+      "observed_sha256": "6c72c53eb58fa08f3d779ade73aeceeae3538768562bbd627dfd850268068841",
+      "prev_ledger_sha256": "0654bc91e8575daaff09da9dc11b327fb1f0ed0d6491ea58254f1bfe7191fa01",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "308385",
+      "source_url": "https://www.cisa.gov/sites/default/files/publications/Online%2520Gaming_0.pdf"
     }
   ],
   "fingerprint_sha256": "6c72c53eb58fa08f3d779ade73aeceeae3538768562bbd627dfd850268068841",

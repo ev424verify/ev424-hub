@@ -18,6 +18,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "100586",
       "source_url": "https://ev424verify.com/public_docs/EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:17:29+09:00",
+      "effective_url": "https://ev424verify.com/public_docs/EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "7db7b9b8368868c6abb1a84f9badb269fd3aed40a33f5030830c12af30177a16",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000205.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:28:05+09:00",
+      "observed_sha256": "7db7b9b8368868c6abb1a84f9badb269fd3aed40a33f5030830c12af30177a16",
+      "prev_ledger_sha256": "48900278cca2522d95725705352fcf4c7c3827938c96e32a01853495e6cb1ba2",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "100586",
+      "source_url": "https://ev424verify.com/public_docs/EV424_Invariant_Subspace_Lean_Replay_EN_v1.2.pdf"
     }
   ],
   "fingerprint_sha256": "7db7b9b8368868c6abb1a84f9badb269fd3aed40a33f5030830c12af30177a16",

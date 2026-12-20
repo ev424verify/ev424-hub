@@ -36,6 +36,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "28808",
       "source_url": "https://zenodo.org/records/24578086/files/EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf?download=1"
+    },
+    {
+      "content_type": "application/octet-stream",
+      "due_at_kst": "2026-12-21T00:20:15+09:00",
+      "effective_url": "https://zenodo.org/records/24578086/files/EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf?download=1",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "04ab89876545c47fd02291105f0583df55386e3f98989a52e8eda5529b7b7f57",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000201.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:28:57+09:00",
+      "observed_sha256": "04ab89876545c47fd02291105f0583df55386e3f98989a52e8eda5529b7b7f57",
+      "prev_ledger_sha256": "713ae5116617cbd0ec68cb46068d1d052f801d1bb86a3ab8a1341c80d122e44e",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "28808",
+      "source_url": "https://zenodo.org/records/24578086/files/EV424_AGENT_SCALE_01_R2_Public_EN_v1.0_Rev3.pdf?download=1"
     }
   ],
   "fingerprint_sha256": "04ab89876545c47fd02291105f0583df55386e3f98989a52e8eda5529b7b7f57",

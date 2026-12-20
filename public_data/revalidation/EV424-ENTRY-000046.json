@@ -1,5 +1,6 @@
 {
   "entry_id": "EV424-ENTRY-000046",
+  "ev424_fail_meaning": "SOURCE_OBJECT_NOT_REPRODUCED_UNDER_7D_REVALIDATION_POLICY",
   "events": [
     {
       "checks": [
@@ -190,10 +191,42 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "129893",
       "source_url": "https://www.irs.gov/pub/irs-pdf/fw4p.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:21:47+09:00",
+      "effective_url": "https://www.irs.gov/pub/irs-pdf/fw4p.pdf",
+      "ev424_fail_meaning": "SOURCE_OBJECT_NOT_REPRODUCED_UNDER_7D_REVALIDATION_POLICY",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "48f3f39792561252fa7665e0f9751cd0fccf3bd46f1331a33c4f589e8491d441",
+      "fail_label": "EV424_7D_REVALIDATION_FAIL_RECORDED",
+      "fail_reason": "SHA256_MISMATCH",
+      "final_status": "FAIL",
+      "future_7d_revalidation_action": "SKIP_UNLESS_NEW_SOURCE_OBJECT_OR_HUMAN_REOPEN_APPROVAL",
+      "http_code": "200",
+      "native_check": "SHA256_MISMATCH",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:30:09+09:00",
+      "observed_sha256": "61b3debdef79ac2fe5f556092ad90296ddf8ad6e70ca397dc7bc901d997db578",
+      "prev_ledger_sha256": "11e77fb2e62e9dcf22e81ee6b57932f360067420406c6b3ed73943c40d3a8e9c",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "126522",
+      "skip_label": "EV424_7D_REVALIDATION_SKIP_AFTER_FAIL_RECORD",
+      "source_url": "https://www.irs.gov/pub/irs-pdf/fw4p.pdf"
     }
   ],
+  "fail_record_label": "EV424_7D_REVALIDATION_FAIL_RECORDED",
+  "fail_recorded_at_kst": "2026-12-21T00:30:09+09:00",
   "fingerprint_sha256": "48f3f39792561252fa7665e0f9751cd0fccf3bd46f1331a33c4f589e8491d441",
+  "future_7d_revalidation_action": "SKIP_UNLESS_NEW_SOURCE_OBJECT_OR_HUMAN_REOPEN_APPROVAL",
   "issued_date": "2026-03-10T17:42:53+0900",
+  "last_current_sha12": "61b3debdef79",
+  "last_expected_sha12": "48f3f3979256",
+  "last_fail_reason": "SHA256_MISMATCH",
+  "last_public_surface": "EV424-ENTRY-000046 FAIL REASON=SHA256_MISMATCH EXPECTED_SHA12=48f3f3979256 CURRENT_SHA12=61b3debdef79 LABEL=EV424_7D_REVALIDATION_FAIL_RECORDED SKIP_LABEL=EV424_7D_REVALIDATION_SKIP_AFTER_FAIL_RECORD OBSERVED_AT=2026-12-21T00:30:09+09:00",
   "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "revalidation_skip_after_fail_record": "YES",
+  "revalidation_skip_label": "EV424_7D_REVALIDATION_SKIP_AFTER_FAIL_RECORD",
   "source_url": "https://www.irs.gov/pub/irs-pdf/fw4p.pdf"
 }

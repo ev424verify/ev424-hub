@@ -146,6 +146,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "1004088",
       "source_url": "https://www.cisa.gov/sites/default/files/publications/dhs-risk-lexicon-2010_0.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:22:32+09:00",
+      "effective_url": "https://www.cisa.gov/sites/default/files/publications/dhs-risk-lexicon-2010_0.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "7499cc2bebb5981c43667e64b04b377e2a33d880bff8658ea573b3db730c7c76",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000099.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:31:34+09:00",
+      "observed_sha256": "7499cc2bebb5981c43667e64b04b377e2a33d880bff8658ea573b3db730c7c76",
+      "prev_ledger_sha256": "e31552b0f18b6a2d63c83568e6ef12f391208c38531397fa4d5b26d9264b6d1a",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "1004088",
+      "source_url": "https://www.cisa.gov/sites/default/files/publications/dhs-risk-lexicon-2010_0.pdf"
     }
   ],
   "fingerprint_sha256": "7499cc2bebb5981c43667e64b04b377e2a33d880bff8658ea573b3db730c7c76",

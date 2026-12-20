@@ -18,6 +18,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "167356",
       "source_url": "https://content.spacex.com/cms-assets/assets/SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:17:31+09:00",
+      "effective_url": "https://content.spacex.com/cms-assets/assets/SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "ce1af25710ba2b717a877c15b48eb4918d117fe815286786d7bd9097c9cfc6a4",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000206.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:28:06+09:00",
+      "observed_sha256": "ce1af25710ba2b717a877c15b48eb4918d117fe815286786d7bd9097c9cfc6a4",
+      "prev_ledger_sha256": "d48b0c009a6914eeddf7e6ce693a4c2da531cddbe90efb48ada42403716f7c11",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "167356",
+      "source_url": "https://content.spacex.com/cms-assets/assets/SpaceX%20Letter%20to%20Commission%20SU26-22%20-Final%20(letter%20only).pdf"
     }
   ],
   "fingerprint_sha256": "ce1af25710ba2b717a877c15b48eb4918d117fe815286786d7bd9097c9cfc6a4",

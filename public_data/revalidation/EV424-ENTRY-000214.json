@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000214",
-  "issued_date": "2026-12-13T09:45:23+0900",
-  "source_url": "https://arxiv.org/pdf/math/0307245v1",
+  "events": [
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-20T09:45:23+09:00",
+      "effective_url": "https://arxiv.org/pdf/math/0307245v1",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "460606386f35a6b719970471a94452ecea7769e8c2caeff8820b8a483aebe0c6",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000214.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:27:43+09:00",
+      "observed_sha256": "460606386f35a6b719970471a94452ecea7769e8c2caeff8820b8a483aebe0c6",
+      "prev_ledger_sha256": "c0c824f12f65864456646c1065d4bd3f6c27a7c65b769382dcb5f935840eee9e",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "110519",
+      "source_url": "https://arxiv.org/pdf/math/0307245v1"
+    }
+  ],
   "fingerprint_sha256": "460606386f35a6b719970471a94452ecea7769e8c2caeff8820b8a483aebe0c6",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-12-13T09:45:23+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://arxiv.org/pdf/math/0307245v1"
 }

@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000220",
-  "issued_date": "2026-12-13T20:21:42+0900",
-  "source_url": "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf",
+  "events": [
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-20T20:21:42+09:00",
+      "effective_url": "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "ae7efb8fdad2045dcfcf84811d20651aef448495c8b0dbf4461624996b1b6ea8",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000220.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:27:56+09:00",
+      "observed_sha256": "ae7efb8fdad2045dcfcf84811d20651aef448495c8b0dbf4461624996b1b6ea8",
+      "prev_ledger_sha256": "fd78bdabd1483c446f43f5718da40a6512ee5856f28ca41feaff9bfc6d8a08b6",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "110779",
+      "source_url": "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf"
+    }
+  ],
   "fingerprint_sha256": "ae7efb8fdad2045dcfcf84811d20651aef448495c8b0dbf4461624996b1b6ea8",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-12-13T20:21:42+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf"
 }

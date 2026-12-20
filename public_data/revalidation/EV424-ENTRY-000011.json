@@ -245,6 +245,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "390677",
       "source_url": "https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:21:24+09:00",
+      "effective_url": "https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "aa5dcf898c4fa076c86193aaf7023f38380a395e5f495d361de06f665225dee3",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000011.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:29:12+09:00",
+      "observed_sha256": "aa5dcf898c4fa076c86193aaf7023f38380a395e5f495d361de06f665225dee3",
+      "prev_ledger_sha256": "0aa3cebb5961736716be67515f05ff6eb4af027b200040ad42c9132eb9deeec6",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "390677",
+      "source_url": "https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf"
     }
   ],
   "fingerprint_sha256": "aa5dcf898c4fa076c86193aaf7023f38380a395e5f495d361de06f665225dee3",

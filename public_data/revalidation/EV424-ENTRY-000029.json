@@ -223,6 +223,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "5307245",
       "source_url": "https://www.ncsc.gov.uk/files/ncsc-annual-review-2025.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:21:36+09:00",
+      "effective_url": "https://www.ncsc.gov.uk/files/ncsc-annual-review-2025.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "95c17767c4776e7dce06d50902f14479c972c0510f478c3c654cc78d8ae254ec",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000029.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:29:30+09:00",
+      "observed_sha256": "95c17767c4776e7dce06d50902f14479c972c0510f478c3c654cc78d8ae254ec",
+      "prev_ledger_sha256": "9aaff8d07f2f7c6da990bc365f7de18f1182c017a74b3bfb37a85773c7bdda35",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "5307245",
+      "source_url": "https://www.ncsc.gov.uk/files/ncsc-annual-review-2025.pdf"
     }
   ],
   "fingerprint_sha256": "95c17767c4776e7dce06d50902f14479c972c0510f478c3c654cc78d8ae254ec",

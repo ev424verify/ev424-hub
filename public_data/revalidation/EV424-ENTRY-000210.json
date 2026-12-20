@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000210",
-  "issued_date": "2026-12-09T21:58:08+0900",
-  "source_url": "https://arxiv.org/pdf/2407.11695v2",
+  "events": [
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-16T21:58:08+09:00",
+      "effective_url": "https://arxiv.org/pdf/2407.11695v2",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "95e0766f72ca2d8a7637224cfacf03bb450b3591b196716043473dd3e2f34ca0",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000210.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:27:40+09:00",
+      "observed_sha256": "95e0766f72ca2d8a7637224cfacf03bb450b3591b196716043473dd3e2f34ca0",
+      "prev_ledger_sha256": "d54e0e946084f69ce7501d860873bc93dc0901ff6b0d77428d354600fea9ce07",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "200581",
+      "source_url": "https://arxiv.org/pdf/2407.11695v2"
+    }
+  ],
   "fingerprint_sha256": "95e0766f72ca2d8a7637224cfacf03bb450b3591b196716043473dd3e2f34ca0",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-12-09T21:58:08+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://arxiv.org/pdf/2407.11695v2"
 }

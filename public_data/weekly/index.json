@@ -1,6 +1,6 @@
 {
   "type": "weekly_index_v1",
-  "updated_kst": "2026-12-14T00:24:51+09:00",
+  "updated_kst": "2026-12-21T00:33:27+09:00",
   "weeks": [
     {
       "href": "/public_data/weekly/EV424-WEEK-2026-05.json",
@@ -157,7 +157,13 @@
       "issued_kst": "2026-12-07T00:10:00+09:00",
       "manifest_sha256_file": "EV424-WEEK-2026-50.manifest.sha256",
       "week_id": "EV424-WEEK-2026-50"
+    },
+    {
+      "href": "/public_data/weekly/EV424-WEEK-2026-51.json",
+      "issued_kst": "2026-12-14T00:10:00+09:00",
+      "manifest_sha256_file": "EV424-WEEK-2026-51.manifest.sha256",
+      "week_id": "EV424-WEEK-2026-51"
     }
   ],
-  "weeks_n": 25
+  "weeks_n": 26
 }

@@ -109,6 +109,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "14701287",
       "source_url": "https://cdn.openai.com/pdf/oai_nonprofit-jam-report.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:24:00+09:00",
+      "effective_url": "https://cdn.openai.com/pdf/oai_nonprofit-jam-report.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "0275de148b5c60c65051814a5fb6655ce6d6a06f67319ace64648df81ca46275",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000174.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:33:11+09:00",
+      "observed_sha256": "0275de148b5c60c65051814a5fb6655ce6d6a06f67319ace64648df81ca46275",
+      "prev_ledger_sha256": "5c7e042894b8f4e5140a7b9c034a51cf48a012b3f72e176790ff301483911a85",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "14701287",
+      "source_url": "https://cdn.openai.com/pdf/oai_nonprofit-jam-report.pdf"
     }
   ],
   "fingerprint_sha256": "0275de148b5c60c65051814a5fb6655ce6d6a06f67319ace64648df81ca46275",

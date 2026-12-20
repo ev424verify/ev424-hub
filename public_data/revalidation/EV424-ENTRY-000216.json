@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000216",
-  "issued_date": "2026-12-13T20:20:40+0900",
-  "source_url": "https://www.cs.ox.ac.uk/RIMC-Y9-2021/LovelaceProgramme/TheAnalyticalEngine.pdf",
+  "events": [
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-20T20:20:40+09:00",
+      "effective_url": "https://www.cs.ox.ac.uk/RIMC-Y9-2021/LovelaceProgramme/TheAnalyticalEngine.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "1a173ddf96095c4646bf12c9cc2fbe8f350d311075d2d51379cc0f0c8a56c89c",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000216.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:27:50+09:00",
+      "observed_sha256": "1a173ddf96095c4646bf12c9cc2fbe8f350d311075d2d51379cc0f0c8a56c89c",
+      "prev_ledger_sha256": "d4c185f3f7249dd8053d657866887abdfd09bf9d6e6f9245c5ab72b1a10d5b55",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "1195802",
+      "source_url": "https://www.cs.ox.ac.uk/RIMC-Y9-2021/LovelaceProgramme/TheAnalyticalEngine.pdf"
+    }
+  ],
   "fingerprint_sha256": "1a173ddf96095c4646bf12c9cc2fbe8f350d311075d2d51379cc0f0c8a56c89c",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-12-13T20:20:40+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://www.cs.ox.ac.uk/RIMC-Y9-2021/LovelaceProgramme/TheAnalyticalEngine.pdf"
 }

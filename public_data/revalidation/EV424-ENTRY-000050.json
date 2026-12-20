@@ -190,6 +190,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "6921704",
       "source_url": "https://www.linuxfoundation.org/hubfs/Publications/2025%20Linux%20Foundation%20Annual%20Report_121825a_lr.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:21:51+09:00",
+      "effective_url": "https://www.linuxfoundation.org/hubfs/Publications/2025%20Linux%20Foundation%20Annual%20Report_121825a_lr.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "119bade3f50ca2bea338c0c97ede5267e8c55c85799ffa038e9e05d3f740c024",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000050.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:30:11+09:00",
+      "observed_sha256": "119bade3f50ca2bea338c0c97ede5267e8c55c85799ffa038e9e05d3f740c024",
+      "prev_ledger_sha256": "9ff78d09b067e99a582cfed6aa7e72b9b76cb1887197b2825e5f619b33c97b34",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "6921704",
+      "source_url": "https://www.linuxfoundation.org/hubfs/Publications/2025%20Linux%20Foundation%20Annual%20Report_121825a_lr.pdf"
     }
   ],
   "fingerprint_sha256": "119bade3f50ca2bea338c0c97ede5267e8c55c85799ffa038e9e05d3f740c024",

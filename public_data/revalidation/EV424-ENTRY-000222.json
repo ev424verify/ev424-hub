@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000222",
-  "issued_date": "2026-12-13T20:22:39+0900",
-  "source_url": "https://www-formal.stanford.edu/jmc/recursive.pdf",
+  "events": [
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-20T20:22:39+09:00",
+      "effective_url": "https://www-formal.stanford.edu/jmc/recursive.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "3d981849e59505eff3f14397a177b409f5d978d43d114bdd67c956e74320fc92",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000222.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:28:01+09:00",
+      "observed_sha256": "3d981849e59505eff3f14397a177b409f5d978d43d114bdd67c956e74320fc92",
+      "prev_ledger_sha256": "1ce765298287204c014ea7254e09014b2add7e560ef92adf29caef1e305bdaa3",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "219563",
+      "source_url": "https://www-formal.stanford.edu/jmc/recursive.pdf"
+    }
+  ],
   "fingerprint_sha256": "3d981849e59505eff3f14397a177b409f5d978d43d114bdd67c956e74320fc92",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-12-13T20:22:39+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://www-formal.stanford.edu/jmc/recursive.pdf"
 }

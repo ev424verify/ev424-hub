@@ -179,6 +179,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "538197",
       "source_url": "https://www.cisa.gov/sites/default/files/2025-01/JCDC%20AI%20Playbook_1.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:22:10+09:00",
+      "effective_url": "https://www.cisa.gov/sites/default/files/2025-01/JCDC%20AI%20Playbook_1.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "b0d195b7bd6da444f128443c4767f1a2d2d02711f7a168e7356d3e6cbe3f25fa",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000074.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:30:30+09:00",
+      "observed_sha256": "b0d195b7bd6da444f128443c4767f1a2d2d02711f7a168e7356d3e6cbe3f25fa",
+      "prev_ledger_sha256": "a38f5897cbe7a0fe275eb3785f6f1abffe620c032c6693f55188921688167658",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "538197",
+      "source_url": "https://www.cisa.gov/sites/default/files/2025-01/JCDC%20AI%20Playbook_1.pdf"
     }
   ],
   "fingerprint_sha256": "b0d195b7bd6da444f128443c4767f1a2d2d02711f7a168e7356d3e6cbe3f25fa",

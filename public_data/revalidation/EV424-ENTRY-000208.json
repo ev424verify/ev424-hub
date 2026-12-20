@@ -18,6 +18,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "2812139",
       "source_url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:19:48+09:00",
+      "effective_url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "9332bd3072e78f19074282832f907fed31a00508e4400a5c2db6edb42b80a8ad",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000208.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:28:07+09:00",
+      "observed_sha256": "9332bd3072e78f19074282832f907fed31a00508e4400a5c2db6edb42b80a8ad",
+      "prev_ledger_sha256": "f7f45c6a4fc199d1c50e0c960ca66d711a1385c9b87c6c41f19f26a6755b703d",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "2812139",
+      "source_url": "https://ev424verify.com/public_docs/EV424_Riemann_Principle_20261206_EN_Public_Original.pdf"
     }
   ],
   "fingerprint_sha256": "9332bd3072e78f19074282832f907fed31a00508e4400a5c2db6edb42b80a8ad",

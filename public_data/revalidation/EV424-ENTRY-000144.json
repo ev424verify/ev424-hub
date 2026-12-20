@@ -95,6 +95,24 @@
       "scope": "integrity_and_reproducibility_only",
       "size": "200970",
       "source_url": "https://www.ema.europa.eu/en/documents/other/overview-comments-received-draft-guideline-procedure-eu-guidelines-and-related-documents-within-pharmaceutical-legislative-framework_en.pdf"
+    },
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-21T00:19:52+09:00",
+      "effective_url": "https://www.ema.europa.eu/en/documents/other/overview-comments-received-draft-guideline-procedure-eu-guidelines-and-related-documents-within-pharmaceutical-legislative-framework_en.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "0f321059a2f330b43193ddc03ea9987aa772c7365a130bbbbc9210b50a3cb19e",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000144.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:28:10+09:00",
+      "observed_sha256": "0f321059a2f330b43193ddc03ea9987aa772c7365a130bbbbc9210b50a3cb19e",
+      "prev_ledger_sha256": "5c4b97e81057fe8445a1cac46edc479adba545a8beb50b0b5cf062d21e0c770f",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "200970",
+      "source_url": "https://www.ema.europa.eu/en/documents/other/overview-comments-received-draft-guideline-procedure-eu-guidelines-and-related-documents-within-pharmaceutical-legislative-framework_en.pdf"
     }
   ],
   "fingerprint_sha256": "0f321059a2f330b43193ddc03ea9987aa772c7365a130bbbbc9210b50a3cb19e",

@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000209",
-  "issued_date": "2026-12-09T12:46:43+0900",
-  "source_url": "https://dongxiv.org/pdf/2612.0001.pdf",
+  "events": [
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-16T12:46:43+09:00",
+      "effective_url": "https://dongxiv.org/pdf/2612.0001.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "3fc75a595443a77a68b024bba63d63ee94fbca140831498345ad75895d8360bc",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000209.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:27:40+09:00",
+      "observed_sha256": "3fc75a595443a77a68b024bba63d63ee94fbca140831498345ad75895d8360bc",
+      "prev_ledger_sha256": "1e830a81643ee6b81fbca141f0bb2d3b77b91f7f80efd3cd2d0605268412fe3d",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "1576322",
+      "source_url": "https://dongxiv.org/pdf/2612.0001.pdf"
+    }
+  ],
   "fingerprint_sha256": "3fc75a595443a77a68b024bba63d63ee94fbca140831498345ad75895d8360bc",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-12-09T12:46:43+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://dongxiv.org/pdf/2612.0001.pdf"
 }

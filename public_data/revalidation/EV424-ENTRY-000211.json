@@ -1,8 +1,27 @@
 {
   "entry_id": "EV424-ENTRY-000211",
-  "issued_date": "2026-12-10T10:53:07+0900",
-  "source_url": "https://lygeros.org/wp-content/uploads/root/10552b.pdf",
+  "events": [
+    {
+      "content_type": "application/pdf",
+      "due_at_kst": "2026-12-17T10:53:07+09:00",
+      "effective_url": "https://lygeros.org/wp-content/uploads/root/10552b.pdf",
+      "event_type": "7D_REVALIDATION",
+      "executor": "7D_DUE_SCAN_EXECUTOR_V1",
+      "expected_sha256": "d4d7134316449918621493bf93db2215cda5b257dbdec65d77087b4444b6cd1a",
+      "final_status": "PASS",
+      "http_code": "200",
+      "native_check": "EV424-ENTRY-000211.download: OK",
+      "note": "7D scheduled re-validation executed by source re-download and SHA256 comparison.",
+      "observed_at_kst": "2026-12-21T00:27:42+09:00",
+      "observed_sha256": "d4d7134316449918621493bf93db2215cda5b257dbdec65d77087b4444b6cd1a",
+      "prev_ledger_sha256": "65dc92c2fb11e9afbbfc965c39099e2eeebebcab88b0361c96e56fb365fb5461",
+      "scope": "integrity_and_reproducibility_only",
+      "size": "421214",
+      "source_url": "https://lygeros.org/wp-content/uploads/root/10552b.pdf"
+    }
+  ],
   "fingerprint_sha256": "d4d7134316449918621493bf93db2215cda5b257dbdec65d77087b4444b6cd1a",
-  "revalidation_policy": "NONE",
-  "events": []
+  "issued_date": "2026-12-10T10:53:07+0900",
+  "revalidation_policy": "EV424_POLICY_7D_REVALIDATION_PASS_FAIL_ONLY_V2",
+  "source_url": "https://lygeros.org/wp-content/uploads/root/10552b.pdf"
 }
