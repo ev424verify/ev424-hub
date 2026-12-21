@@ -1545,5 +1545,12 @@
     "title_en": "Complex Analysis",
     "title_origin": "publisher_title",
     "title_evidence_url": "https://complexanalysis.org/web/root-1-2-2.html"
+  },
+  "EV424-ENTRY-000225": {
+    "filename": "2509.07745",
+    "fingerprint": "2315d6770c8bb446fa14e3735602187031f613196b6af1dafc225e1d29ee6e78",
+    "title_en": "Testing the problem of time with cold atoms",
+    "title_origin": "publisher_title",
+    "title_evidence_url": "https://arxiv.org/abs/2509.07745v3"
   }
 }

@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "70890ec5769a3a34d350d4d1c00d2faece14e02f1a6f9e1561404c46bfedc345",
-  "count": 220,
+  "input_revision": "780df808f2dcebea738d70a6ee36f748af560f9d0d9670b102bb3b193534cb70",
+  "count": 221,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "9f14e22a71082764976f508a3e59ae23ed067187f6e244955f34ede368a900e3",
+  "source_catalog_sha256": "4a27b4149d88fcd3eea39dc3a518a5133f25a32a1659ffe1a434b27a43688869",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -14260,6 +14260,49 @@
           "role": "entry_json",
           "value": "c956c26c01bc7f07e07d1e5a85d8c04d63dec3e7f13f3ef67e9aa9be078061c9",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000224.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000225",
+      "month": "2026-12",
+      "title_en": "Testing the problem of time with cold atoms",
+      "title_ko": null,
+      "title_origin": "publisher_title",
+      "title_language": "en",
+      "title_evidence_url": "https://arxiv.org/abs/2509.07745v3",
+      "filename": "2509.07745",
+      "source_url": "https://arxiv.org/pdf/2509.07745",
+      "receipt_url": "/?q=EV424-ENTRY-000225",
+      "json_url": "/public_data/entries/EV424-ENTRY-000225.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000225.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000225",
+        "Testing the problem of time with cold atoms",
+        "2509.07745",
+        "https://arxiv.org/pdf/2509.07745",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "2315d6770c8bb446fa14e3735602187031f613196b6af1dafc225e1d29ee6e78",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000225.json",
+          "date": "2026-12-21T19:19:44+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "06237301e6e5d9b3d2a1ed6ac7c9784dc79ba11cb7383bbfcf79a47a8bdc9cf3",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000225.json",
+          "date": "2026-12-21T19:19:44+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "89c4045cfd010c0c7df2cdd54141b9f61095aeb3ec2e6d554314c6f380a8226a",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000225.json",
           "date": null
         }
       ]

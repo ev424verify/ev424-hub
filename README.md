@@ -201,9 +201,9 @@ Historical reference with a recorded revalidation failure:
 
 - https://ev424verify.com/?q=EV424-ENTRY-000006
 
-Latest public document passport as of 2026-12-16 KST:
+Latest public document passport as of 2026-12-21 KST:
 
-- [EV424-ENTRY-000224 — Complex Analysis](https://ev424verify.com/?q=EV424-ENTRY-000224)
+- [EV424-ENTRY-000225 — Testing the problem of time with cold atoms](https://ev424verify.com/?q=EV424-ENTRY-000225)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000224](https://ev424verify.com/?q=EV424-ENTRY-000224) | `howell-complex-analysis-web.pdf` | Latest document passport as of 2026-12-16 KST |
+| [EV424-ENTRY-000225](https://ev424verify.com/?q=EV424-ENTRY-000225) | `2509.07745` | Latest document passport as of 2026-12-21 KST |
+| [EV424-ENTRY-000224](https://ev424verify.com/?q=EV424-ENTRY-000224) | `howell-complex-analysis-web.pdf` | Complex Analysis |
 | [EV424-ENTRY-000223](https://ev424verify.com/?q=EV424-ENTRY-000223) | `sm6701.pdf` | Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity |
 | [EV424-ENTRY-000222](https://ev424verify.com/?q=EV424-ENTRY-000222) | `recursive.pdf` | Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I |
 | [EV424-ENTRY-000221](https://ev424verify.com/?q=EV424-ENTRY-000221) | `Samuel:1959.pdf` | Some Studies in Machine Learning Using the Game of Checkers |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000218](https://ev424verify.com/?q=EV424-ENTRY-000218) | `shannon1948.pdf` | A Mathematical Theory of Communication |
 | [EV424-ENTRY-000217](https://ev424verify.com/?q=EV424-ENTRY-000217) | `Turing_Paper_1936.pdf` | On Computable Numbers, with an Application to the Entscheidungsproblem |
 | [EV424-ENTRY-000216](https://ev424verify.com/?q=EV424-ENTRY-000216) | `TheAnalyticalEngine.pdf` | Sketch of the Analytical Engine Invented by Charles Babbage |
-| [EV424-ENTRY-000215](https://ev424verify.com/?q=EV424-ENTRY-000215) | `1706.03762v1` | Attention Is All You Need |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 
