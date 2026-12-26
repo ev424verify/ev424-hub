@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000231",
+  "type": "doc_passport",
+  "source": "STATUTE-98-Pg2280.pdf",
+  "source_label": "EV424",
+  "url": "https://www.govinfo.gov/content/pkg/STATUTE-98/pdf/STATUTE-98-Pg2280.pdf",
+  "issued_date": "2026-12-26T20:57:02+0900",
+  "fingerprint_sha256": "60d486dc827523753bf64f967f4634a55bfef29eadc00ada111b204d52f6faaa",
+  "result_rep_sha256": "b678879c3942bcdebfebae3a3fc5bb564f07e579a77ccf1089226b04f17a9ff7",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       STATUTE-98-Pg2280.pdf\nISSUED_DATE  2026-12-26T20:57:02+0900\nFINGERPRINT  60d486dc827523753bf64f967f4634a55bfef29eadc00ada111b204d52f6faaa\nURL          https://www.govinfo.gov/content/pkg/STATUTE-98/pdf/STATUTE-98-Pg2280.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=b678879c3942bcdebfebae3a3fc5bb564f07e579a77ccf1089226b04f17a9ff7\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

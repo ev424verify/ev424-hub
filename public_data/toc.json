@@ -1,7 +1,7 @@
 {
   "counts": {
     "CHANGELOG": 0,
-    "EVIDENCE": 27,
+    "EVIDENCE": 28,
     "SPEC": 0
   },
   "generated_at": "2026-03-09T08:52:48+09:00",
@@ -88,11 +88,11 @@
     {
       "month": "2026-12",
       "href": "index_2026-12.json",
-      "sha256": "9f7873f7d13b4316c5eaf7795d373b9a45f045044221098525abf23d03a707e6",
+      "sha256": "20fd9e42270414a5a2bca3224e4cbfee568b9924a92dce4ed0c7b68cb08a9307",
       "sha256_file": "index_2026-12.json.sha256",
-      "count": 27,
+      "count": 28,
       "counts": {
-        "EVIDENCE": 27
+        "EVIDENCE": 28
       }
     }
   ],
