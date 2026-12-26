@@ -203,7 +203,7 @@ Historical reference with a recorded revalidation failure:
 
 Latest public document passport as of 2026-12-27 KST:
 
-- [EV424-ENTRY-000231 — National Archives and Records Administration Act of 1984](https://ev424verify.com/?q=EV424-ENTRY-000231)
+- [EV424-ENTRY-000232 — Government in the Sunshine Act](https://ev424verify.com/?q=EV424-ENTRY-000232)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000231](https://ev424verify.com/?q=EV424-ENTRY-000231) | `STATUTE-98-Pg2280.pdf` | Latest document passport as of 2026-12-27 KST |
+| [EV424-ENTRY-000232](https://ev424verify.com/?q=EV424-ENTRY-000232) | `STATUTE-90-Pg1241.pdf` | Latest document passport as of 2026-12-27 KST |
+| [EV424-ENTRY-000231](https://ev424verify.com/?q=EV424-ENTRY-000231) | `STATUTE-98-Pg2280.pdf` | National Archives and Records Administration Act of 1984 |
 | [EV424-ENTRY-000230](https://ev424verify.com/?q=EV424-ENTRY-000230) | `STATUTE-92-Pg2523.pdf` | Presidential Records Act of 1978 |
 | [EV424-ENTRY-000229](https://ev424verify.com/?q=EV424-ENTRY-000229) | `STATUTE-88-Pg1896.pdf` | Privacy Act of 1974 |
 | [EV424-ENTRY-000228](https://ev424verify.com/?q=EV424-ENTRY-000228) | `STATUTE-80-Pg250.pdf` | Freedom of Information Act of 1966 |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000225](https://ev424verify.com/?q=EV424-ENTRY-000225) | `2509.07745` | Testing the problem of time with cold atoms |
 | [EV424-ENTRY-000224](https://ev424verify.com/?q=EV424-ENTRY-000224) | `howell-complex-analysis-web.pdf` | Complex Analysis |
 | [EV424-ENTRY-000223](https://ev424verify.com/?q=EV424-ENTRY-000223) | `sm6701.pdf` | Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity |
-| [EV424-ENTRY-000222](https://ev424verify.com/?q=EV424-ENTRY-000222) | `recursive.pdf` | Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 

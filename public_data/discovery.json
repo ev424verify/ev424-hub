@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "55bd6d4bb0e27c5746a380c232a38419b77b9651313475b87dffcc3b6484d834",
-  "count": 227,
+  "input_revision": "748b12f2a9ed83dc279005606b2b2335daa29b4722f2499a8ee54626d82d6d86",
+  "count": 228,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "b9bde789ee8657759d14ef4e602059901724c744afbf2ca63b4909683f71c08c",
+  "source_catalog_sha256": "ef7f1b3bf32d652007e75e2454e45a6ced0a5e32b0dd2dfe680c154cf23fd8af",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -14561,6 +14561,49 @@
           "role": "entry_json",
           "value": "8530b1fb3c3f5b6444ade48fa14c0c5e0d322430578903a6805d8d35f5054062",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000231.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000232",
+      "month": "2026-12",
+      "title_en": "Government in the Sunshine Act",
+      "title_ko": null,
+      "title_origin": "publisher_title",
+      "title_language": "en",
+      "title_evidence_url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg1241.pdf",
+      "filename": "STATUTE-90-Pg1241.pdf",
+      "source_url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg1241.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000232",
+      "json_url": "/public_data/entries/EV424-ENTRY-000232.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000232.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000232",
+        "Government in the Sunshine Act",
+        "STATUTE-90-Pg1241.pdf",
+        "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg1241.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "0e82c4573cffc82389cd9a0e9c70019fcd8b03cd08bfbd3831169ed18729cc8e",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000232.json",
+          "date": "2026-12-27T00:58:39+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "b8a8581a158462f2b49f3e879b1912c8cfc92a0014ace099923f38ce8b9690e0",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000232.json",
+          "date": "2026-12-27T00:58:39+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "474ce8617ca6c038cbfc170bfdccba681493363572393b1203c1e089152529df",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000232.json",
           "date": null
         }
       ]

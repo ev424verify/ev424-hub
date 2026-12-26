@@ -1594,5 +1594,12 @@
     "title_en": "National Archives and Records Administration Act of 1984",
     "title_origin": "publisher_title",
     "title_evidence_url": "https://www.govinfo.gov/content/pkg/STATUTE-98/pdf/STATUTE-98-Pg2280.pdf"
+  },
+  "EV424-ENTRY-000232": {
+    "filename": "STATUTE-90-Pg1241.pdf",
+    "fingerprint": "0e82c4573cffc82389cd9a0e9c70019fcd8b03cd08bfbd3831169ed18729cc8e",
+    "title_en": "Government in the Sunshine Act",
+    "title_origin": "publisher_title",
+    "title_evidence_url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg1241.pdf"
   }
 }
