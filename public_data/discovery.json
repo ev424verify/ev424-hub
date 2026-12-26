@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "fb8b9812355bb0fd011dfdf4dddbe2f48df1340116becd538c632066b7268e8e",
-  "count": 225,
+  "input_revision": "40fe4ec20ed212904128841c12e80eb50ef18a540e625d59aa2e32cbb91683e1",
+  "count": 226,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "39fce3d2e0cda42fdc5dadfccbc6df09d5e064815796983a5a2fbe2c5b86275f",
+  "source_catalog_sha256": "6617f58fbf197cd50bb86e906703ad6a59993e8a4674fb6ee54ff035d5fdd10e",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -14475,6 +14475,49 @@
           "role": "entry_json",
           "value": "785410869f6eb39998dc857147a6a47ca8887a0b30b682892c33c800cd0b0946",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000229.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000230",
+      "month": "2026-12",
+      "title_en": "Presidential Records Act of 1978",
+      "title_ko": null,
+      "title_origin": "publisher_title",
+      "title_language": "en",
+      "title_evidence_url": "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg2523.pdf",
+      "filename": "STATUTE-92-Pg2523.pdf",
+      "source_url": "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg2523.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000230",
+      "json_url": "/public_data/entries/EV424-ENTRY-000230.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000230.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000230",
+        "Presidential Records Act of 1978",
+        "STATUTE-92-Pg2523.pdf",
+        "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg2523.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "538f47f6026706290ce774cc6edeb92cafecba31bbc35ae2bb78a5c31d218f48",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000230.json",
+          "date": "2026-12-26T18:23:05+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "497939fbfe67b0084a3e678d1defccacc8019a5c2c15e7c28873db56a3992a98",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000230.json",
+          "date": "2026-12-26T18:23:05+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "640614555b4497d529c67777ce6c0987067c90cd0007a1f6c5363d365c348977",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000230.json",
           "date": null
         }
       ]

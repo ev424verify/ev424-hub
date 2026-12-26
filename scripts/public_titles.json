@@ -1580,5 +1580,12 @@
     "title_en": "Privacy Act of 1974",
     "title_origin": "publisher_title",
     "title_evidence_url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1896.pdf"
+  },
+  "EV424-ENTRY-000230": {
+    "filename": "STATUTE-92-Pg2523.pdf",
+    "fingerprint": "538f47f6026706290ce774cc6edeb92cafecba31bbc35ae2bb78a5c31d218f48",
+    "title_en": "Presidential Records Act of 1978",
+    "title_origin": "publisher_title",
+    "title_evidence_url": "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg2523.pdf"
   }
 }
