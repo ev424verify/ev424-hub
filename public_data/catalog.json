@@ -2658,6 +2658,18 @@
       "result_rep_sha256": "5b13c037927f8d78c4585c2582eefb9d9eea6f5537d6ed627e8587905e234660",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000227",
+      "issued_kst": "2026-12-26T13:13:25+0900",
+      "month_id": "2026-12",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1122-2.pdf",
+      "source_domain": "www.govinfo.gov",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "ba96c628a6255e2f7af00959a95a8791c1a3ea744c36ef9abb088dfff3f3b982",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

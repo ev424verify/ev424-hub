@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "0dec1d9225b23a3f3653886924e1524e046376548cbb30f3fd4291e5dde925ae",
-  "count": 222,
+  "input_revision": "5bc0fbcb670cd081d5853a6882a00eaad4c1712331f8900983bf06676bc222bb",
+  "count": 223,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "d173edb935b5fa989f6d2896cb01bb8794919f887a0d5ba4fea200183c29308c",
+  "source_catalog_sha256": "f857353aa3a39aa518183a5e9c7c56cc0cf7280b95424baf5a77067f5eb80aab",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -14346,6 +14346,49 @@
           "role": "entry_json",
           "value": "bdf3e7d6f56293d0be283974438a0e3605d972418ed7898cd4a3c0a3346edaf9",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000226.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000227",
+      "month": "2026-12",
+      "title_en": "National Archives Act of 1934",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://www.archives.gov/about/history/milestones.html",
+      "filename": "STATUTE-48-Pg1122-2.pdf",
+      "source_url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1122-2.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000227",
+      "json_url": "/public_data/entries/EV424-ENTRY-000227.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000227.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000227",
+        "National Archives Act of 1934",
+        "STATUTE-48-Pg1122-2.pdf",
+        "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1122-2.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "ae809eb703f45c1d09212634500029b9a76acd0e979d962f0bdc4069b0f40f64",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000227.json",
+          "date": "2026-12-26T13:13:25+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "ba96c628a6255e2f7af00959a95a8791c1a3ea744c36ef9abb088dfff3f3b982",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000227.json",
+          "date": "2026-12-26T13:13:25+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "74f7acb896d92a9472646cdc8b52a6d68c5b9aa5ad7864f60154b35aaa89c7b2",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000227.json",
           "date": null
         }
       ]
