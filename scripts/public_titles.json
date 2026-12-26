@@ -1573,5 +1573,12 @@
     "title_en": "Freedom of Information Act of 1966",
     "title_origin": "descriptive_label",
     "title_evidence_url": "https://www.archives.gov/press/press-releases/2012-134"
+  },
+  "EV424-ENTRY-000229": {
+    "filename": "STATUTE-88-Pg1896.pdf",
+    "fingerprint": "e7ee29d2c9d09b077dc356a4583a4a008621dce40b0f23fd51e19b5368815d4a",
+    "title_en": "Privacy Act of 1974",
+    "title_origin": "publisher_title",
+    "title_evidence_url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1896.pdf"
   }
 }

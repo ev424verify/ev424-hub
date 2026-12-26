@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "43e3ea15825ad73e3354a69b270a8f5179e323e4b6f374803c550b895ae80c1f",
-  "count": 224,
+  "input_revision": "fb8b9812355bb0fd011dfdf4dddbe2f48df1340116becd538c632066b7268e8e",
+  "count": 225,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "22d4b522e01652a04f885393f1ea1e5c90a26f7dfd3f6f629b7649c27bca661e",
+  "source_catalog_sha256": "39fce3d2e0cda42fdc5dadfccbc6df09d5e064815796983a5a2fbe2c5b86275f",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -14432,6 +14432,49 @@
           "role": "entry_json",
           "value": "30d926451ffcfe4f07a646b9c00bf886f8129f024bca0a35bad49a4a69a68d20",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000228.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000229",
+      "month": "2026-12",
+      "title_en": "Privacy Act of 1974",
+      "title_ko": null,
+      "title_origin": "publisher_title",
+      "title_language": "en",
+      "title_evidence_url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1896.pdf",
+      "filename": "STATUTE-88-Pg1896.pdf",
+      "source_url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1896.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000229",
+      "json_url": "/public_data/entries/EV424-ENTRY-000229.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000229.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000229",
+        "Privacy Act of 1974",
+        "STATUTE-88-Pg1896.pdf",
+        "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1896.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "e7ee29d2c9d09b077dc356a4583a4a008621dce40b0f23fd51e19b5368815d4a",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000229.json",
+          "date": "2026-12-26T16:51:56+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "60280306406f7438de713ea53f5f5f257c793a8ad6f8d4380ee5458fee3f0806",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000229.json",
+          "date": "2026-12-26T16:51:56+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "785410869f6eb39998dc857147a6a47ca8887a0b30b682892c33c800cd0b0946",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000229.json",
           "date": null
         }
       ]

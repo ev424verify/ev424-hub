@@ -203,7 +203,7 @@ Historical reference with a recorded revalidation failure:
 
 Latest public document passport as of 2026-12-26 KST:
 
-- [EV424-ENTRY-000228 — Freedom of Information Act of 1966](https://ev424verify.com/?q=EV424-ENTRY-000228)
+- [EV424-ENTRY-000229 — Privacy Act of 1974](https://ev424verify.com/?q=EV424-ENTRY-000229)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000228](https://ev424verify.com/?q=EV424-ENTRY-000228) | `STATUTE-80-Pg250.pdf` | Latest document passport as of 2026-12-26 KST |
+| [EV424-ENTRY-000229](https://ev424verify.com/?q=EV424-ENTRY-000229) | `STATUTE-88-Pg1896.pdf` | Latest document passport as of 2026-12-26 KST |
+| [EV424-ENTRY-000228](https://ev424verify.com/?q=EV424-ENTRY-000228) | `STATUTE-80-Pg250.pdf` | Freedom of Information Act of 1966 |
 | [EV424-ENTRY-000227](https://ev424verify.com/?q=EV424-ENTRY-000227) | `STATUTE-48-Pg1122-2.pdf` | National Archives Act of 1934 |
 | [EV424-ENTRY-000226](https://ev424verify.com/?q=EV424-ENTRY-000226) | `STATUTE-72-Pg426-2.pdf` | National Aeronautics and Space Act of 1958 |
 | [EV424-ENTRY-000225](https://ev424verify.com/?q=EV424-ENTRY-000225) | `2509.07745` | Testing the problem of time with cold atoms |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000222](https://ev424verify.com/?q=EV424-ENTRY-000222) | `recursive.pdf` | Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I |
 | [EV424-ENTRY-000221](https://ev424verify.com/?q=EV424-ENTRY-000221) | `Samuel:1959.pdf` | Some Studies in Machine Learning Using the Game of Checkers |
 | [EV424-ENTRY-000220](https://ev424verify.com/?q=EV424-ENTRY-000220) | `dartmouth.pdf` | A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence |
-| [EV424-ENTRY-000219](https://ev424verify.com/?q=EV424-ENTRY-000219) | `Turing-1950.pdf` | Computing Machinery and Intelligence |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 

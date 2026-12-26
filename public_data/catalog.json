@@ -2682,6 +2682,18 @@
       "result_rep_sha256": "8c5315b03ceb916eaac794d526d59aef71bd7703a8b2a1a39d3962636d9787f8",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000229",
+      "issued_kst": "2026-12-26T16:51:56+0900",
+      "month_id": "2026-12",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg1896.pdf",
+      "source_domain": "www.govinfo.gov",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "60280306406f7438de713ea53f5f5f257c793a8ad6f8d4380ee5458fee3f0806",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }
