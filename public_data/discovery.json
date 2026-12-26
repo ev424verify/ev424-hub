@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "5bc0fbcb670cd081d5853a6882a00eaad4c1712331f8900983bf06676bc222bb",
-  "count": 223,
+  "input_revision": "43e3ea15825ad73e3354a69b270a8f5179e323e4b6f374803c550b895ae80c1f",
+  "count": 224,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "f857353aa3a39aa518183a5e9c7c56cc0cf7280b95424baf5a77067f5eb80aab",
+  "source_catalog_sha256": "22d4b522e01652a04f885393f1ea1e5c90a26f7dfd3f6f629b7649c27bca661e",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -14389,6 +14389,49 @@
           "role": "entry_json",
           "value": "74f7acb896d92a9472646cdc8b52a6d68c5b9aa5ad7864f60154b35aaa89c7b2",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000227.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000228",
+      "month": "2026-12",
+      "title_en": "Freedom of Information Act of 1966",
+      "title_ko": null,
+      "title_origin": "descriptive_label",
+      "title_language": "en",
+      "title_evidence_url": "https://www.archives.gov/press/press-releases/2012-134",
+      "filename": "STATUTE-80-Pg250.pdf",
+      "source_url": "https://www.govinfo.gov/content/pkg/STATUTE-80/pdf/STATUTE-80-Pg250.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000228",
+      "json_url": "/public_data/entries/EV424-ENTRY-000228.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000228.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000228",
+        "Freedom of Information Act of 1966",
+        "STATUTE-80-Pg250.pdf",
+        "https://www.govinfo.gov/content/pkg/STATUTE-80/pdf/STATUTE-80-Pg250.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "0bf02041f6b08ce8c685a281f462cbcb07ffca25e0de60cacfc7e418bd387bd0",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000228.json",
+          "date": "2026-12-26T15:00:53+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "8c5315b03ceb916eaac794d526d59aef71bd7703a8b2a1a39d3962636d9787f8",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000228.json",
+          "date": "2026-12-26T15:00:53+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "30d926451ffcfe4f07a646b9c00bf886f8129f024bca0a35bad49a4a69a68d20",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000228.json",
           "date": null
         }
       ]

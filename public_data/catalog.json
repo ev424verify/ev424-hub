@@ -2670,6 +2670,18 @@
       "result_rep_sha256": "ba96c628a6255e2f7af00959a95a8791c1a3ea744c36ef9abb088dfff3f3b982",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000228",
+      "issued_kst": "2026-12-26T15:00:53+0900",
+      "month_id": "2026-12",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-80/pdf/STATUTE-80-Pg250.pdf",
+      "source_domain": "www.govinfo.gov",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "8c5315b03ceb916eaac794d526d59aef71bd7703a8b2a1a39d3962636d9787f8",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }
