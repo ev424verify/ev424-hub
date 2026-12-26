@@ -201,9 +201,9 @@ Historical reference with a recorded revalidation failure:
 
 - https://ev424verify.com/?q=EV424-ENTRY-000006
 
-Latest public document passport as of 2026-12-21 KST:
+Latest public document passport as of 2026-12-26 KST:
 
-- [EV424-ENTRY-000225 — Testing the problem of time with cold atoms](https://ev424verify.com/?q=EV424-ENTRY-000225)
+- [EV424-ENTRY-000226 — National Aeronautics and Space Act of 1958](https://ev424verify.com/?q=EV424-ENTRY-000226)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000225](https://ev424verify.com/?q=EV424-ENTRY-000225) | `2509.07745` | Latest document passport as of 2026-12-21 KST |
+| [EV424-ENTRY-000226](https://ev424verify.com/?q=EV424-ENTRY-000226) | `STATUTE-72-Pg426-2.pdf` | Latest document passport as of 2026-12-26 KST |
+| [EV424-ENTRY-000225](https://ev424verify.com/?q=EV424-ENTRY-000225) | `2509.07745` | Testing the problem of time with cold atoms |
 | [EV424-ENTRY-000224](https://ev424verify.com/?q=EV424-ENTRY-000224) | `howell-complex-analysis-web.pdf` | Complex Analysis |
 | [EV424-ENTRY-000223](https://ev424verify.com/?q=EV424-ENTRY-000223) | `sm6701.pdf` | Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity |
 | [EV424-ENTRY-000222](https://ev424verify.com/?q=EV424-ENTRY-000222) | `recursive.pdf` | Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000219](https://ev424verify.com/?q=EV424-ENTRY-000219) | `Turing-1950.pdf` | Computing Machinery and Intelligence |
 | [EV424-ENTRY-000218](https://ev424verify.com/?q=EV424-ENTRY-000218) | `shannon1948.pdf` | A Mathematical Theory of Communication |
 | [EV424-ENTRY-000217](https://ev424verify.com/?q=EV424-ENTRY-000217) | `Turing_Paper_1936.pdf` | On Computable Numbers, with an Application to the Entscheidungsproblem |
-| [EV424-ENTRY-000216](https://ev424verify.com/?q=EV424-ENTRY-000216) | `TheAnalyticalEngine.pdf` | Sketch of the Analytical Engine Invented by Charles Babbage |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 

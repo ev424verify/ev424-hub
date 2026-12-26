@@ -2646,6 +2646,18 @@
       "result_rep_sha256": "06237301e6e5d9b3d2a1ed6ac7c9784dc79ba11cb7383bbfcf79a47a8bdc9cf3",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000226",
+      "issued_kst": "2026-12-26T11:15:22+0900",
+      "month_id": "2026-12",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-72/pdf/STATUTE-72-Pg426-2.pdf",
+      "source_domain": "www.govinfo.gov",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "5b13c037927f8d78c4585c2582eefb9d9eea6f5537d6ed627e8587905e234660",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }
