@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "bf6fa0347f9fe94d8529a7449148edca74eb113495ea2e850f9503d662eaf1c9",
-  "count": 230,
+  "input_revision": "77ad5e4038c022e61d837f1fe33a29de9da5a55c85539b1393486a77025bcc79",
+  "count": 231,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "bca0b5265ff22a8eb6dab953b7014586739b9880c4f327e6042e8c4723be6a77",
+  "source_catalog_sha256": "ccda993990057b2a52bd4df09df1541121ee884e0e9a15ff85bade6a45e5c89c",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -14690,6 +14690,49 @@
           "role": "entry_json",
           "value": "d62e978142a1e653e59b09c97bf3e6c5dc785b50b87469a4d7c7d002ffbdbbfc",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000234.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000235",
+      "month": "2026-12",
+      "title_en": "Apollo 11 Flight Plan",
+      "title_ko": null,
+      "title_origin": "publisher_title",
+      "title_language": "en",
+      "title_evidence_url": "https://www.nasa.gov/wp-content/uploads/2025/11/a11fltpln-final-reformat.pdf",
+      "filename": "a11fltpln-final-reformat.pdf",
+      "source_url": "https://www.nasa.gov/wp-content/uploads/2025/11/a11fltpln-final-reformat.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000235",
+      "json_url": "/public_data/entries/EV424-ENTRY-000235.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000235.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000235",
+        "Apollo 11 Flight Plan",
+        "a11fltpln-final-reformat.pdf",
+        "https://www.nasa.gov/wp-content/uploads/2025/11/a11fltpln-final-reformat.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "b7f1a58cacbd1ff057c058d78f949399e0a2ea8f5ee03b6557aa98d18f40e8de",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000235.json",
+          "date": "2026-12-27T17:51:06+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "6849730af1d30f7a547a30fb01466e9f1ca20ff2b64c39f6003363b9e0fc6a19",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000235.json",
+          "date": "2026-12-27T17:51:06+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "6232e0f774127a23761caa69b721b45316683ddfd9eb0512b674a824cf1f1c23",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000235.json",
           "date": null
         }
       ]

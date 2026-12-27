@@ -2754,6 +2754,18 @@
       "result_rep_sha256": "b14c4960738ab4ce655a21c7815146e784ac9aa0c3649bd96a665661b41d516d",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000235",
+      "issued_kst": "2026-12-27T17:51:06+0900",
+      "month_id": "2026-12",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/11/a11fltpln-final-reformat.pdf",
+      "source_domain": "www.nasa.gov",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "6849730af1d30f7a547a30fb01466e9f1ca20ff2b64c39f6003363b9e0fc6a19",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

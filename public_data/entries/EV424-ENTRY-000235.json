@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000235",
+  "type": "doc_passport",
+  "source": "a11fltpln-final-reformat.pdf",
+  "source_label": "EV424",
+  "url": "https://www.nasa.gov/wp-content/uploads/2025/11/a11fltpln-final-reformat.pdf",
+  "issued_date": "2026-12-27T17:51:06+0900",
+  "fingerprint_sha256": "b7f1a58cacbd1ff057c058d78f949399e0a2ea8f5ee03b6557aa98d18f40e8de",
+  "result_rep_sha256": "6849730af1d30f7a547a30fb01466e9f1ca20ff2b64c39f6003363b9e0fc6a19",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       a11fltpln-final-reformat.pdf\nISSUED_DATE  2026-12-27T17:51:06+0900\nFINGERPRINT  b7f1a58cacbd1ff057c058d78f949399e0a2ea8f5ee03b6557aa98d18f40e8de\nURL          https://www.nasa.gov/wp-content/uploads/2025/11/a11fltpln-final-reformat.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=6849730af1d30f7a547a30fb01466e9f1ca20ff2b64c39f6003363b9e0fc6a19\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

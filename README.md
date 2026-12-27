@@ -203,7 +203,7 @@ Historical reference with a recorded revalidation failure:
 
 Latest public document passport as of 2026-12-27 KST:
 
-- [EV424-ENTRY-000234 — GW231123: A Binary Black Hole Merger with Total Mass 190–265 M⊙](https://ev424verify.com/?q=EV424-ENTRY-000234)
+- [EV424-ENTRY-000235 — Apollo 11 Flight Plan](https://ev424verify.com/?q=EV424-ENTRY-000235)
 
 ---
 
@@ -282,7 +282,8 @@ It is an integrity and reproducibility structure.
 
 | Entry | Source | Meaning |
 |---|---|---|
-| [EV424-ENTRY-000234](https://ev424verify.com/?q=EV424-ENTRY-000234) | `Abac_2025_ApJL_993_L25.pdf` | Latest document passport as of 2026-12-27 KST |
+| [EV424-ENTRY-000235](https://ev424verify.com/?q=EV424-ENTRY-000235) | `a11fltpln-final-reformat.pdf` | Latest document passport as of 2026-12-27 KST |
+| [EV424-ENTRY-000234](https://ev424verify.com/?q=EV424-ENTRY-000234) | `Abac_2025_ApJL_993_L25.pdf` | GW231123: A Binary Black Hole Merger with Total Mass 190–265 M⊙ |
 | [EV424-ENTRY-000233](https://ev424verify.com/?q=EV424-ENTRY-000233) | `BlackHolesVienna.pdf` | Geometry of Black Holes |
 | [EV424-ENTRY-000232](https://ev424verify.com/?q=EV424-ENTRY-000232) | `STATUTE-90-Pg1241.pdf` | Government in the Sunshine Act |
 | [EV424-ENTRY-000231](https://ev424verify.com/?q=EV424-ENTRY-000231) | `STATUTE-98-Pg2280.pdf` | National Archives and Records Administration Act of 1984 |
@@ -291,7 +292,6 @@ It is an integrity and reproducibility structure.
 | [EV424-ENTRY-000228](https://ev424verify.com/?q=EV424-ENTRY-000228) | `STATUTE-80-Pg250.pdf` | Freedom of Information Act of 1966 |
 | [EV424-ENTRY-000227](https://ev424verify.com/?q=EV424-ENTRY-000227) | `STATUTE-48-Pg1122-2.pdf` | National Archives Act of 1934 |
 | [EV424-ENTRY-000226](https://ev424verify.com/?q=EV424-ENTRY-000226) | `STATUTE-72-Pg426-2.pdf` | National Aeronautics and Space Act of 1958 |
-| [EV424-ENTRY-000225](https://ev424verify.com/?q=EV424-ENTRY-000225) | `2509.07745` | Testing the problem of time with cold atoms |
 
 Older document passports remain available on the [evidence website](https://ev424verify.com/) and in Git history.
 
