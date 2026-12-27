@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "748b12f2a9ed83dc279005606b2b2335daa29b4722f2499a8ee54626d82d6d86",
-  "count": 228,
+  "input_revision": "57424683c6fd30d1a28824bb06311708bd8eabb3112093feff195bae735dde9b",
+  "count": 229,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "ef7f1b3bf32d652007e75e2454e45a6ced0a5e32b0dd2dfe680c154cf23fd8af",
+  "source_catalog_sha256": "12f0778fc06178d0b83d125a016c330e4eb0e1e51866214aa2d66b3482f33d17",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -14604,6 +14604,49 @@
           "role": "entry_json",
           "value": "474ce8617ca6c038cbfc170bfdccba681493363572393b1203c1e089152529df",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000232.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000233",
+      "month": "2026-12",
+      "title_en": "Geometry of Black Holes",
+      "title_ko": null,
+      "title_origin": "publisher_title",
+      "title_language": "en",
+      "title_evidence_url": "https://homepage.univie.ac.at/piotr.chrusciel/teaching/Black%20Holes/BlackHolesVienna.pdf",
+      "filename": "BlackHolesVienna.pdf",
+      "source_url": "https://homepage.univie.ac.at/piotr.chrusciel/teaching/Black%20Holes/BlackHolesVienna.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000233",
+      "json_url": "/public_data/entries/EV424-ENTRY-000233.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000233.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000233",
+        "Geometry of Black Holes",
+        "BlackHolesVienna.pdf",
+        "https://homepage.univie.ac.at/piotr.chrusciel/teaching/Black%20Holes/BlackHolesVienna.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "50cd4aa99775ea841b1cca1c721e71624f1c62bf5402bf8fe3212daeab4a94ef",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000233.json",
+          "date": "2026-12-27T09:18:06+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "5eebdac8b2a05c7a6ad7a0f3a882ba25a9a989b719b3912e3ab155ce17083ef4",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000233.json",
+          "date": "2026-12-27T09:18:06+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "842848091c3067a58ace3f8b0aa7e76ff977661232e01811be9e22c39d63e619",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000233.json",
           "date": null
         }
       ]

@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000233",
+  "type": "doc_passport",
+  "source": "BlackHolesVienna.pdf",
+  "source_label": "EV424",
+  "url": "https://homepage.univie.ac.at/piotr.chrusciel/teaching/Black%20Holes/BlackHolesVienna.pdf",
+  "issued_date": "2026-12-27T09:18:06+0900",
+  "fingerprint_sha256": "50cd4aa99775ea841b1cca1c721e71624f1c62bf5402bf8fe3212daeab4a94ef",
+  "result_rep_sha256": "5eebdac8b2a05c7a6ad7a0f3a882ba25a9a989b719b3912e3ab155ce17083ef4",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       BlackHolesVienna.pdf\nISSUED_DATE  2026-12-27T09:18:06+0900\nFINGERPRINT  50cd4aa99775ea841b1cca1c721e71624f1c62bf5402bf8fe3212daeab4a94ef\nURL          https://homepage.univie.ac.at/piotr.chrusciel/teaching/Black%20Holes/BlackHolesVienna.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=5eebdac8b2a05c7a6ad7a0f3a882ba25a9a989b719b3912e3ab155ce17083ef4\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

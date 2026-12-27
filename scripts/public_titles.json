@@ -1601,5 +1601,12 @@
     "title_en": "Government in the Sunshine Act",
     "title_origin": "publisher_title",
     "title_evidence_url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg1241.pdf"
+  },
+  "EV424-ENTRY-000233": {
+    "filename": "BlackHolesVienna.pdf",
+    "fingerprint": "50cd4aa99775ea841b1cca1c721e71624f1c62bf5402bf8fe3212daeab4a94ef",
+    "title_en": "Geometry of Black Holes",
+    "title_origin": "publisher_title",
+    "title_evidence_url": "https://homepage.univie.ac.at/piotr.chrusciel/teaching/Black%20Holes/BlackHolesVienna.pdf"
   }
 }
