@@ -2742,6 +2742,18 @@
       "result_rep_sha256": "5eebdac8b2a05c7a6ad7a0f3a882ba25a9a989b719b3912e3ab155ce17083ef4",
       "has_receipt": true,
       "is_superseded": false
+    },
+    {
+      "entry_id": "EV424-ENTRY-000234",
+      "issued_kst": "2026-12-27T14:20:57+0900",
+      "month_id": "2026-12",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/233895/1/Abac_2025_ApJL_993_L25.pdf",
+      "source_domain": "eprints.whiterose.ac.uk",
+      "filename": "EV424",
+      "display_title": "EV424",
+      "result_rep_sha256": "b14c4960738ab4ce655a21c7815146e784ac9aa0c3649bd96a665661b41d516d",
+      "has_receipt": true,
+      "is_superseded": false
     }
   ]
 }

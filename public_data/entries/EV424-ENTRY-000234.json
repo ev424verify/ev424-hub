@@ -1,0 +1,17 @@
+{
+  "entry_id": "EV424-ENTRY-000234",
+  "type": "doc_passport",
+  "source": "Abac_2025_ApJL_993_L25.pdf",
+  "source_label": "EV424",
+  "url": "https://eprints.whiterose.ac.uk/id/eprint/233895/1/Abac_2025_ApJL_993_L25.pdf",
+  "issued_date": "2026-12-27T14:20:57+0900",
+  "fingerprint_sha256": "9cb500b0adccccc0fd8127d75c7f1af719809edb28f2e91767e2174c9f0f2097",
+  "result_rep_sha256": "b14c4960738ab4ce655a21c7815146e784ac9aa0c3649bd96a665661b41d516d",
+  "verify": {
+    "local_sha": "OK",
+    "src_record": "OK",
+    "redownload": "OK",
+    "chain": "OK"
+  },
+  "receipt_text": "==[EV424 FINAL RECEIPT]==\n\n01)\nLEGEND\nOK           SHA-256 verified (sha256sum -c PASS)\nPASS         Printed only when all required checks are OK\nMODE         REPRO\n----------------------------------------\n\n02)\nIDENTITY\nSOURCE       Abac_2025_ApJL_993_L25.pdf\nISSUED_DATE  2026-12-27T14:20:57+0900\nFINGERPRINT  9cb500b0adccccc0fd8127d75c7f1af719809edb28f2e91767e2174c9f0f2097\nURL          https://eprints.whiterose.ac.uk/id/eprint/233895/1/Abac_2025_ApJL_993_L25.pdf\nREVERIFY     +7d -> CONSISTENCY+REDOWNLOAD\n----------------------------------------\n\n03)\nVERIFY\nSTATUS       [OK] LOCAL_SHA  [OK] SRC_RECORD  [OK] REDOWNLOAD  [OK] CHAIN\n----------------------------------------\n\n04)\nRESULT\nPASS | sha256=b14c4960738ab4ce655a21c7815146e784ac9aa0c3649bd96a665661b41d516d\n\nAccuracy(4)=Truth(2)=Life(4)"
+}

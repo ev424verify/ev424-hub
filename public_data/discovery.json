@@ -1,10 +1,10 @@
 {
   "schema_version": "EV424_DISCOVERY_V1",
-  "input_revision": "57424683c6fd30d1a28824bb06311708bd8eabb3112093feff195bae735dde9b",
-  "count": 229,
+  "input_revision": "bf6fa0347f9fe94d8529a7449148edca74eb113495ea2e850f9503d662eaf1c9",
+  "count": 230,
   "source_toc_url": "/public_data/toc.json",
   "source_catalog_url": "/public_data/catalog.json",
-  "source_catalog_sha256": "12f0778fc06178d0b83d125a016c330e4eb0e1e51866214aa2d66b3482f33d17",
+  "source_catalog_sha256": "bca0b5265ff22a8eb6dab953b7014586739b9880c4f327e6042e8c4723be6a77",
   "search_rules": {
     "entry_id": "Exact full ID or a case-insensitive identifier substring in text search.",
     "sha256": "Exactly 64 hexadecimal characters. Return every matching entry and fingerprint role.",
@@ -14647,6 +14647,49 @@
           "role": "entry_json",
           "value": "842848091c3067a58ace3f8b0aa7e76ff977661232e01811be9e22c39d63e619",
           "evidence_url": "/public_data/entries/EV424-ENTRY-000233.json",
+          "date": null
+        }
+      ]
+    },
+    {
+      "entry_id": "EV424-ENTRY-000234",
+      "month": "2026-12",
+      "title_en": "GW231123: A Binary Black Hole Merger with Total Mass 190–265 M⊙",
+      "title_ko": null,
+      "title_origin": "publisher_title",
+      "title_language": "en",
+      "title_evidence_url": "https://eprints.whiterose.ac.uk/id/eprint/233895/1/Abac_2025_ApJL_993_L25.pdf",
+      "filename": "Abac_2025_ApJL_993_L25.pdf",
+      "source_url": "https://eprints.whiterose.ac.uk/id/eprint/233895/1/Abac_2025_ApJL_993_L25.pdf",
+      "receipt_url": "/?q=EV424-ENTRY-000234",
+      "json_url": "/public_data/entries/EV424-ENTRY-000234.json",
+      "revalidation_url": "/public_data/revalidation/EV424-ENTRY-000234.json",
+      "summary_url": null,
+      "search_terms": [
+        "EV424-ENTRY-000234",
+        "GW231123: A Binary Black Hole Merger with Total Mass 190–265 M⊙",
+        "Abac_2025_ApJL_993_L25.pdf",
+        "https://eprints.whiterose.ac.uk/id/eprint/233895/1/Abac_2025_ApJL_993_L25.pdf",
+        "2026-12",
+        "EV424"
+      ],
+      "fingerprints": [
+        {
+          "role": "issuance_pdf",
+          "value": "9cb500b0adccccc0fd8127d75c7f1af719809edb28f2e91767e2174c9f0f2097",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000234.json",
+          "date": "2026-12-27T14:20:57+0900"
+        },
+        {
+          "role": "issuance_result",
+          "value": "b14c4960738ab4ce655a21c7815146e784ac9aa0c3649bd96a665661b41d516d",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000234.json",
+          "date": "2026-12-27T14:20:57+0900"
+        },
+        {
+          "role": "entry_json",
+          "value": "d62e978142a1e653e59b09c97bf3e6c5dc785b50b87469a4d7c7d002ffbdbbfc",
+          "evidence_url": "/public_data/entries/EV424-ENTRY-000234.json",
           "date": null
         }
       ]
