@@ -198,6 +198,10 @@ body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing
 .review-uses .exhibit{margin-top:.8rem}
 @media(max-width:620px){.review-actions{display:flex;width:100%}.records .review-actions a{justify-content:center;text-align:center;padding:.45rem .5rem}}
 </style><style id="our-story-styles">
+/* Render one edition. English remains available to all page translators. */
+:is(#our-story,#story-player) .story-ko {display:none}
+:is(#our-story,#story-player):is(:lang(ko),[data-story-ko]) .story-en {display:none}
+:is(#our-story,#story-player):is(:lang(ko),[data-story-ko]) .story-ko {display:revert}
 #our-story {
   position:relative;isolation:isolate;overflow:hidden;scroll-margin-top:1rem;
   margin:-.6rem 0 1.45rem;border-radius:.5rem;border:1px solid #465264;
@@ -217,9 +221,10 @@ body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing
   color:#ffd39a;letter-spacing:.16em;text-transform:uppercase;
 }
 #our-story h2::before {content:"";width:1.8rem;height:2px;background:currentColor}
-#our-story .story-name {margin:.45rem 0;display:flex;align-items:baseline;flex-wrap:wrap;gap:0 .8rem}
+#our-story .story-name {margin:.45rem 0}
 #our-story em {font:italic 600 clamp(1.7rem,3vw,2.35rem)/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.025em}
-#our-story .story-name span {font-size:1rem;color:#f8ddb9;white-space:nowrap;letter-spacing:.03em}
+#our-story em.story-ko {font:700 clamp(1.75rem,3vw,2.25rem)/1.2 "Noto Serif CJK KR","Nanum Myeongjo",Batang,serif;letter-spacing:-.045em}
+#our-story h2 .story-ko {font-size:.88rem;letter-spacing:.08em}
 #our-story .story-line {color:#d7e0eb;font-size:.945rem;line-height:1.48;margin:.5rem 0 1rem}
 #our-story .story-line:lang(ko) {word-break:keep-all;line-height:1.6}
 #our-story .story-options {display:flex;gap:.65rem;flex-wrap:wrap}
@@ -254,7 +259,6 @@ body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing
   #our-story::before {height:clamp(10rem,46vw,14rem);background:linear-gradient(180deg,transparent 37%,#101b29 100%)}
   #our-story .story-copy {padding:calc(clamp(10rem,46vw,14rem) - 2.2rem) 1rem 1.1rem}
   #our-story .story-line {font-size:.9rem}
-  #our-story .story-name {gap:.3rem .65rem}
   #our-story .story-options a {flex:1;min-width:0;padding:.5rem .6rem}
   #story-player {padding:.6rem .65rem 0}
   #story-player .story-bar {display:grid;grid-template-columns:1fr auto;gap:.35rem}
@@ -293,13 +297,13 @@ body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing
 <section id="our-story" aria-labelledby="our-story-label">
   <img src="/media/ev424-story-9de4ca30.webp" width="1088" height="612" loading="lazy" decoding="async" alt="">
   <div class="story-copy">
-    <h2 id="our-story-label">Our Story</h2>
-    <p class="story-name" translate="no"><em>Maybe Tomorrow</em> <span lang="ko">내일이면</span></p>
-    <p class="story-line" lang="en">It started with a single question.<br>It became a journey of 600 days.<br>And that journey continues today.</p>
-    <p class="story-line" lang="ko" hidden>하나의 질문에서 시작되었습니다.<br>그 질문은 600일의 여정이 되었습니다.<br>그리고 그 여정은 오늘도 계속됩니다.</p>
-    <div class="story-options" translate="no">
-      <a href="https://www.youtube.com/watch?v=piS8eYMJs1U" lang="en" hreflang="en" target="_blank" rel="noopener" aria-label="Play Maybe Tomorrow in English">English</a>
-      <a href="https://www.youtube.com/watch?v=_OfzRr2jnK0" lang="ko" hreflang="ko" target="_blank" rel="noopener" aria-label="내일이면 한국어판 재생">한국어</a>
+    <h2 id="our-story-label"><span class="story-en">Our Story</span><span class="story-ko" lang="ko" translate="no">우리 이야기</span></h2>
+    <p class="story-name"><em class="story-en">Maybe Tomorrow</em><em class="story-ko" lang="ko" translate="no">내일이면</em></p>
+    <p class="story-line story-en">It started with a single question.<br>It became a journey of 600 days.<br>And that journey continues today.</p>
+    <p class="story-line story-ko" lang="ko" translate="no">하나의 질문에서 시작되었습니다.<br>그 질문은 600일의 여정이 되었습니다.<br>그리고 그 여정은 오늘도 계속됩니다.</p>
+    <div class="story-options">
+      <a href="https://www.youtube.com/watch?v=piS8eYMJs1U" hreflang="en" target="_blank" rel="noopener"><span class="story-en">English</span><span class="story-ko" lang="ko" translate="no">영어판</span></a>
+      <a href="https://www.youtube.com/watch?v=_OfzRr2jnK0" hreflang="ko" target="_blank" rel="noopener"><span class="story-en">Korean</span><span class="story-ko" lang="ko" translate="no">한국어판</span></a>
     </div>
   </div>
 </section>
@@ -555,15 +559,15 @@ body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing
   </main>
   <dialog id="story-player" aria-labelledby="story-heading">
     <div class="story-bar">
-      <h2 id="story-heading" translate="no">Maybe Tomorrow</h2>
-      <div class="story-switch" role="group" aria-label="Language / 언어" translate="no">
-        <button type="button" lang="en">English</button>
-        <button type="button" lang="ko">한국어</button>
+      <h2 id="story-heading"><span class="story-en">Maybe Tomorrow</span><span class="story-ko" lang="ko" translate="no">내일이면</span></h2>
+      <div class="story-switch" role="group" aria-labelledby="story-heading">
+        <button type="button" data-version="en"><span class="story-en">English</span><span class="story-ko" lang="ko" translate="no">영어판</span></button>
+        <button type="button" data-version="ko"><span class="story-en">Korean</span><span class="story-ko" lang="ko" translate="no">한국어판</span></button>
       </div>
-      <button type="button" class="story-dismiss" aria-label="Close / 닫기" autofocus>×</button>
+      <button type="button" class="story-dismiss" autofocus><span aria-hidden="true">×</span><span class="sr-only"><span class="story-en">Close</span><span class="story-ko" lang="ko" translate="no">닫기</span></span></button>
     </div>
     <div class="story-screen"></div>
-    <a class="story-direct" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+    <a class="story-direct" target="_blank" rel="noopener"><span class="story-en">Watch on YouTube ↗</span><span class="story-ko" lang="ko" translate="no">유튜브에서 보기 ↗</span></a>
   </dialog>
   <dialog id="film" aria-labelledby="film-title">
     <header>
@@ -994,29 +998,36 @@ body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing
   const card = document.getElementById('our-story');
   const dialog = document.getElementById('story-player');
   const choices = Array.from(card.querySelectorAll('.story-options a'));
-  const local = /^ko(?:-|$)/i.test(navigator.language) ? 'ko' : 'en';
-  for (const line of card.querySelectorAll('.story-line')) line.hidden = line.lang !== local;
+
+  // CSS follows the document language. Some translators only replace text.
+  const sources = card.querySelectorAll('#our-story-label .story-en, .story-line.story-en, .story-name .story-en');
+  function syncTranslation() {
+    const translated = /^(en(-|$)|$)/i.test(document.documentElement.lang) &&
+      Array.from(sources).some(node => /[가-힣]/.test(node.textContent));
+    for (const target of [card, dialog]) target.toggleAttribute('data-story-ko', translated);
+  }
+  const changes = new MutationObserver(syncTranslation);
+  for (const node of sources) changes.observe(node, {subtree:true, childList:true, characterData:true});
+  changes.observe(document.documentElement, {attributes:true, attributeFilter:['lang']});
+  syncTranslation();
   if (typeof dialog.showModal !== 'function') return;
 
   const screen = dialog.querySelector('.story-screen');
-  const heading = dialog.querySelector('h2');
   const direct = dialog.querySelector('.story-direct');
   const switches = dialog.querySelectorAll('.story-switch button');
   let opener;
   function show(choice) {
-    const ko = choice.lang === 'ko';
+    const version = choice.hreflang;
     const id = new URL(choice.href).searchParams.get('v');
-    heading.lang = direct.lang = choice.lang;
-    heading.textContent = ko ? '내일이면' : 'Maybe Tomorrow';
     direct.href = choice.href;
-    direct.textContent = ko ? 'YouTube에서 보기 ↗' : 'Watch on YouTube ↗';
-    for (const button of switches) button.setAttribute('aria-pressed', String(button.lang === choice.lang));
+    direct.hreflang = version;
+    for (const button of switches) button.setAttribute('aria-pressed', String(button.dataset.version === version));
     const frame = document.createElement('iframe');
-    frame.title = heading.textContent + (ko ? ' · 한국어' : ' · English');
+    frame.title = version === 'ko' ? '내일이면 · 한국어' : 'Maybe Tomorrow · English';
     frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     frame.allowFullscreen = true;
     frame.referrerPolicy = 'strict-origin-when-cross-origin';
-    frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&hl=' + choice.lang;
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&hl=' + version;
     screen.replaceChildren(frame);
   }
   for (const link of choices) {
@@ -1032,7 +1043,7 @@ body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing
     });
   }
   for (const button of switches) button.addEventListener('click', () => {
-    if (button.getAttribute('aria-pressed') !== 'true') show(choices.find(link => link.lang === button.lang));
+    if (button.getAttribute('aria-pressed') !== 'true') show(choices.find(link => link.hreflang === button.dataset.version));
   });
   dialog.querySelector('.story-dismiss').addEventListener('click', () => dialog.close());
   dialog.addEventListener('close', () => {
