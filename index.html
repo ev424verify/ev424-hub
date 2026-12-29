@@ -197,7 +197,78 @@ body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing
 .review-video{display:flex;flex-wrap:wrap;gap:.1rem 1.1rem;margin:.5rem 0 .8rem}.review-nist-record{display:block;margin-top:.4rem;color:#c2cfdd;font-size:.89rem;line-height:1.35}.review-video a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px}
 .review-uses .exhibit{margin-top:.8rem}
 @media(max-width:620px){.review-actions{display:flex;width:100%}.records .review-actions a{justify-content:center;text-align:center;padding:.45rem .5rem}}
-</style></head>
+</style><style id="our-story-styles">
+#our-story {
+  position:relative;isolation:isolate;overflow:hidden;scroll-margin-top:1rem;
+  margin:-.6rem 0 1.45rem;border-radius:.5rem;border:1px solid #465264;
+  background:#111c2b;color:#f8f3e9;
+}
+#our-story img {
+  position:absolute;right:0;inset-block:0;width:68%;height:100%;z-index:-2;
+  object-fit:cover;object-position:73% 46%;
+}
+#our-story::before {
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(90deg,#111c2b 0% 32%,rgba(17,28,43,.9) 39%,transparent 71%);
+}
+#our-story .story-copy {padding:1.35rem clamp(1.05rem,3vw,2rem) 1.45rem}
+#our-story h2 {
+  display:flex;align-items:center;gap:.65rem;font:700 .8rem/1.35 system-ui,sans-serif;
+  color:#ffd39a;letter-spacing:.16em;text-transform:uppercase;
+}
+#our-story h2::before {content:"";width:1.8rem;height:2px;background:currentColor}
+#our-story .story-name {margin:.45rem 0;display:flex;align-items:baseline;flex-wrap:wrap;gap:0 .8rem}
+#our-story em {font:italic 600 clamp(1.7rem,3vw,2.35rem)/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.025em}
+#our-story .story-name span {font-size:1rem;color:#f8ddb9;white-space:nowrap;letter-spacing:.03em}
+#our-story .story-line {color:#d7e0eb;font-size:.945rem;line-height:1.48;margin:.5rem 0 1rem}
+#our-story .story-line:lang(ko) {word-break:keep-all;line-height:1.6}
+#our-story .story-options {display:flex;gap:.65rem;flex-wrap:wrap}
+#our-story .story-options a {
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:44px;
+  min-width:7.7rem;padding:.5rem 1rem;border:1px solid #8291a4;border-radius:.38rem;
+  text-decoration:none;font-size:.92rem;font-weight:650;color:#fff8ec;background:#152439e0;
+}
+#our-story .story-options a::before {content:"";border:.34rem solid transparent;border-right:0;border-left:.54rem solid #ffd39a}
+#our-story .story-options a:is(:hover,:focus-visible) {color:#152233;background:#ffe0b7;border-color:#ffe0b7}
+#our-story .story-options a:is(:hover,:focus-visible)::before {border-left-color:currentColor}
+#story-player {width:min(96vw,65rem);max-width:96vw;max-height:96vh;max-height:96dvh;
+  background:#101c29;border:1px solid #537392;border-radius:.65rem;color:#f7f3e9;padding:.8rem 1rem 0;overflow:auto}
+#story-player::backdrop {background:#03090fed}
+#story-player .story-bar,#story-player .story-switch {display:flex;align-items:center;gap:.5rem}
+#story-player .story-bar {margin-bottom:.7rem}
+#story-player h2 {font-size:1.22rem;flex:1}
+#story-player button {background:#20354a;min-width:44px;padding:.45rem .85rem;font-size:.92rem}
+#story-player button:hover {background:#314b64}
+#story-player button[aria-pressed="true"] {background:#ffdaa8;color:#112337}
+#story-player .story-dismiss {border:1px solid #60768d;font-size:1.45rem;line-height:1}
+#story-player .story-screen {background:#060b10;display:flex;justify-content:center}
+#story-player iframe {border:0;display:block;width:100%;aspect-ratio:16/9;max-height:67vh;max-height:67dvh}
+#story-player .story-direct {display:inline-flex;align-items:center;min-height:46px;font-size:.91rem}
+@media(max-width:770px) {
+  #our-story img {width:75%;object-position:79% 45%}
+  #our-story::before {background:linear-gradient(90deg,#111c2b 0% 30%,#111c2bf5 38%,transparent 73%)}
+}
+@media(max-width:590px) {
+  #our-story {background:#101b29}
+  #our-story img {width:100%;height:clamp(10rem,46vw,14rem);object-position:65% 41%}
+  #our-story::before {height:clamp(10rem,46vw,14rem);background:linear-gradient(180deg,transparent 37%,#101b29 100%)}
+  #our-story .story-copy {padding:calc(clamp(10rem,46vw,14rem) - 2.2rem) 1rem 1.1rem}
+  #our-story .story-line {font-size:.9rem}
+  #our-story .story-name {gap:.3rem .65rem}
+  #our-story .story-options a {flex:1;min-width:0;padding:.5rem .6rem}
+  #story-player {padding:.6rem .65rem 0}
+  #story-player .story-bar {display:grid;grid-template-columns:1fr auto;gap:.35rem}
+  #story-player .story-switch {grid-row:2;grid-column:1/-1}
+  #story-player .story-switch button {flex:1}
+}
+@media(max-height:490px) and (orientation:landscape) {
+  #story-player {padding-top:.35rem}
+  #story-player .story-bar {display:flex;margin-bottom:.35rem}
+  #story-player h2 {font-size:1rem}
+  #story-player iframe {max-height:calc(94dvh - 6.5rem)}
+}
+</style>
+</head>
 <body class="home">
   <a class="skip" href="#main">Skip to main content</a>
   <header class="ev424-mast"><div class="frame">
@@ -219,6 +290,19 @@ body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing
     <span class="film-case" translate="no">NASA / SpaceX CRS-22</span></span>
   <span class="film-languages">English &nbsp;·&nbsp; <span lang="ko">한국어</span></span>
 </a>
+<section id="our-story" aria-labelledby="our-story-label">
+  <img src="/media/ev424-story-9de4ca30.webp" width="1088" height="612" loading="lazy" decoding="async" alt="">
+  <div class="story-copy">
+    <h2 id="our-story-label">Our Story</h2>
+    <p class="story-name" translate="no"><em>Maybe Tomorrow</em> <span lang="ko">내일이면</span></p>
+    <p class="story-line" lang="en">It started with a single question.<br>It became a journey of 600 days.<br>And that journey continues today.</p>
+    <p class="story-line" lang="ko" hidden>하나의 질문에서 시작되었습니다.<br>그 질문은 600일의 여정이 되었습니다.<br>그리고 그 여정은 오늘도 계속됩니다.</p>
+    <div class="story-options" translate="no">
+      <a href="https://www.youtube.com/watch?v=piS8eYMJs1U" lang="en" hreflang="en" target="_blank" rel="noopener" aria-label="Play Maybe Tomorrow in English">English</a>
+      <a href="https://www.youtube.com/watch?v=_OfzRr2jnK0" lang="ko" hreflang="ko" target="_blank" rel="noopener" aria-label="내일이면 한국어판 재생">한국어</a>
+    </div>
+  </div>
+</section>
 <section id="verification-example" aria-labelledby="review-example-title"><h2 class="review-example-title" id="review-example-title">NIST verification example</h2><section class="glasscase"><details class="recordfold"><summary><span class="introcopy"><b>The PDF from the same official URL had changed.</b><span class="review-nist-record">NIST SP 800-228 · EV424 record 000006</span><span class="compare-line"><span class="foldbtn"><span class="whenclosed">Compare two records</span><span class="whenopen">Close comparison</span></span><span class="case-motto">Don’t trust me. <span>Verify.</span></span></span></span><span class="glassspace"></span></summary><form id="trial"><div class="choices"><label class="choice"><span><input type="radio" name="guess" value="A"> File A</span><b>NIST <small>SP 800-228</small></b><em>Guidelines for API Protection for Cloud-Native Systems</em><i aria-hidden="true"></i></label><label class="choice"><span><input type="radio" name="guess" value="B"> File B</span><b>NIST <small>SP 800-228</small></b><em>Guidelines for API Protection for Cloud-Native Systems</em><i aria-hidden="true"></i></label></div><button type="submit" disabled>Check with EV424</button><div id="outcome" aria-live="polite"></div></form></details><div class="panes"><div class="pane first"><div class="edge"><b>NIST</b><span>SP 800-228</span></div><div class="doctitle">Guidelines for API Protection for Cloud-Native Systems</div><div class="traces" aria-hidden="true"></div><div class="stamp"><small>Issuance</small><strong>Match</strong></div></div><div class="pane second"><div class="edge"><b>NIST</b><span>SP 800-228</span></div><div class="doctitle">Guidelines for API Protection for Cloud-Native Systems</div><div class="traces" aria-hidden="true"></div><div class="stamp"><small>Revalidation</small><strong>Mismatch</strong></div></div></div></section><div class="review-video"><a href="/?q=EV424-ENTRY-000006">View receipt 000006 →</a></div></section>
 <section id="verification-method" class="principles"><h2>How verification works</h2><div class="principle-grid"><article><p>Integrity</p><h3>Has the file changed?</h3><div>Compare the file’s cryptographic fingerprint (SHA-256) with the one on the receipt. A different fingerprint means the bytes changed. An official correction can also cause a mismatch.</div></article><article><p>Reproducibility</p><h3>Can someone else check it too?</h3><div>The receipt gives the source and the steps. Anyone who checks the same file by the same method obtains the same fingerprint.</div></article><article><p>Non-custody</p><h3>Can I check a file without entrusting the original to EV424?</h3><div>Get the original from the publisher. The EV424 receipt records the official source, the file fingerprint at the time of verification and the comparison method. Use them to check whether your copy matches the recorded file.</div><p class="custody-note">The public verification ledger stores no copies of source documents. Even if the ledger is disclosed, it contains no such copies to take.</p></article></div></section><section class="ev424-proofs" aria-labelledby="ev424-proofs-title">
   <h2 id="ev424-proofs-title">EV424 Original Proof Records</h2>
@@ -469,6 +553,18 @@ body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing
     </div>
 </section>
   </main>
+  <dialog id="story-player" aria-labelledby="story-heading">
+    <div class="story-bar">
+      <h2 id="story-heading" translate="no">Maybe Tomorrow</h2>
+      <div class="story-switch" role="group" aria-label="Language / 언어" translate="no">
+        <button type="button" lang="en">English</button>
+        <button type="button" lang="ko">한국어</button>
+      </div>
+      <button type="button" class="story-dismiss" aria-label="Close / 닫기" autofocus>×</button>
+    </div>
+    <div class="story-screen"></div>
+    <a class="story-direct" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+  </dialog>
   <dialog id="film" aria-labelledby="film-title">
     <header>
       <h2 id="film-title">How EV424 Works</h2>
@@ -893,5 +989,57 @@ body.home .workspace,body.find .landing,main:has(#result:not([hidden])) .landing
  });
 })();
 </script><script>(()=>{const values={"A": "9b018dd8b0cf21292898430681589d2263d6a74cb8d2dae1a1dea9bf0e77fd51", "B": "c553a071cbc7535d586c9cdbafb41ec6ddf79594043ae51c86e07a7cea907fb4"},reference=values.A,form=document.querySelector('#trial'),out=document.querySelector('#outcome');form.addEventListener('change',()=>{form.querySelector('button').disabled=false;out.replaceChildren()});form.addEventListener('submit',event=>{event.preventDefault();const guess=form.elements.guess.value;if(!guess)return;const heading=document.createElement('p');heading.textContent='Your choice: File '+guess+' — '+(values[guess]===reference?'matches':'differs from')+' the issuance fingerprint.';const rows=document.createElement('div');rows.className='readings';for(const key of Object.keys(values)){const row=document.createElement('div'),label=document.createElement('strong'),code=document.createElement('code');row.className='reading';label.textContent='File '+key+' · '+(key==='A'?'Issuance':'Revalidation')+' · '+(values[key]===reference?'Match':'Mismatch');code.textContent=values[key];row.append(label,code);rows.append(row)}const caption=document.createElement('small');caption.textContent='SHA-256 fingerprints recorded by EV424.';const link=document.createElement('a');link.href='/?q=EV424-ENTRY-000006';link.textContent='Open verification receipt · 000006 →';out.replaceChildren(heading,caption,rows,link)});})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"ea818c59121142fa9cc4ab5add84d7a5","spa":true}'></script>
+<script id="our-story-script">
+(() => {
+  const card = document.getElementById('our-story');
+  const dialog = document.getElementById('story-player');
+  const choices = Array.from(card.querySelectorAll('.story-options a'));
+  const local = /^ko(?:-|$)/i.test(navigator.language) ? 'ko' : 'en';
+  for (const line of card.querySelectorAll('.story-line')) line.hidden = line.lang !== local;
+  if (typeof dialog.showModal !== 'function') return;
+
+  const screen = dialog.querySelector('.story-screen');
+  const heading = dialog.querySelector('h2');
+  const direct = dialog.querySelector('.story-direct');
+  const switches = dialog.querySelectorAll('.story-switch button');
+  let opener;
+  function show(choice) {
+    const ko = choice.lang === 'ko';
+    const id = new URL(choice.href).searchParams.get('v');
+    heading.lang = direct.lang = choice.lang;
+    heading.textContent = ko ? '내일이면' : 'Maybe Tomorrow';
+    direct.href = choice.href;
+    direct.textContent = ko ? 'YouTube에서 보기 ↗' : 'Watch on YouTube ↗';
+    for (const button of switches) button.setAttribute('aria-pressed', String(button.lang === choice.lang));
+    const frame = document.createElement('iframe');
+    frame.title = heading.textContent + (ko ? ' · 한국어' : ' · English');
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&hl=' + choice.lang;
+    screen.replaceChildren(frame);
+  }
+  for (const link of choices) {
+    link.setAttribute('aria-haspopup','dialog');
+    link.setAttribute('aria-controls',dialog.id);
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      opener = link;
+      dialog.showModal();
+      show(link);
+      dialog.scrollTop = 0;
+    });
+  }
+  for (const button of switches) button.addEventListener('click', () => {
+    if (button.getAttribute('aria-pressed') !== 'true') show(choices.find(link => link.lang === button.lang));
+  });
+  dialog.querySelector('.story-dismiss').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => {
+    screen.replaceChildren();
+    if (opener) opener.focus({preventScroll:true});
+  });
+})();
+</script>
 </body>
 </html>
