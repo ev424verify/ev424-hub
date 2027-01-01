@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#090e15">
 <meta name="description" content="EV424 통합 대입공식에 좌표 차이를 대입해 구현한 3D 테서렉트입니다. 직접 돌려 보고 거리 제곱의 잔차와 Lean 증명을 확인하세요.">
@@ -140,6 +140,23 @@ footer span:last-child{font-family:var(--mono);white-space:nowrap;font-size:.8re
 @media(max-width:360px){.legend button{font-size:.755rem}.cluster button{font-size:.8rem;min-width:2rem;padding:.48rem .35rem}.console{padding:.85rem .65rem}.select select{min-width:4.24rem}.scrub{gap:.52rem}.record{padding:1rem}th,td{font-size:.94rem}.legend{gap:.32rem}}
 @media(max-height:520px) and (orientation:landscape){.viewer.maxed .settings,.viewer:fullscreen .settings{display:none}.viewer.maxed .console,.viewer:fullscreen .console{padding:.45rem 1rem}.viewer.maxed .legend,.viewer:fullscreen .legend{display:none}}
 
+#soundbar{display:flex;align-items:center;gap:.47rem;border:1px solid #335267;background:#0b1e2de8;border-radius:.58rem;min-height:2.32rem}
+#music{font-size:.87rem;font-weight:620;min-height:2.2rem;padding:.18rem .66rem;color:#cbfcea;border-radius:.52rem}
+#music svg{width:1.06rem;height:1.06rem}
+#music:hover{background:#183d44}
+#soundbar .waves,#soundbar.audible .cross{display:none}
+#soundbar.audible .waves{display:block}
+#soundbar.audible{background:#102b2ce8;border-color:#25645a}
+#soundbar.audible #music{color:var(--green)}
+#volume{width:4.55rem;margin-right:.78rem;accent-color:var(--green);height:1.9rem;cursor:pointer}
+#music:disabled{color:#e8bd99;cursor:default}
+@media(max-width:750px),(pointer:coarse){#volume{display:none}}
+@media(max-width:440px){.viewactions{gap:.34rem;right:.58rem}.meter{gap:.34rem;left:.74rem;font-size:.8rem}#music{font-size:.79rem;gap:.32rem;padding-inline:.43rem}.viewactions .square{width:2.1rem}}
+@media(max-width:360px){.meter{font-size:.72rem;left:.55rem}.meter output{font-size:.95rem}#music{font-size:.74rem;padding-inline:.34rem}.viewactions{right:.45rem;gap:.25rem}.viewactions .square{width:1.98rem}}
+@media(max-width:339px){#music svg{display:none}}
+html[lang="en"] .checks>div{flex-wrap:wrap;gap:.45rem}
+.checks b{white-space:nowrap}
+.record .scope strong{color:var(--text)}
 </style>
 </head>
 <body>
@@ -151,7 +168,7 @@ footer span:last-child{font-family:var(--mono);white-space:nowrap;font-size:.8re
 <main class="wrap">
  <div class="intro">
  <h1><span class="formula-title" data-en="Built with the EV424 Integrated Substitution Formula">EV424 통합 대입공식으로 구현한</span> <span data-en="3D Tesseract">3D 테서렉트</span></h1>
- <p data-en="Press 4D rotation and drag the model. Watch the inner and outer cubes trade places.">아래에서 <strong>4D 회전</strong>을 누르고 마우스로 끌어봐. 안쪽과 바깥쪽 정육면체가 서로 자리를 바꾸는 모습을 볼 수 있어.</p>
+ <p data-en="We proved in Lean that 4D rotation preserves squared distances between vertices in this model. Press 4D rotation and drag to explore.">이 모델에서 4차원 회전 전후의 거리 제곱 잔차가 <strong>0</strong>임을 <strong>Lean으로 증명했습니다.</strong> 4D 회전을 누르고 직접 돌려 보세요.</p>
  </div>
  <div class="layout">
  <section class="viewer" id="viewer" aria-label="3D 테서렉트" data-label="3D tesseract">
@@ -159,6 +176,14 @@ footer span:last-child{font-family:var(--mono);white-space:nowrap;font-size:.8re
    <canvas id="model" role="img" tabindex="0" aria-label="테서렉트의 3차원 투영. 손가락이나 마우스로 끌거나 방향키로 시점을 움직이세요." data-label="3D projection of the tesseract. Drag with your finger or mouse, or use the arrow keys to orbit the model."></canvas>
    <div class="meter" aria-live="polite"><span class="signal"></span><span data-en="Live residual">실시간 잔차</span><output id="residual">…</output></div>
    <div class="viewactions">
+    <div id="soundbar">
+     <audio id="orbit" preload="auto" loop src="orbit-deep.mp3"></audio>
+     <button id="music" type="button" aria-label="음악 켜기" title="EV424 · Deep Orbit">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="waves" d="M15.5 8a6 6 0 0 1 0 8M18.5 5a10 10 0 0 1 0 14"/><path class="cross" d="m16 10 5 5m0-5-5 5"/></svg>
+      <span>음악 켜기</span>
+     </button>
+     <input type="range" id="volume" step="1" min="1" max="100" value="45" aria-label="배경음악 음량" data-label="Music volume">
+    </div>
     <button class="square" id="reset" aria-label="처음으로" title="처음으로" data-label="Reset"><svg viewBox="0 0 24 24"><path d="M3.5 10a8.5 8.5 0 1 1 2.1 8M3.5 4v6h6"/></svg></button>
     <button class="square" id="full" aria-label="전체 화면" title="전체 화면" data-label="Full screen"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
    </div>
@@ -187,8 +212,8 @@ footer span:last-child{font-family:var(--mono);white-space:nowrap;font-size:.8re
  </section>
  <section class="record" aria-labelledby="results">
    <div class="id">EV424-TESS-01</div>
-   <h2 id="results" data-en="Verification results">검증 결과</h2>
-   <p class="formula"><span data-en="We applied the EV424 Integrated Substitution Formula using ">EV424 통합 대입공식의 </span><span class="math">D<sub>4</sub>(Δ+2)</span><span data-en=".">를 적용했어.</span></p>
+   <h2 id="results" data-en="Proof and verification">증명 및 검증 결과</h2>
+   <p class="formula"><span data-en="We applied the EV424 Integrated Substitution Formula using ">EV424 통합 대입공식의 </span><span class="math">D<sub>4</sub>(Δ+2)</span><span data-en=".">를 적용했습니다.</span></p>
    <table>
     <thead><tr><th data-en="Check">검증 항목</th><th data-en="Result">결과</th></tr></thead>
     <tbody>
@@ -202,22 +227,22 @@ footer span:last-child{font-family:var(--mono);white-space:nowrap;font-size:.8re
      <tr class="zero"><th data-en="Independent mismatches">독립 검산 불일치</th><td>0</td></tr>
     </tbody>
    </table>
-   <p class="scope" data-en="Each pose checks all 120 vertex pairs in 4D, before projection. The apparent lengths in 3D change with the view.">화면에서 길이가 달라 보여도 잔차는 3차원으로 투영하기 전, 4차원 꼭짓점 120쌍의 거리 제곱으로 계산해.</p>
+   <p class="scope" data-en="The proof covers all 120 vertex pairs in every one of the 16,384 rotation states, before projection into 3D.">증명은 16,384개 회전 자세 각각에서 꼭짓점 120쌍 모두에 적용됩니다. 거리 제곱은 3차원 투영 전의 4차원 좌표로 계산합니다.</p>
    <div class="checks">
-    <div><span data-en="Exact arithmetic">내부 정확산술</span><b class="passed"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>PASS</b></div>
-    <div><button type="button" id="proof-button" aria-haspopup="dialog" aria-controls="lean-proof"><span data-en="Lean 4.34.1 proof details">Lean 4.34.1 검증 상세</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg></button><b class="passed"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>8/8 PASS</b></div>
+    <div><span data-en="Exact arithmetic">정확산술 검산</span><b class="passed"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>PASS</b></div>
+    <div><button type="button" id="proof-button" aria-haspopup="dialog" aria-controls="lean-proof"><span data-en="Lean 4.34.1 proof">Lean 4.34.1 형식 증명</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg></button><b class="passed"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>8/8 PASS</b></div>
    </div>
  </section>
  </div>
- <footer><span data-en="Drag to orbit. Select a legend item to highlight it.">드래그로 시점을 바꾸고, 범례를 눌러 원하는 부분만 강조할 수 있어.</span><span>EV424 · 2027.01.01</span></footer>
+ <footer><span data-en="Drag to orbit. Select a legend item to highlight it.">드래그로 시점을 바꾸고, 범례를 눌러 원하는 부분을 강조해 보세요.</span><span>EV424 · 2027.01.01</span></footer>
 </main>
  <dialog id="lean-proof" aria-labelledby="proof-title">
   <form method="dialog"><button class="square close-proof" aria-label="닫기" data-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></form>
   <div class="id">EV424-TESS-01 · LEAN 4.34.1</div>
-  <h2 id="proof-title" data-en="8 of 8 theorems verified">정리 8개 모두 검증 완료</h2>
-  <p data-en="We built this model with the EV424 Integrated Substitution Formula. For each pair of vertices, we substituted each coordinate difference Δ into D₄(Δ+2). The result is 1 for opposite signs and 0 for equal signs.">이 테서렉트는 EV424 통합 대입공식으로 만들었어. 두 꼭짓점의 X, Y, Z, W축별 좌표 차이 Δ를 D₄(Δ+2)에 대입하면 부호가 다른 축은 1, 같은 축은 0이 나와.</p>
-  <p data-en="We connected pairs that differ on exactly one axis, giving 32 edges. Four times the sum over the four axes equals the squared distance in 4D.">네 축의 합이 1인 꼭짓점 쌍만 연결해서 모서리 32개를 만들었어. 각 좌표가 ±1이므로 이 합에 4를 곱하면 4차원 거리의 제곱이 돼.</p>
-  <p data-en="Lean proved that this squared distance stays the same at each of the 4,096 steps in XW, YW, ZW and XW + YZ. The 1,966,080 numerical comparisons were a separate exact-arithmetic check.">Lean은 XW, YW, ZW, XW + YZ의 각 4,096단계에서 회전 전후의 거리 제곱이 같음을 증명했어. 1,966,080건은 별도로 실시한 정확산술 검산 횟수야.</p>
+  <h2 id="proof-title" data-en="All 8 theorems formally proved">정리 8개 모두 형식 증명 완료</h2>
+  <p data-en="We applied the EV424 Integrated Substitution Formula to build this tesseract. Substituting each coordinate difference Δ into D₄(Δ+2) gives 1 for opposite signs and 0 for equal signs.">EV424 통합 대입공식을 적용해 이 테서렉트를 구현했습니다. 두 꼭짓점의 각 축에서 좌표 차이 Δ를 D₄(Δ+2)에 대입하면 부호가 다를 때 1, 같을 때 0이 됩니다.</p>
+  <p data-en="A pair with exactly one differing coordinate defines an edge. This gives 32 edges. Four times the sum of the four selectors is the squared distance in 4D.">네 축의 대입값을 더해 합이 1인 꼭짓점 쌍을 연결하면 모서리 32개가 만들어집니다. 이 합에 4를 곱하면 두 꼭짓점 사이의 4차원 거리 제곱이 됩니다.</p>
+  <p data-en="We proved in Lean that squared-distance residuals equal zero for every vertex pair at all 4,096 steps of each mode, XW, YW, ZW and XW + YZ. We also performed 1,966,080 exact arithmetic checks.">XW, YW, ZW, XW + YZ의 각 4,096단계에서 모든 꼭짓점 쌍의 거리 제곱 잔차가 정확히 0임을 Lean으로 증명했습니다. 별도의 정확산술 검산 1,966,080건에서도 불일치가 없었습니다.</p>
   <table><thead><tr><th data-en="Theorem · EV424Tess">정리 · EV424Tess</th><th data-en="Axiom dependencies">의존 공리</th></tr></thead>
     <tbody>
      <tr><th scope="row">phase_coordinate</th><td>propext</td></tr>
@@ -238,7 +263,7 @@ footer span:last-child{font-family:var(--mono);white-space:nowrap;font-size:.8re
    <div><dt data-en="Standard error">표준 오류</dt><dd>0 B</dd></div>
    <div class="fingerprint"><dt data-en="Lean source · SHA-256">Lean 원문 · SHA-256</dt><dd>2b773e935e74991357cf9eb68cf152ddf71bcc2580f0fd252c4586b6b2aabf77</dd></div>
   </dl>
-  <p class="limit" data-en="The proof covers the 4D equations before projection. The browser code and rendered image are outside the scope of this proof.">증명 범위는 3차원 투영 전의 4차원 수식까지야. 브라우저 코드와 렌더링 화면은 형식 검증 범위에서 제외돼.</p>
+  <p class="limit" data-en="The formal proof concerns the 4D equations before projection. The projected 3D image may change its apparent lengths as you move the camera.">형식 증명의 대상은 3차원으로 투영하기 전의 4차원 수식입니다. 화면에 투영된 모서리의 길이는 시점에 따라 다르게 보일 수 있습니다.</p>
  </dialog>
 <script>
 (()=>{
@@ -529,6 +554,92 @@ if (new URLSearchParams(location.search).get('lang')==='en') translate('en');
     const r = dialog.getBoundingClientRect();
     if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();
   });
+})();
+(() => {
+ const audio = document.getElementById('orbit');
+ const controls = document.getElementById('soundbar');
+ const button = document.getElementById('music');
+ const level = document.getElementById('volume');
+ const label = button.querySelector('span');
+ const rotation = document.getElementById('play');
+ const root = document.documentElement;
+ let active = false, pending = false, request = 0, stopped = false, unavailable = false;
+ let resumeOnReturn = false, rampId = 0;
+ const target = () => Number(level.value)/100;
+ function syncText(){
+  const ko = root.lang === 'ko';
+  const txt = unavailable ? (ko?'음악 오류':'Audio error') : active ? (ko?'음악 끄기':'Mute music') : (ko?'음악 켜기':'Play music');
+  label.textContent=txt;
+  button.title=unavailable ? (ko?'음악 파일을 불러오지 못했습니다.':'Audio file unavailable.') : 'EV424 · Deep Orbit';
+  button.setAttribute('aria-label',txt);
+  controls.classList.toggle('audible',active);
+  button.disabled=unavailable;
+  level.disabled=unavailable;
+ }
+ function volume(v){try{audio.volume=Math.max(0,Math.min(1,v))}catch{}}
+ function ramp(){
+  cancelAnimationFrame(rampId);
+  const from=audio.volume,start=performance.now();
+  function step(t){
+   if(!active)return;
+   const p=Math.min(1,Math.max(0,(t-start)/950));
+   volume(from+(target()-from)*p);
+   if(p<1)rampId=requestAnimationFrame(step);
+  }
+  rampId=requestAnimationFrame(step);
+ }
+ function off(){
+  request++;cancelAnimationFrame(rampId);
+  pending=active=false;audio.pause();volume(0.04);syncText();
+ }
+ function start(){
+  if(document.hidden||unavailable||stopped||pending||active)return;
+  const token=++request;
+  pending=true;volume(.04);
+  const denied=err=>{
+   if(token!==request)return;
+   pending=false;active=false;
+   if(err&&err.name==='NotSupportedError')unavailable=true;
+   syncText();
+  };
+  try{
+   Promise.resolve(audio.play()).then(()=>{
+    if(token!==request||audio.paused)return;
+    pending=false;active=true;syncText();ramp();
+   },denied);
+  }catch(err){denied(err)}
+ }
+ button.addEventListener('click',()=>{
+  if(active||pending){stopped=true;resumeOnReturn=false;off();return}
+  stopped=false;start();
+ });
+ level.addEventListener('input',()=>{
+  cancelAnimationFrame(rampId);
+  if(active)volume(target());
+  else {stopped=false;start()}
+ });
+ audio.addEventListener('pause',()=>{
+  if(audio.paused){active=false;pending=false;syncText()}
+ });
+ audio.addEventListener('error',()=>{unavailable=true;off()});
+ rotation.addEventListener('click',()=>{if(rotation.getAttribute('aria-pressed')==='true')start()});
+ document.addEventListener('keydown',e=>{
+  if(e.key===' '&&!e.repeat&&[document.body,document.getElementById('model')].includes(e.target)&&rotation.getAttribute('aria-pressed')==='true')start();
+ });
+ function background(){
+  if(active||pending){resumeOnReturn=!stopped;off()}
+ }
+ function foreground(){
+  if(resumeOnReturn&&!document.hidden){resumeOnReturn=false;start()}
+ }
+ document.addEventListener('visibilitychange',()=>document.hidden?background():foreground());
+ window.addEventListener('pagehide',background);
+ window.addEventListener('pageshow',foreground);
+ new MutationObserver(syncText).observe(root,{attributes:true,attributeFilter:['lang']});
+ syncText();
+ if(audio.error){unavailable=true;syncText()}
+ else if(document.hidden)resumeOnReturn=true;
+ else start();
 })();
 </script>
 </body></html>
