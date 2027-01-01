@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#090e15">
+<meta name="description" content="EV424 통합 대입공식에 좌표 차이를 대입해 구현한 3D 테서렉트입니다. 직접 돌려 보고 거리 제곱의 잔차와 Lean 증명을 확인하세요.">
+<title>EV424 통합 대입공식으로 구현한 3D 테서렉트</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="EV424 통합 대입공식으로 구현한 3D 테서렉트">
+<meta property="og:description" content="Explore a 3D tesseract built with the EV424 Integrated Substitution Formula. 1,966,080 squared-distance checks · Maximum absolute residual 0 · Lean 4.34.1 8/8 PASS.">
+<meta property="og:url" content="https://ev424verify.com/tesseract/">
+<meta property="og:image" content="https://ev424verify.com/tesseract/tesseract.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EV424 3D Tesseract · Lean 4.34.1 · 8/8 PASS">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzOCA0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNThlNmIyIiBzdHJva2Utd2lkdGg9IjIuMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTE5IDIgMzYgMTEuNXYxOUwxOSA0MCAyIDMwLjV2LTE5Wk0xOSAxMS41IDI3LjUgMTZ2MTBMMTkgMzAuNSAxMC41IDI2VjE2Wk0yIDExLjVsMTcgMTAgMTctMTBNMTkgMjEuNVY0ME0xOSAydjkuNU0yIDMwLjVsOC41LTQuNW0xNyAwIDguNSA0LjUiLz48L3N2Zz4=">
+<style>
+@media(min-width:961px) and (max-height:860px){
+ body header .nav{height:3.75rem}main.wrap .intro{margin:1.1rem 0}main.wrap .intro h1{font-size:2rem}main.wrap .intro p{margin-top:.36rem}
+ .layout .record{padding:1.13rem 1.38rem}.layout .formula{margin:.44rem 0 .75rem}.layout .record th,.layout .record td{padding:.34rem 0}.layout .record .scope{margin:.53rem 0 .8rem}.layout .checks{padding-top:.78rem}
+ .layout .viewer:not(:fullscreen):not(.maxed) #scene{min-height:390px}.layout .viewer:not(:fullscreen):not(.maxed) .console{padding:.9rem 1.1rem}.layout .settings{margin-top:.75rem}
+}
+.intro h1 .formula-title{display:block;font-size:clamp(1rem,1.35vw,1.22rem);line-height:1.35;font-weight:600;letter-spacing:-.022em;color:var(--green);margin-bottom:.36rem}
+html[lang="en"] .intro h1 .formula-title{letter-spacing:-.01em}
+#proof-button{color:var(--text);padding:.5rem 0;margin:-.5rem 0;gap:.33rem;font-weight:450;font-size:inherit}
+#proof-button svg{width:1rem;height:1rem;color:#abd4ef}
+#proof-button:hover{background:transparent;color:var(--green);text-decoration:underline;text-underline-offset:.25rem}
+#lean-proof{width:min(42rem,94vw);max-height:89dvh;overflow:auto;overscroll-behavior:contain;background:#101a27;color:var(--text);padding:clamp(1.1rem,3.4vw,2rem);border:1px solid #354659;border-radius:1rem;box-shadow:0 16px 96px #0009}
+#lean-proof::backdrop{background:#03070cdc;backdrop-filter:blur(5px)}
+#lean-proof .id{margin-right:2.4rem}
+#lean-proof .close-proof{float:right;position:sticky;top:0;background:#1e2e43}
+#lean-proof h2{font-size:clamp(1.2rem,4vw,1.58rem)}
+#lean-proof p{margin:.88rem 0;color:#c0cfe1;line-height:1.64}
+#lean-proof table{table-layout:fixed;margin:1.1rem 0}
+#lean-proof th,#lean-proof td{font-size:.88rem;white-space:normal;padding:.43rem .2rem;text-align:left;overflow-wrap:anywhere;word-break:normal}
+#lean-proof th:first-child{width:41%;padding-left:0}
+#lean-proof tbody th,#lean-proof tbody td{font-family:var(--mono);font-weight:400;letter-spacing:-.02em}
+#lean-proof tbody th{color:#8df0cf}
+#lean-proof dl{padding:.9rem 1rem;background:var(--bg);border-radius:.68rem;margin:0;font-size:.9rem}
+#lean-proof dl div{display:flex;flex-wrap:wrap;gap:.24rem .7rem;justify-content:space-between;align-items:baseline}
+#lean-proof dl div+div{margin-top:.32rem}
+#lean-proof dt{color:var(--muted)}
+#lean-proof dd{margin:0;font-family:var(--mono);font-size:.87rem;overflow-wrap:anywhere}
+#lean-proof .fingerprint{padding-top:.62rem;border-top:1px solid var(--border);margin-top:.7rem}
+#lean-proof .limit{font-size:.91rem;color:#a7bdd4;margin-bottom:0}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:510px){
+ #lean-proof table,#lean-proof tbody,#lean-proof tr,#lean-proof td,#lean-proof th{display:block;width:100%}
+ #lean-proof th:first-child{width:100%}
+ #lean-proof thead{display:none}
+ #lean-proof tbody th{border:none;padding:.38rem 0 0}
+ #lean-proof tbody td{padding:0 0 .36rem}
+ #lean-proof dd{font-size:.83rem}
+}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#080d14;--panel:#101823;--border:#273443;--text:#f1f5fa;--muted:#a4b3c5;--green:#52e9b0;--mono:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Arial,sans-serif;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere}
+button,input,select{font:inherit;color:inherit}button,select{background:transparent;border:none;cursor:pointer;touch-action:manipulation}
+button{display:inline-flex;align-items:center;justify-content:center;gap:.42rem;font-weight:550;white-space:nowrap}button:hover,select:hover{background-color:#ffffff0d;color:#fff}button:active{transform:translateY(1px)}button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:2px solid #7abfff;outline-offset:2px}
+button svg,.select svg,.checks svg{width:1.22rem;height:1.22rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:1400px;width:91%;margin:auto}
+header{border-bottom:1px solid #202a36}
+.nav,.headend,.languages,.wordmark,.settings,.planes,.speeds,.scrub,.checks>div,footer,.legend,.viewactions,.meter,.checks b{display:flex;align-items:center}
+.nav,footer,.settings,.checks>div{justify-content:space-between}
+.nav{height:4.7rem}
+.wordmark{gap:.6rem;font:bold 1.5rem/1 Arial,sans-serif;letter-spacing:-.06em}
+.motto{font-size:.95rem;font-weight:600;letter-spacing:-.025em}.motto b{color:var(--green)}
+.headend{gap:1.8rem}
+.languages,.cluster{display:inline-flex;background:#090f18;border:1px solid var(--border);border-radius:.58rem;padding:3px;gap:2px}
+.languages button,.cluster button{font-size:.875rem;color:var(--muted);min-width:2.65rem;padding:.28rem .66rem;border-radius:.4rem}
+.languages button[aria-pressed=true],.cluster button[aria-pressed=true]{color:#fff;background:#273547}
+.intro{margin:clamp(1.7rem,3.5vh,2.65rem) 0 1.65rem}
+h1,h2,p{margin:0}h1{font-size:clamp(2rem,3.1vw,2.86rem);letter-spacing:-.058em;line-height:1.2;font-weight:730}
+.intro p{margin-top:.64rem;color:#b8c5d4;line-height:1.65}.intro strong{font-weight:600;color:var(--text)}
+.layout{display:grid;grid-template-columns:minmax(0,1.94fr) minmax(365px,1fr);gap:1.25rem}
+.viewer,.record{min-width:0;border:1px solid var(--border);border-radius:1.1rem;background:var(--panel);overflow:hidden}
+.viewer{display:flex;flex-direction:column}
+#scene{position:relative;isolation:isolate;flex:1;min-height:clamp(460px,53vh,640px);background:radial-gradient(ellipse 57% 73% at 50% 50%,#142c46 0%,#0d1c2d 54%,#0a131e 100%)}
+#scene:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#89bceb35 .8px, transparent .95px);background-size:23px 23px;mask-image:radial-gradient(ellipse,#0002,#000a)}
+canvas{position:absolute;inset:0;display:block;width:100%;height:100%;cursor:grab;touch-action:none;user-select:none;outline-offset:-4px!important}
+canvas:active{cursor:grabbing}
+.meter,.viewactions{position:absolute;top:1.15rem;gap:.52rem}
+.meter{left:1.25rem;height:2.35rem;pointer-events:none;color:#c0cfde;font-size:.88rem}
+.signal{width:.45rem;height:.45rem;border-radius:100%;background:var(--green);box-shadow:0 0 12px #52e9b080}
+output{font:600 1.12rem var(--mono);color:var(--green)}
+.viewactions{right:1.12rem}
+.square{width:2.32rem;height:2.32rem;border-radius:.58rem;color:#d7e6f6;background:#162230bd;border:1px solid #304054}
+.square:hover{background:#27384b}
+.legend{position:absolute;bottom:.82rem;left:0;right:0;justify-content:center;gap:1.08rem;pointer-events:none}
+.legend button{font-size:.875rem;font-weight:500;color:#c4d4e5;pointer-events:auto;line-height:1;padding:.65rem .25rem;border-radius:.4rem}
+.legend button[aria-pressed=true]{color:white;background:#24344a}
+.dot{width:.56rem;height:.56rem;border-radius:50%}
+.blue{background:#5fb9ff;box-shadow:0 0 10px #259aff88}.gold{background:#ffa14c;box-shadow:0 0 10px #f18b3177}.bar{width:.9rem;height:2px;background:#c2d5e8}
+.console{padding:1.18rem 1.43rem 1.28rem;border-top:1px solid var(--border);background:#111a26}
+.scrub{gap:1.16rem}
+.play{min-width:7.36rem;height:2.8rem;padding:0 .95rem;background:var(--green);border-radius:.68rem;color:#062219;font-weight:700}
+.play:hover{background:#7aefc7;color:#05291c}.play svg{fill:currentColor;stroke:none}
+.seek{flex:1;min-width:0;display:flex;align-items:center}input{margin:0}
+#slider{appearance:none;width:100%;height:2.55rem;cursor:pointer;background:transparent;--progress:0%}
+#slider::-webkit-slider-runnable-track{height:5px;border-radius:1rem;background:linear-gradient(to right,var(--green) var(--progress),#394657 var(--progress))}
+#slider::-webkit-slider-thumb{appearance:none;width:16px;height:16px;margin-top:-5.5px;background:#f6fffc;box-shadow:0 0 0 4px #50f0b32a;border-radius:50%}
+#slider::-moz-range-track{height:5px;background:#394657;border-radius:1rem}#slider::-moz-range-progress{height:5px;background:var(--green)}#slider::-moz-range-thumb{width:16px;height:16px;background:white;border:none;border-radius:100%}
+#angle{min-width:6ch;text-align:right;font:500 1rem var(--mono)}
+.settings{gap:1rem;margin-top:1.12rem}.caption{font-size:.9rem;color:#b4c2d1}
+.planes,.speeds{gap:.8rem}
+.cluster button{font-family:var(--mono);min-width:3.1rem;letter-spacing:-.02em}
+.cluster button[aria-pressed=true]{color:#8ff8d2;background:#183833}
+.select{display:flex;position:relative;align-items:center}
+select{appearance:none;border:1px solid #344153;min-width:5.45rem;border-radius:.56rem;padding:.45rem 1.55rem .45rem .7rem;font:500 .93rem/1.55 var(--mono)}
+.select svg{pointer-events:none;position:absolute;right:.55rem;width:.92rem}.select option{background:#111a26}
+.record{display:flex;flex-direction:column;padding:1.65rem 1.75rem}
+.id{color:var(--green);font:600 .85rem var(--mono);letter-spacing:.068em}
+h2{margin-top:.52rem;font-size:1.62rem;line-height:1.27;letter-spacing:-.047em}
+.formula{color:#c6d0df;margin:.64rem 0 1.24rem;line-height:1.5}
+.math{color:#f8fbff;font:italic 1.17rem Georgia,serif;white-space:nowrap}.math sub{font-style:normal;font-size:.74em}
+table{font-variant-numeric:tabular-nums;border-collapse:collapse;width:100%;flex:1}
+th{text-align:left;font-weight:450;color:#c5cedc}td,thead th:last-child{text-align:right;white-space:nowrap}
+th,td{padding:.56rem 0;border-bottom:1px solid #223040;font-size:1rem}
+thead th{border-top:1px solid #354152;font-size:.88rem;color:var(--muted);border-bottom:1px solid #344153}
+td{font-weight:590;letter-spacing:.005em}.zero th{font-weight:620;color:var(--text)}.zero td{font:650 1.16rem var(--mono);color:var(--green)}
+tr:last-child td,tbody tr:last-child th{border:none}
+.scope{font-size:.9rem;color:var(--muted);line-height:1.65;margin:.8rem 0 1.1rem}
+.checks{border-top:1px solid #334252;padding-top:1.04rem;font-size:.93rem}
+.checks>div+div{margin-top:.54rem}.checks b{gap:.4rem;font-size:.875rem;font-weight:600}.checks svg{width:1.08rem;height:1.08rem}
+.passed{color:var(--green)}.pending{color:#bfcbda}
+footer{gap:1.2rem;color:#92a2b6;font-size:.88rem;padding:1.1rem 0 2rem}
+footer span:last-child{font-family:var(--mono);white-space:nowrap;font-size:.8rem}
+#failure{color:#ffb8ae;padding:.7rem 0 0}
+.viewer:fullscreen,.viewer.maxed{position:fixed;inset:0;border:0;border-radius:0;width:100%;height:100dvh;z-index:5}
+.viewer:fullscreen #scene,.viewer.maxed #scene{min-height:0}
+.viewer:fullscreen .console,.viewer.maxed .console{padding-inline:max(1.25rem,calc((100% - 850px) / 2));padding-bottom:max(1rem,env(safe-area-inset-bottom))}
+@media(min-width:1450px){.wrap{width:88%}.record{padding:2rem}th,td{padding:.68rem 0}}
+@media(max-width:1180px){.wrap{width:94%}.layout{gap:1rem}.cluster button{min-width:2.6rem}.speeds .caption{display:none}.record{padding:1.4rem}.console{padding:1rem}.legend{gap:.64rem}.layout{grid-template-columns:minmax(0,1.6fr) minmax(350px,1fr)}}
+@media(max-width:960px){.wrap{width:92%;max-width:810px}.layout{grid-template-columns:100%}#scene{min-height:clamp(398px,70vw,555px)}.record{padding:1.55rem}.nav{height:4.2rem}.speeds .caption{display:block}}
+@media(max-width:610px){.wrap{width:93%}.motto,.speeds .caption,footer span:last-child{display:none}.nav{height:3.9rem}.wordmark{font-size:1.32rem}.wordmark img{width:30px}.intro{margin:1.45rem 0 1.18rem}.intro p{font-size:.97rem}.meter,.viewactions{top:.72rem}.meter{left:1rem}.viewactions{right:.75rem}.console{padding:1rem .88rem}.scrub{gap:.76rem}.play{font-size:.94rem;min-width:6.25rem;padding:0 .64rem}#angle{font-size:.9rem}.legend{gap:.5rem;bottom:.55rem}.legend button{font-size:.81rem;gap:.35rem;padding:.8rem .12rem}.settings{gap:.42rem;margin-top:.88rem}.planes{gap:.5rem}.planes .caption{display:none}.cluster button{min-width:2.32rem;padding:.46rem .48rem;font-size:.86rem}.select select{min-width:4.7rem;font-size:.86rem;padding:.58rem 1.1rem .58rem .49rem}.select svg{right:.32rem}.record{padding:1.28rem}.viewer,.record{border-radius:.95rem}#scene{min-height:clamp(362px,103vw,480px)}.viewer.maxed .console,.viewer:fullscreen .console{padding-inline:.82rem}.square{width:2.55rem;height:2.55rem}.formula{font-size:.965rem}}
+@media(max-width:360px){.legend button{font-size:.755rem}.cluster button{font-size:.8rem;min-width:2rem;padding:.48rem .35rem}.console{padding:.85rem .65rem}.select select{min-width:4.24rem}.scrub{gap:.52rem}.record{padding:1rem}th,td{font-size:.94rem}.legend{gap:.32rem}}
+@media(max-height:520px) and (orientation:landscape){.viewer.maxed .settings,.viewer:fullscreen .settings{display:none}.viewer.maxed .console,.viewer:fullscreen .console{padding:.45rem 1rem}.viewer.maxed .legend,.viewer:fullscreen .legend{display:none}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <div class="wordmark"><img width="34" height="36" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzOCA0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNThlNmIyIiBzdHJva2Utd2lkdGg9IjIuMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTE5IDIgMzYgMTEuNXYxOUwxOSA0MCAyIDMwLjV2LTE5Wk0xOSAxMS41IDI3LjUgMTZ2MTBMMTkgMzAuNSAxMC41IDI2VjE2Wk0yIDExLjVsMTcgMTAgMTctMTBNMTkgMjEuNVY0ME0xOSAydjkuNU0yIDMwLjVsOC41LTQuNW0xNyAwIDguNSA0LjUiLz48L3N2Zz4=" alt="">EV424</div>
+ <div class="headend"><span class="motto">Don’t trust. <b>Verify.</b></span>
+ <div class="languages" role="group" aria-label="언어 / Language"><button data-lang="ko" lang="ko" aria-pressed="true">한국어</button><button data-lang="en" lang="en" aria-pressed="false">EN</button></div></div>
+</div></header>
+<main class="wrap">
+ <div class="intro">
+ <h1><span class="formula-title" data-en="Built with the EV424 Integrated Substitution Formula">EV424 통합 대입공식으로 구현한</span> <span data-en="3D Tesseract">3D 테서렉트</span></h1>
+ <p data-en="Press 4D rotation and drag the model. Watch the inner and outer cubes trade places.">아래에서 <strong>4D 회전</strong>을 누르고 마우스로 끌어봐. 안쪽과 바깥쪽 정육면체가 서로 자리를 바꾸는 모습을 볼 수 있어.</p>
+ </div>
+ <div class="layout">
+ <section class="viewer" id="viewer" aria-label="3D 테서렉트" data-label="3D tesseract">
+  <div id="scene">
+   <canvas id="model" role="img" tabindex="0" aria-label="테서렉트의 3차원 투영. 손가락이나 마우스로 끌거나 방향키로 시점을 움직이세요." data-label="3D projection of the tesseract. Drag with your finger or mouse, or use the arrow keys to orbit the model."></canvas>
+   <div class="meter" aria-live="polite"><span class="signal"></span><span data-en="Live residual">실시간 잔차</span><output id="residual">…</output></div>
+   <div class="viewactions">
+    <button class="square" id="reset" aria-label="처음으로" title="처음으로" data-label="Reset"><svg viewBox="0 0 24 24"><path d="M3.5 10a8.5 8.5 0 1 1 2.1 8M3.5 4v6h6"/></svg></button>
+    <button class="square" id="full" aria-label="전체 화면" title="전체 화면" data-label="Full screen"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+   </div>
+   <div class="legend">
+    <button aria-pressed="false" data-part="1"><i class="dot blue"></i><span data-en="Initial W = +1">시작 W = +1</span></button>
+    <button aria-pressed="false" data-part="0"><i class="dot gold"></i><span data-en="Initial W = −1">시작 W = −1</span></button>
+    <button aria-pressed="false" data-part="2"><i class="bar"></i><span data-en="W links">W 연결선</span></button>
+   </div>
+  </div>
+  <div class="console">
+    <div class="scrub">
+      <button class="play" id="play" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1.55-.84l12 8a1 1 0 0 1 0 1.68l-12 8A1 1 0 0 1 6 20Z"/></svg><span>4D 회전</span></button>
+      <div class="seek"><input id="slider" type="range" aria-label="회전 각도" data-label="Rotation angle" min="0" max="4096" value="0" step="1"></div>
+      <label for="slider" id="angle">0.0°</label>
+    </div>
+    <div class="settings">
+      <div class="planes" role="group" aria-label="회전 평면" data-label="Rotation plane">
+       <span class="caption" data-en="Plane">회전 평면</span>
+       <div class="cluster"><button aria-pressed="true" data-plane="XW">XW</button><button aria-pressed="false" data-plane="YW">YW</button><button aria-pressed="false" data-plane="ZW">ZW</button><button aria-pressed="false" data-plane="XW+YZ">XW + YZ</button></div>
+      </div>
+      <div class="speeds"><label for="speed" class="caption" data-en="Speed">재생 속도</label>
+      <div class="select"><select id="speed" aria-label="재생 속도" data-label="Playback speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></div></div>
+    </div>
+    <p role="alert" id="failure" hidden></p>
+  </div>
+ </section>
+ <section class="record" aria-labelledby="results">
+   <div class="id">EV424-TESS-01</div>
+   <h2 id="results" data-en="Verification results">검증 결과</h2>
+   <p class="formula"><span data-en="We applied the EV424 Integrated Substitution Formula using ">EV424 통합 대입공식의 </span><span class="math">D<sub>4</sub>(Δ+2)</span><span data-en=".">를 적용했어.</span></p>
+   <table>
+    <thead><tr><th data-en="Check">검증 항목</th><th data-en="Result">결과</th></tr></thead>
+    <tbody>
+     <tr><th data-en="Vertices">꼭짓점</th><td data-en="16">16개</td></tr>
+     <tr><th data-en="Edges">모서리</th><td data-en="32">32개</td></tr>
+     <tr><th data-en="Square faces">정사각형 면</th><td data-en="24">24개</td></tr>
+     <tr><th data-en="Cubic cells">정육면체</th><td data-en="8">8개</td></tr>
+     <tr><th data-en="Rotation states">회전 자세</th><td data-en="16,384">16,384개</td></tr>
+     <tr><th data-en="Squared-distance checks">거리 제곱 대조</th><td data-en="1,966,080">1,966,080건</td></tr>
+     <tr class="zero"><th data-en="Max. absolute residual">최대 절대 잔차</th><td>0</td></tr>
+     <tr class="zero"><th data-en="Independent mismatches">독립 검산 불일치</th><td>0</td></tr>
+    </tbody>
+   </table>
+   <p class="scope" data-en="Each pose checks all 120 vertex pairs in 4D, before projection. The apparent lengths in 3D change with the view.">화면에서 길이가 달라 보여도 잔차는 3차원으로 투영하기 전, 4차원 꼭짓점 120쌍의 거리 제곱으로 계산해.</p>
+   <div class="checks">
+    <div><span data-en="Exact arithmetic">내부 정확산술</span><b class="passed"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>PASS</b></div>
+    <div><button type="button" id="proof-button" aria-haspopup="dialog" aria-controls="lean-proof"><span data-en="Lean 4.34.1 proof details">Lean 4.34.1 검증 상세</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg></button><b class="passed"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>8/8 PASS</b></div>
+   </div>
+ </section>
+ </div>
+ <footer><span data-en="Drag to orbit. Select a legend item to highlight it.">드래그로 시점을 바꾸고, 범례를 눌러 원하는 부분만 강조할 수 있어.</span><span>EV424 · 2027.01.01</span></footer>
+</main>
+ <dialog id="lean-proof" aria-labelledby="proof-title">
+  <form method="dialog"><button class="square close-proof" aria-label="닫기" data-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></form>
+  <div class="id">EV424-TESS-01 · LEAN 4.34.1</div>
+  <h2 id="proof-title" data-en="8 of 8 theorems verified">정리 8개 모두 검증 완료</h2>
+  <p data-en="We built this model with the EV424 Integrated Substitution Formula. For each pair of vertices, we substituted each coordinate difference Δ into D₄(Δ+2). The result is 1 for opposite signs and 0 for equal signs.">이 테서렉트는 EV424 통합 대입공식으로 만들었어. 두 꼭짓점의 X, Y, Z, W축별 좌표 차이 Δ를 D₄(Δ+2)에 대입하면 부호가 다른 축은 1, 같은 축은 0이 나와.</p>
+  <p data-en="We connected pairs that differ on exactly one axis, giving 32 edges. Four times the sum over the four axes equals the squared distance in 4D.">네 축의 합이 1인 꼭짓점 쌍만 연결해서 모서리 32개를 만들었어. 각 좌표가 ±1이므로 이 합에 4를 곱하면 4차원 거리의 제곱이 돼.</p>
+  <p data-en="Lean proved that this squared distance stays the same at each of the 4,096 steps in XW, YW, ZW and XW + YZ. The 1,966,080 numerical comparisons were a separate exact-arithmetic check.">Lean은 XW, YW, ZW, XW + YZ의 각 4,096단계에서 회전 전후의 거리 제곱이 같음을 증명했어. 1,966,080건은 별도로 실시한 정확산술 검산 횟수야.</p>
+  <table><thead><tr><th data-en="Theorem · EV424Tess">정리 · EV424Tess</th><th data-en="Axiom dependencies">의존 공리</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">phase_coordinate</th><td>propext</td></tr>
+     <tr><th scope="row">pair_substitution</th><td>propext</td></tr>
+     <tr><th scope="row">edge_iff</th><td>propext, Classical.choice, Quot.sound</td></tr>
+     <tr><th scope="row">denominator_positive</th><td>propext, Classical.choice, Quot.sound</td></tr>
+     <tr><th scope="row">coeff_norm</th><td>propext, Quot.sound</td></tr>
+     <tr><th scope="row">scaled_isometry</th><td>propext, Quot.sound</td></tr>
+     <tr><th scope="row">frame_isometry</th><td>propext, Quot.sound</td></tr>
+     <tr><th scope="row">pair_residual</th><td>propext, Quot.sound</td></tr>
+    </tbody>
+  </table>
+  <dl>
+   <div><dt data-en="Run started">실행 시작</dt><dd>2027-01-01 18:47:49 KST</dd></div>
+   <div><dt data-en="Elapsed time">소요 시간</dt><dd>53.771507222 s</dd></div>
+   <div><dt data-en="Peak memory">최대 메모리</dt><dd>6,578,516 KiB</dd></div>
+   <div><dt data-en="Exit code">종료값</dt><dd>0</dd></div>
+   <div><dt data-en="Standard error">표준 오류</dt><dd>0 B</dd></div>
+   <div class="fingerprint"><dt data-en="Lean source · SHA-256">Lean 원문 · SHA-256</dt><dd>2b773e935e74991357cf9eb68cf152ddf71bcc2580f0fd252c4586b6b2aabf77</dd></div>
+  </dl>
+  <p class="limit" data-en="The proof covers the 4D equations before projection. The browser code and rendered image are outside the scope of this proof.">증명 범위는 3차원 투영 전의 4차원 수식까지야. 브라우저 코드와 렌더링 화면은 형식 검증 범위에서 제외돼.</p>
+ </dialog>
+<script>
+(()=>{
+'use strict';
+const root=document.documentElement;
+const el=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
+const canvas=el('#model'),ctx=canvas.getContext("2d"),slider=el('#slider'),panel=el('#viewer'),play=el('#play'),full=el('#full');
+let w=0,h=0,dpr=1,points,zoom=1,yaw=31*Math.PI/180,tilt=16*Math.PI/180;
+let mode="XW",focus=-1,k=0,playing=false,clock=null,req=0,lang='ko',failed=false;
+const colors={fg:[194,217,240],bg:[13,25,42],muted:[139,165,192],hi:[251,254,255],lo:[1,13,26],rails:[[255,138,35],[37,154,255],[153,192,225]],day:false};
+const mix=(a,b,t)=>a.map((v,i)=>v*(1-t)+b[i]*t);
+const rgb=(a,alpha=1)=>'rgba('+a.map(x=>Math.round(x)).join(',')+','+alpha+')';
+function fail(){
+ failed=true; playing=false;
+ el('#failure').hidden=false;
+ el('#failure').textContent=lang==='ko'?'계산을 중단했어. 현재 자세의 검산을 확인할 수 없어.':'Calculation paused. This pose could not be verified.';
+ el('#residual').textContent='—';el('.signal').style.background='#ff806b';
+ play.disabled=slider.disabled=true;
+}
+try{
+// EV424-TESS-01 | exact geometry
+const axes = [0,1,2,3], modes = ['XW','YW','ZW','XW+YZ'];
+const roots = [[1,0],[0,1],[-1,0],[0,-1]];
+function D4(n,h=2) {
+  let re=0, im=0;
+  for (const k of axes) {
+    const [a,b]=roots[(k*n)&3], [x,y]=roots[(k*h)&3];
+    re+=a*x-b*y; im+=a*y+b*x;
+  }
+  if (im!==0 || (re!==0 && re!==4)) throw Error('PHASE');
+  return re/4;
+}
+const original=Array.from({length:16},(_,i)=>axes.map(j=>((i>>j)&1)*2-1));
+const pairs=[], edges=[];
+for (let i=0;i<16;i++) for(let j=i+1;j<16;j++){
+  const delta=axes.map(a=>original[i][a]-original[j][a]);
+  const f=delta.reduce((s,n)=>s+D4(n),0);
+  if (delta.reduce((s,n)=>s+n*n,0)!==4*f) throw Error('SUBSTITUTION');
+  pairs.push([i,j,BigInt(4*f)]);
+  if(f===1) edges.push([i,j]);
+}
+if(edges.length!==32||pairs.length!==120) throw Error('TOPOLOGY');
+function exactFrame(mode,k) {
+  if(!Number.isInteger(k)||k<0||k>4095||!modes.includes(mode)) throw Error('DOMAIN');
+  const n=1024n, r=BigInt(k%1024), q=k>>10;
+  const D=n*n+r*r, c0=n*n-r*r, s0=2n*n*r;
+  const [c,s]=[[c0,s0],[-s0,c0],[-c0,-s0],[s0,-c0]][q];
+  const unit=D*D;
+  if(c*c+s*s!==unit) throw Error('ROTATION');
+  const plane='XYZ'.indexOf(mode[0]);
+  const vertices=original.map(v=>{
+    const z=v.map(BigInt), out=z.map(x=>x*D);
+    const turn=(a,b)=>{out[a]=c*z[a]-s*z[b]; out[b]=s*z[a]+c*z[b]};
+    turn(plane,3);
+    if(mode==='XW+YZ') turn(1,2);
+    if(out.reduce((a,x)=>a+x*x,0n)!==4n*unit) throw Error('RADIUS');
+    return [...out,D];
+  });
+  const projected=vertices.map(([x,y,z,w])=>{
+    const h=3n*D-w;
+    if (h<=0n) throw Error('CAMERA');
+    return [3n*x,3n*y,3n*z,h];
+  });
+  let max=0n;
+  for(const [i,j,d2] of pairs){
+    let e=-d2*unit;
+    for(const a of axes) {
+      const dx=vertices[i][a]-vertices[j][a]; e+=dx*dx;
+    }
+    if(e<0n) e=-e;
+    if(e>max) max=e;
+  }
+  return {vertices,projected,max,unit};
+}
+// end exact geometry
+const faces=[];
+for(const offset of [0,8]) for(const a of [1,2,4]) for(const b of [1,2,4]) if(a<b) {
+ for(const k of [offset,offset+7-a-b]) faces.push([k,k+a,k+a+b,k+b]);
+}
+function draw(){
+ if(!points||!w||!h) return;
+ const {fg,bg,muted,hi,lo,rails,day}=colors;
+ const ca=Math.cos(yaw),sa=Math.sin(yaw),ct=Math.cos(tilt),st=Math.sin(tilt);
+ function rot([x,y,z]){
+   const v=x*sa+z*ca;
+   return [ca*x-z*sa,ct*y-st*v,st*y+ct*v];
+ }
+ const unit=Math.min(w/5.86,(h-(w<550?90:60))/5.66)*zoom, cx=w/2,cy=h*.50;
+ function map(p){
+   const [x,y,z]=rot(p), s=unit*12/(12-z);
+   return [cx+x*s,cy-y*s,z,s];
+ }
+ const pts=points.map(map);
+ const dot=(x,y,r)=>{ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill()};
+ const line=(a,b)=>{ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke()};
+ ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
+ ctx.save(); ctx.translate(cx,cy+unit*2.57); ctx.scale(1,.12);
+ let shade=ctx.createRadialGradient(0,0,unit*.07,0,0,unit*2.05);
+ shade.addColorStop(0,rgb(muted,day?.16:.18)); shade.addColorStop(.55,rgb(muted,.06));shade.addColorStop(1,rgb(muted,0));
+ ctx.fillStyle=shade;dot(0,0,2.1*unit); ctx.restore();
+ for(const face of faces){
+   const group=face[0]>>3; const c=rails[group];
+   const [a,b,u,d]=face.map(i=>pts[i]);
+   const pane=ctx.createLinearGradient(a[0],a[1],u[0],u[1]);
+   pane.addColorStop(0,rgb(c,group?.14:.15));pane.addColorStop(.5,rgb(c,.018));pane.addColorStop(1,rgb(c,group?.095:.10));
+   ctx.globalAlpha=focus===-1||focus===group?1:.1;ctx.fillStyle=pane;ctx.beginPath();ctx.moveTo(a[0],a[1]);
+   for(const p of [b,u,d]) ctx.lineTo(p[0],p[1]);ctx.closePath();ctx.fill();
+ }
+ ctx.globalAlpha=1;for(const [i,j] of edges){
+   const group=(i^j)===8?2:i>>3;
+   if(focus!==-1&&focus!==group)continue;
+   ctx.save();ctx.shadowColor=rgb(rails[group],.78);ctx.shadowBlur=13*dpr;
+   ctx.strokeStyle=rgb(rails[group],group===2?.2:.53);ctx.lineWidth=group===2?1.3:3.3;line(pts[i],pts[j]);ctx.restore();
+ }
+ const parts=[];
+ for (const [i,j] of edges){
+   const group=(i^j)===8?2:i>>3,a=pts[i],b=pts[j],dx=b[0]-a[0],dy=b[1]-a[1];
+   const l=Math.hypot(dx,dy); if(l<.2) continue;
+   const steps=Math.ceil(Math.abs(a[2]-b[2])*4)+1;
+   let p=a;
+   for(let n=1;n<=steps;n++){
+      const t=n/steps, q=mix(a,b,t);
+      const z=12-24*unit/(p[3]+q[3]);
+      parts.push({a:p,b:q,group,z,ux:-dy/l,uy:dx/l,dx:dx/l,dy:dy/l});
+      p=q;
+   }
+ }
+ pts.forEach((p,i)=>parts.push({node:p,group:i>>3,z:p[2]+.13}));
+ parts.sort((a,b)=>a.z-b.z);
+ for(const item of parts){
+   ctx.globalAlpha=focus===-1||item.group===focus||(focus===2&&item.node)?1:.12;
+   const c=rails[item.group], fog=Math.max(0,.13-item.z*.06);
+   const main=mix(c,bg,fog);
+   if(item.node){
+     const [x,y,z,s]=item.node;
+     const r=Math.max(4.15,s*(item.group?.086:.083));
+     const bloom=ctx.createRadialGradient(x,y,r*.7,x,y,r*3.2);
+     bloom.addColorStop(0,rgb(c,.42));bloom.addColorStop(1,rgb(c,0));ctx.fillStyle=bloom;dot(x,y,r*3.2);
+     const ball=ctx.createRadialGradient(x-.35*r,y-.45*r,.03*r,x-.09*r,y-.15*r,r*1.19);
+     ball.addColorStop(0,rgb(mix(main,hi,.97)));ball.addColorStop(.15,rgb(mix(main,hi,.64)));
+     ball.addColorStop(.37,rgb(mix(main,hi,.12)));ball.addColorStop(.58,rgb(main));
+     ball.addColorStop(.87,rgb(mix(main,lo,day?.46:.3)));ball.addColorStop(1,rgb(mix(main,hi,.38)));
+     ctx.fillStyle=ball;dot(x,y,r);
+   }else{
+     const {a,b,ux,uy,dx,dy}=item;
+     const radius=Math.max(1.05,(a[3]+b[3])*(item.group===2?.0095:.015));
+     const m=(ux*.6+uy*.8>=0?1:-1)*radius;
+     const g=ctx.createLinearGradient(a[0]-ux*m,a[1]-uy*m,a[0]+ux*m,a[1]+uy*m);
+     g.addColorStop(0,rgb(mix(main,lo,.18)));g.addColorStop(.29,rgb(mix(main,hi,item.group===2?.63:.63)));
+     g.addColorStop(.56,rgb(main));g.addColorStop(1,rgb(mix(main,lo,day?.31:.12)));
+     ctx.lineWidth=radius*2;ctx.strokeStyle=g;ctx.lineCap='butt';
+     line([a[0]-dx*.54,a[1]-dy*.54],[b[0]+dx*.54,b[1]+dy*.54]);
+   }
+ }
+ ctx.globalAlpha=1;if(w>580 && h>355){
+   const origin=[54,h-58]; const fs=13;
+   ctx.font=fs+'px '+getComputedStyle(root).fontFamily;ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineWidth=1.2;
+   for (let i=0;i<3;i++){
+     const [x,y,z]=rot([0,1,2].map(k=>+(k===i)));
+     const e=[origin[0]+x*26,origin[1]-y*26];
+     ctx.strokeStyle=rgb(muted,.66);line(origin,e);ctx.fillStyle=rgb(muted);dot(...e,2);
+     ctx.fillStyle=rgb(fg,.84);if(Math.hypot(x,y)>.26) ctx.fillText('XYZ'[i],origin[0]+x*39,origin[1]-y*39);
+   }
+ }
+}
+function angle(k){return Math.floor(k/1024)*90+Math.atan((k%1024)/1024)*360/Math.PI}
+
+function seek(t){
+ if(failed)return;
+ try{
+  const frame=exactFrame(mode,t%4096);
+  if(frame.max!==0n||pairs.length!==120)throw Error('RESIDUAL');
+  points=frame.projected.map(p=>p.slice(0,3).map(a=>Number(a)/Number(p[3])));
+  const output=el('#residual');
+  if(output.textContent!==String(frame.max))output.textContent=String(frame.max);
+  k=t;const label=angle(t).toFixed(1)+'°';
+  slider.value=t;slider.setAttribute('aria-valuetext',label);
+  slider.style.setProperty('--progress',(t/4096*100)+'%');el('#angle').textContent=label;
+  draw();
+ }catch(e){fail()}
+}
+function setButton(){
+ play.setAttribute('aria-pressed',String(playing));
+ play.querySelector('span').textContent=playing?(lang==='ko'?'일시정지':'Pause'):(lang==='ko'?'4D 회전':'4D rotation');
+ play.querySelector('path').setAttribute('d',playing?'M5 4h5v16H5zm9 0h5v16h-5z':'M6 4a1 1 0 0 1 1.55-.84l12 8a1 1 0 0 1 0 1.68l-12 8A1 1 0 0 1 6 20Z');
+}
+function pause(){playing=false;cancelAnimationFrame(req);clock=null;setButton()}
+function toggle(){
+ if(failed)return;
+ if(playing){pause();return}
+ if(k===4096)seek(0);
+ let a=angle(k);
+ playing=true;setButton();
+ function tick(now){
+  if(!playing)return;
+  if(clock!==null)a+=Math.min(120,Math.max(0,now-clock))*Number(el('#speed').value)*360/16000;
+  clock=now;
+  if(a>=360){seek(4096);pause();return}
+  const q=Math.floor(a/90);
+  const step=q*1024+Math.round(Math.tan((a-q*90)*Math.PI/360)*1024);
+  if(k!==step)seek(step);
+  if(playing)req=requestAnimationFrame(tick);
+ }
+ req=requestAnimationFrame(tick);
+}
+function selected(key,value){
+ all('[data-'+key+']').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[key]===String(value))));
+}
+function resize(){
+ const box=canvas.getBoundingClientRect();w=box.width;h=box.height;
+ dpr=Math.min(2.5,Math.max(1,window.devicePixelRatio||1));
+ canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);draw();
+}
+function reset(){
+ pause();yaw=31*Math.PI/180;tilt=16*Math.PI/180;zoom=1;mode='XW';focus=-1;
+ selected('plane',mode);selected('part',focus);el('#speed').value='1';seek(0);
+}
+function fullLabel(){
+ const on=!!document.fullscreenElement||panel.classList.contains('maxed');
+ const label=lang==='ko'?(on?'전체 화면 닫기':'전체 화면'):(on?'Exit full screen':'Full screen');
+ full.title=label;full.setAttribute('aria-label',label);
+ full.querySelector('path').setAttribute('d',on?'M4 9h5V4M15 4v5h5m0 6h-5v5M9 20v-5H4':'M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5');
+}
+function expandFallback(){
+ const on=panel.classList.toggle('maxed');
+ document.body.style.overflow=on?'hidden':'';fullLabel();resize();
+}
+full.onclick=async()=>{
+ if(document.fullscreenElement){await document.exitFullscreen();return}
+ if(panel.classList.contains('maxed')||!panel.requestFullscreen||!document.fullscreenEnabled){expandFallback();return}
+ try{await panel.requestFullscreen()}catch(e){expandFallback()}
+};
+document.addEventListener('fullscreenchange',()=>{fullLabel();resize()});
+const translations=all('[data-en]').map(e=>[e,e.innerHTML,e.dataset.en]);
+const labels=all('[data-label]').map(e=>[e,e.getAttribute('aria-label'),e.dataset.label]);
+function translate(l){
+ lang=l;root.lang=l;selected('lang',l);
+ for(const [e,ko,en] of translations){if(l==='en')e.textContent=en;else e.innerHTML=ko}
+ for(const [e,ko,en] of labels){const s=l==='ko'?ko:en;e.setAttribute('aria-label',s);if(e.hasAttribute('title'))e.title=s}
+ document.title=lang==='ko'?'EV424 통합 대입공식으로 구현한 3D 테서렉트':'3D Tesseract · EV424 Integrated Substitution Formula';
+ setButton();fullLabel();if(failed)fail();
+}
+all('[data-lang]').forEach(el=>el.onclick=()=>translate(el.dataset.lang));
+all('[data-plane]').forEach(b=>b.onclick=()=>{mode=b.dataset.plane;selected('plane',mode);seek(k)});
+all('[data-part]').forEach(b=>b.onclick=()=>{focus=focus===+b.dataset.part?-1:+b.dataset.part;selected('part',focus);draw()});
+play.onclick=toggle;el('#reset').onclick=reset;slider.oninput=()=>{pause();seek(+slider.value)};
+const touches=new Map();
+function pairDistance(){const [a,b]=[...touches.values()];return Math.hypot(a.x-b.x,a.y-b.y)}
+function magnify(x){zoom=Math.min(2.45,Math.max(.6,x));draw()}
+function orbit(a,b){yaw+=a;tilt=Math.max(-1.54,Math.min(1.54,tilt+b));draw()}
+canvas.onpointerdown=e=>{
+ if(e.button!==0)return;
+ canvas.setPointerCapture(e.pointerId);touches.set(e.pointerId,{x:e.clientX,y:e.clientY});
+};
+canvas.onpointermove=e=>{
+ const p=touches.get(e.pointerId);if(!p)return;
+ const l=touches.size===2?pairDistance():0;
+ touches.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(touches.size===1){const n=4.3/Math.min(w,h);orbit((p.x-e.clientX)*n,(e.clientY-p.y)*n)}
+ if(l>3)magnify(zoom*pairDistance()/l);
+};
+canvas.onpointercancel=canvas.onlostpointercapture=canvas.onpointerup=e=>touches.delete(e.pointerId);
+canvas.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();magnify(zoom*Math.exp(-.001*e.deltaY))},{passive:false});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&panel.classList.contains('maxed'))expandFallback();
+ if(e.target!==canvas&&e.target!==document.body)return;
+ const actions={ArrowLeft:()=>orbit(.1,0),ArrowRight:()=>orbit(-.1,0),ArrowUp:()=>orbit(0,-.1),ArrowDown:()=>orbit(0,.1),' ':toggle,Home:reset,'+':()=>magnify(zoom*1.1),'-':()=>magnify(zoom/1.1)};
+ if(Object.hasOwn(actions,e.key)){e.preventDefault();actions[e.key]()}
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)pause()});
+new ResizeObserver(resize).observe(canvas);window.addEventListener('resize',resize);
+resize();seek(0);
+if (new URLSearchParams(location.search).get('lang')==='en') translate('en');
+}catch(e){fail()}
+})();
+
+(() => {
+  const button = document.getElementById('proof-button');
+  const dialog = document.getElementById('lean-proof');
+  button.addEventListener('click', () => {
+    const play = document.getElementById('play');
+    if (play.getAttribute('aria-pressed') === 'true') play.click();
+    dialog.showModal();
+    dialog.scrollTop = 0;
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const r = dialog.getBoundingClientRect();
+    if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();
+  });
+})();
+</script>
+</body></html>
